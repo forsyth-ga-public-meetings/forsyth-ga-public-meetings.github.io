@@ -1,5 +1,29 @@
 [
   {
+    "at": "2026-12-02T04:09:59-05:00",
+    "kind": "new",
+    "slug": "2026-10-08-civil-service-board-regular-meeting-2",
+    "date": "2026-10-08",
+    "title": "Civil Service Board — Regular Meeting",
+    "summary": "Added to the index. No agenda published yet."
+  },
+  {
+    "at": "2026-12-02T04:09:59-05:00",
+    "kind": "new",
+    "slug": "2026-12-01-cumming-city-council-work-session",
+    "date": "2026-12-01",
+    "title": "Cumming City Council — Work Session",
+    "summary": "Added to the index with 15 agenda items."
+  },
+  {
+    "at": "2026-12-02T04:09:59-05:00",
+    "kind": "changed",
+    "slug": "2026-12-03-board-of-commissioners-regular-meeting-public-hearings",
+    "date": "2026-12-03",
+    "title": "Board of Commissioners — Regular Meeting / Public Hearings",
+    "summary": "Agenda items changed: 69 to 70; 2 documents added; 2 documents removed."
+  },
+  {
     "at": "2026-11-30T19:10:30-05:00",
     "kind": "new",
     "slug": "2026-12-07-board-of-voter-registrations-elections-regular-meeting",
