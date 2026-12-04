@@ -1,5 +1,53 @@
 [
   {
+    "at": "2026-12-04T14:49:02-05:00",
+    "kind": "new",
+    "slug": "2026-12-10-board-of-assessors-regular-meeting",
+    "date": "2026-12-10",
+    "title": "Board of Assessors — Regular Meeting",
+    "summary": "Added to the index. No agenda published yet."
+  },
+  {
+    "at": "2026-12-04T14:49:02-05:00",
+    "kind": "new",
+    "slug": "2027-01-05-zoning-board-of-appeals-work-session",
+    "date": "2027-01-05",
+    "title": "Zoning Board of Appeals — Work Session",
+    "summary": "Added to the index. No agenda published yet."
+  },
+  {
+    "at": "2026-12-04T14:49:02-05:00",
+    "kind": "new",
+    "slug": "2027-01-05-zoning-board-of-appeals-regular-meeting-public-hearings",
+    "date": "2027-01-05",
+    "title": "Zoning Board of Appeals — Regular Meeting / Public Hearings",
+    "summary": "Added to the index. No agenda published yet."
+  },
+  {
+    "at": "2026-12-04T14:49:02-05:00",
+    "kind": "changed",
+    "slug": "2026-12-01-zoning-board-of-appeals-work-session",
+    "date": "2026-12-01",
+    "title": "Zoning Board of Appeals — Work Session",
+    "summary": "1 document added."
+  },
+  {
+    "at": "2026-12-04T14:49:02-05:00",
+    "kind": "changed",
+    "slug": "2026-12-01-zoning-board-of-appeals-regular-meeting-public-hearings",
+    "date": "2026-12-01",
+    "title": "Zoning Board of Appeals — Regular Meeting / Public Hearings",
+    "summary": "1 document added; Meeting time changed."
+  },
+  {
+    "at": "2026-12-04T14:49:02-05:00",
+    "kind": "changed",
+    "slug": "2026-12-03-board-of-commissioners-regular-meeting-public-hearings",
+    "date": "2026-12-03",
+    "title": "Board of Commissioners — Regular Meeting / Public Hearings",
+    "summary": "Agenda items changed: 70 to 69."
+  },
+  {
     "at": "2026-12-03T08:36:19-05:00",
     "kind": "changed",
     "slug": "2026-12-01-zoning-board-of-appeals-regular-meeting-public-hearings",

@@ -37479,7 +37479,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "7d55061ad325273ca7dc93ec1de889480f581ee1dd6504522f75af73ba2053b6",
     "documents": [
       {
@@ -37779,7 +37779,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "530cbb1ded86c0564f54f7eb00d521a43baf19d50897935090b1db7ea1d0944d",
     "documents": [
       {
@@ -38153,7 +38153,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "2e7cdb67b1f9fcff7319157995bdb72e901ecc865199a5729af74969b941fd8a",
     "documents": [
       {
@@ -39063,7 +39063,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "4b54a68fe55e513851848b725faaf937497f0c9f93ea6ed4c54f0b3e6e77ab08",
     "documents": [
       {
@@ -39219,7 +39219,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "7f764d128cb97238ea9c5130d0e214fbcd22f16aa7c067855fd4270aacfe5ac1",
     "documents": [
       {
@@ -39263,7 +39263,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "5305e3f5346d2ccac11250259a3fae865fbde0e56068e1071503918e41ed98b8",
     "documents": [
       {
@@ -39325,7 +39325,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "390fa38b74e5cde7f36e5605f12b57ff63f4641ad067c75e572b8cb8e561cc5d",
     "documents": [
       {
@@ -39524,7 +39524,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "f5d478703d6fb6ceebaf3e8253877d654d524cab7a400d173ddafb3cc1c22676",
     "documents": [
       {
@@ -39723,7 +39723,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "867fdfd3c1a7d502dd0980b383142c2fb51910ef8c552065f486df5999fa45b8",
     "documents": [],
     "items": []
@@ -39773,7 +39773,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "e9aa0718e3c4e6a923563e83d1ec51a759fd5876cebce3e17a6f08fd62984791",
     "documents": [
       {
@@ -40074,7 +40074,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "edd09b7713e4db0bc3bd80984195959bc091b703551cbfb17772b26a8389e524",
     "documents": [
       {
@@ -40197,7 +40197,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "d46f3fd91218a92319ccc90b12470b0b200dd3d52a7bfb6ab12d03739b2b4e9d",
     "documents": [
       {
@@ -42450,7 +42450,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "406d037a40958d6372830d835dbe6ad1c6523457d96e77c490bffc6eaa0a4ffe",
     "documents": [
       {
@@ -42920,7 +42920,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "f4e6dd8a01e2a17bf8ad1ce7f48780a56ab262b42251b4d0e96dc9ced8227d3c",
     "documents": [
       {
@@ -43000,7 +43000,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "9e18cdc8f555f05036f6c72e5280fd5571bad8db977ab5183bb8da7bcc950bc7",
     "documents": [
       {
@@ -44294,7 +44294,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "a3be125154f27711f30b4fe926c0d3253f442f5a6d3df842beb2f0c5f6310dbe",
     "documents": [
       {
@@ -44356,7 +44356,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "67cb3d40fb4cdbc5a58982ab542c848ee12489f85c941f4afff6e7e4160875cc",
     "documents": [
       {
@@ -44537,7 +44537,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "d54f7b596cc657d1ad24ab80dde8b2162fe684ded527ecacb885dbd2cd369c3f",
     "documents": [
       {
@@ -45722,7 +45722,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "4648cf86e9938fc7e85b359de42ea5a49800688403531f10630e0a6e9bc1d66c",
     "documents": [
       {
@@ -46056,7 +46056,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "39ca23b04950731b374afccff2a81115026825389e185fa62fd65fb825872272",
     "documents": [
       {
@@ -46144,7 +46144,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "0684f554ca486ce9a41668f91f6dff5784b86601934c3312c5efe751909a325b",
     "documents": [
       {
@@ -46258,7 +46258,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "2b9b21a038a21fd111e6736507406d8dfdb290e0484e719b61d18d858a3dd10b",
     "documents": [
       {
@@ -46465,7 +46465,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "f170f057c5242cad03a1a5b50d9642b6220d3f62f9f328b641f9a4b264abfe3b",
     "documents": [
       {
@@ -46673,7 +46673,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "d77747da18d83b35b4f03d9265bc3008a9027a1fa754691d5d747d1905e50c3f",
     "documents": [
       {
@@ -48741,7 +48741,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "053169e0830be31e8c191d514498a9febdb3b7f13206e9df10ffe89872f48cb7",
     "documents": [
       {
@@ -48984,7 +48984,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "8f3aeaf3223143422b06f8eec9e6b917a526c293217afc6c234f2c7afbb9a10a",
     "documents": [
       {
@@ -49436,7 +49436,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "7581c0424456a1cb376fa39a53b6ab82a0209205c734240d0c8a8757fb7160f3",
     "documents": [
       {
@@ -50965,7 +50965,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "0bf94376f27f8cc3425f2a438a31fdc1e62b33638919a7af33ddecd99fa5f4fc",
     "documents": [
       {
@@ -51156,7 +51156,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "75ff8a54918759f84dc563b50e5ac30ac982e05ccf32567d44f1c1d5c2684a09",
     "documents": [],
     "items": []
@@ -51181,7 +51181,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "72db35da7f5411508f3d5dc0d51ef9deb79a0766f858114005b4fdccf4aae5de",
     "documents": [
       {
@@ -51216,7 +51216,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "7ecf289af47685c7c941e261ee84743f2daa77a17f849327c30632cee1c9bed7",
     "documents": [
       {
@@ -51482,7 +51482,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "63052d6d6f56a42fcaca37c6e18d1933b8ef9c5fd046af600472267ebe6483b3",
     "documents": [
       {
@@ -51517,7 +51517,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "a257a9a27049c7afb84c87986416393c40fa8e33fc2136b5bf1e571839a4d392",
     "documents": [
       {
@@ -51707,7 +51707,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "9cf50806ff6835618bab3ddd60d2dbe8be64eea84421ee146926bbabd92dc854",
     "documents": [
       {
@@ -51882,7 +51882,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "c8d292ec35c29924e852512ba2a94c49e32317b14d59183107e5ca9775433cc0",
     "documents": [
       {
@@ -51944,7 +51944,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "306ae7a8c8a6ccd07e31620f07aa398cc94d7f4f208d27d5acc83697a064a19f",
     "documents": [
       {
@@ -52388,7 +52388,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "2da9b331f8ba6631aba8bbd2d65f98eaf88021fffde447308c00746a13b19914",
     "documents": [
       {
@@ -52458,7 +52458,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "6c24b5b6884f3037019c8e33794f2d47eaa20a7e6197363a9a16818f25d9bed0",
     "documents": [
       {
@@ -53430,7 +53430,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "f2e293eb527b7ea43634e2791150d18ed783b715fb9361475fbb7a6aec381482",
     "documents": [
       {
@@ -53466,7 +53466,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "30867c8a507b35951f7de312f4f4c486de71224ea6e7036fab285816bec4ac5c",
     "documents": [
       {
@@ -56364,7 +56364,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "eec88b8c6540917af2ea68e31a753f877beee092bdfcaaf0990a0cfda3a15db8",
     "documents": [
       {
@@ -57767,7 +57767,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "39e7af0d74163b3f98da35fc15600881ca3a151dcc9799259a1e0c2d9ca446f0",
     "documents": [
       {
@@ -58058,8 +58058,8 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
-    "content_hash": "617335c936a893942663febbd98d37ae69a502cb22f0d34b5313838d3b8b805f",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "content_hash": "9c3f53260d76a90500c381a6234cc5e229f7cbdb39d511dc3299a7acf42d6767",
     "documents": [
       {
         "label": "Public Notice PDF",
@@ -58073,6 +58073,15 @@
       {
         "label": "Agenda PDF",
         "url": "https://www.forsythco.com/app/uploads/2026/11/120126_work-session-agenda.pdf",
+        "kind": "agenda",
+        "source": "county",
+        "machine_readable": true,
+        "content_type": null,
+        "size_bytes": null
+      },
+      {
+        "label": "Summary PDF",
+        "url": "https://www.forsythco.com/app/uploads/2026/11/ZBA_Work_Session_Agenda_Summary_120126.pdf",
         "kind": "agenda",
         "source": "county",
         "machine_readable": true,
@@ -58140,8 +58149,8 @@
     "meeting_type": "Regular Meeting / Public Hearings",
     "title": "Zoning Board of Appeals Regular Meeting/Public Hearings",
     "date": "2026-12-01",
-    "start_time": "18:59",
-    "start_iso": "2026-12-01T18:59:00-05:00",
+    "start_time": "19:00",
+    "start_iso": "2026-12-01T19:00:00-05:00",
     "location": "Board of Commissioners Building",
     "sources": [
       "county"
@@ -58154,8 +58163,8 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
-    "content_hash": "9250373c0e119ee3c23b3349a49ee2445c31985a568741326935b97aeb69ebc4",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "content_hash": "6d068bbcc04ed56d6ff3a74d4551e778fb4f6f046039458f8cd621c0f0470b6f",
     "documents": [
       {
         "label": "Agenda PDF",
@@ -58170,6 +58179,15 @@
         "label": "Public Notice PDF",
         "url": "https://www.forsythco.com/app/uploads/2026/11/ZBA_Notice_120126_regular-meeting.pdf",
         "kind": "notice",
+        "source": "county",
+        "machine_readable": true,
+        "content_type": null,
+        "size_bytes": null
+      },
+      {
+        "label": "Summary PDF",
+        "url": "https://www.forsythco.com/app/uploads/2026/11/ZBA_Regular_Meeting_Agenda_Summary_120126.pdf",
+        "kind": "agenda",
         "source": "county",
         "machine_readable": true,
         "content_type": null,
@@ -58353,8 +58371,8 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
-    "content_hash": "3376df9d06cab42c2f052559ffebb7eb527b778b0515d33b3750f133f3ae791c",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "content_hash": "91e5a087371eca08b1e506ce80b1d2eba2c9f5aec2b8b2db6a1fbad88cae9be3",
     "documents": [
       {
         "label": "Agenda Packet LINK",
@@ -60662,87 +60680,6 @@
           {
             "number": "1",
             "outline_path": "XI.1",
-            "title": "Red Oak Sanitation, LLC - CP250035 - to operate an open storage yard with 57 parking spaces with an overall site including a contractor's establishment and minor automobile service establishment in existing buildings totaling 26,082 sq. ft. with 150 parking spaces on 15.98 acres zoned Restricted Industrial District (M1) with the following variance to: 1. Reduce the zoning buffer from 40 ft. to 0 ft. as shown on the site plan (UDC Table 14.2); 2. Reduce the landscape strip along the rear lot or lease line from 6 ft. to 0 ft. as shown on the site plan (UDC 14-4.13); 3. Reduce the landscape strip abutting Canton Highway adjacent to the existing detention pond and utilities only from 25 ft. to 0 ft. as shown on the site plan (UDC 21-11.5(H)(3)) - Parcel 009-075 - District 1 - Director, Department of Planning and Community Development (Postponed from the June 18, 2026, August 6, 2026 and October 15, 2026 Agendas)",
-            "level": 1,
-            "source_item_id": 21232,
-            "fiscal_impact": null,
-            "attachments": [
-              {
-                "label": "application_cp250035_redacted",
-                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37727)",
-                "kind": "attachment",
-                "source": "civicclerk",
-                "machine_readable": true,
-                "content_type": "application/pdf",
-                "size_bytes": 2823608
-              },
-              {
-                "label": "minutes_cp250035",
-                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37728)",
-                "kind": "attachment",
-                "source": "civicclerk",
-                "machine_readable": true,
-                "content_type": "application/pdf",
-                "size_bytes": 212669
-              },
-              {
-                "label": "ph_transcription_cp250035",
-                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37729)",
-                "kind": "attachment",
-                "source": "civicclerk",
-                "machine_readable": true,
-                "content_type": "application/pdf",
-                "size_bytes": 114216
-              },
-              {
-                "label": "pc_rec_cp250035",
-                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37730)",
-                "kind": "attachment",
-                "source": "civicclerk",
-                "machine_readable": true,
-                "content_type": "application/pdf",
-                "size_bytes": 315712
-              },
-              {
-                "label": "staff_report_cp250035",
-                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37731)",
-                "kind": "attachment",
-                "source": "civicclerk",
-                "machine_readable": true,
-                "content_type": "application/pdf",
-                "size_bytes": 253926
-              },
-              {
-                "label": "concept_plan_cp250035_rev_022026",
-                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37732)",
-                "kind": "attachment",
-                "source": "civicclerk",
-                "machine_readable": true,
-                "content_type": "application/pdf",
-                "size_bytes": 1376670
-              },
-              {
-                "label": "location_map_cp250035",
-                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37733)",
-                "kind": "attachment",
-                "source": "civicclerk",
-                "machine_readable": true,
-                "content_type": "application/pdf",
-                "size_bytes": 1097199
-              }
-            ],
-            "under_consent": false,
-            "consent_reason": null,
-            "dollar_amounts": [],
-            "large_dollar": false,
-            "long_term": false,
-            "long_term_reason": null,
-            "topics": [],
-            "children": []
-          },
-          {
-            "number": "2",
-            "outline_path": "XI.2",
             "title": "Board consideration of the request by Margaret Hinson, Paul Salsman, and Leigh-Ann Havins of James Stuart Teague, P.C. for a Public Hearing regarding an appeal of the Zoning Board of Appeals’ decision on VA260041. The variance was approved on November 3, 2026 – AV260004 – District 2 – Director, Department of Planning and Community Development",
             "level": 1,
             "source_item_id": 21448,
@@ -60878,7 +60815,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "b10ba7943e9a40da9813a87807c52a102e7c106c8a7d089998a462439a572e47",
     "documents": [
       {
@@ -60913,7 +60850,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "585c9978dc3270e6413799ac12f2ac58910117530cbf7eef26dbde310e96c701",
     "documents": [
       {
@@ -61270,7 +61207,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "6a6630d000a58da32d8282e9cd972a4a4994a388ad0807f0db42b66df1ffd3a9",
     "documents": [
       {
@@ -61340,7 +61277,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "21296728d4156e58c724ec8c8db696be303446d5a5b5f1646ca42b68652d73cf",
     "documents": [
       {
@@ -61375,7 +61312,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "9cdd7433f8ce7757585631d4b7548b91cbeca43f76c351e069d2cd8933baf7a1",
     "documents": [
       {
@@ -61388,6 +61325,31 @@
         "size_bytes": null
       }
     ],
+    "items": []
+  },
+  {
+    "slug": "2026-12-10-board-of-assessors-regular-meeting",
+    "body": "Board of Assessors",
+    "meeting_type": "Regular Meeting",
+    "title": "Board of Assessors – Regular Meeting",
+    "date": "2026-12-10",
+    "start_time": "14:00",
+    "start_iso": "2026-12-10T14:00:00-05:00",
+    "location": "Board of Assessors Building",
+    "sources": [
+      "county"
+    ],
+    "civicclerk_event_id": null,
+    "civicclerk_agenda_id": null,
+    "county_meeting_id": 22808,
+    "county_url": "https://www.forsythco.com/meetings/board-of-assessors-regular-meeting-200-pm-2/",
+    "portal_url": null,
+    "agenda_published": false,
+    "agenda_status_note": null,
+    "agenda_derived_from_pdf": false,
+    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "content_hash": "8d4db4ead7a38c332361d71ea986a00450014a75c97d1f8d7fd7ef18f1a50159",
+    "documents": [],
     "items": []
   },
   {
@@ -61410,7 +61372,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "56d346c3de7bd5060e64005baa7f7f0f4911f330f10288e4f49b29ed04b7e743",
     "documents": [
       {
@@ -61445,8 +61407,58 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "1e5eaf11baada626ddf1338b84e98ac73ec6ad4859997f8472110289a87d0aa2",
+    "documents": [],
+    "items": []
+  },
+  {
+    "slug": "2027-01-05-zoning-board-of-appeals-work-session",
+    "body": "Zoning Board of Appeals",
+    "meeting_type": "Work Session",
+    "title": "Zoning Board of Appeals Work Session",
+    "date": "2027-01-05",
+    "start_time": "18:30",
+    "start_iso": "2027-01-05T18:30:00-05:00",
+    "location": "Board of Commissioners Building",
+    "sources": [
+      "county"
+    ],
+    "civicclerk_event_id": null,
+    "civicclerk_agenda_id": null,
+    "county_meeting_id": 22868,
+    "county_url": "https://www.forsythco.com/meetings/zoning-board-of-appeals-work-session-7/",
+    "portal_url": null,
+    "agenda_published": false,
+    "agenda_status_note": null,
+    "agenda_derived_from_pdf": false,
+    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "content_hash": "37757094e7269d1be1581207a172ea8a605bb6505bede419db1c8ae49ae3dd58",
+    "documents": [],
+    "items": []
+  },
+  {
+    "slug": "2027-01-05-zoning-board-of-appeals-regular-meeting-public-hearings",
+    "body": "Zoning Board of Appeals",
+    "meeting_type": "Regular Meeting / Public Hearings",
+    "title": "Zoning Board of Appeals Regular Meeting/Public Hearings",
+    "date": "2027-01-05",
+    "start_time": "19:00",
+    "start_iso": "2027-01-05T19:00:00-05:00",
+    "location": "Board of Commissioners Building",
+    "sources": [
+      "county"
+    ],
+    "civicclerk_event_id": null,
+    "civicclerk_agenda_id": null,
+    "county_meeting_id": 22869,
+    "county_url": "https://www.forsythco.com/meetings/zoning-board-of-appeals-regular-meeting-public-hearings-6/",
+    "portal_url": null,
+    "agenda_published": false,
+    "agenda_status_note": null,
+    "agenda_derived_from_pdf": false,
+    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "content_hash": "e1d7f639668a40e10550971d3b961bd6b1489bcc90854912983f4d3d10e2637f",
     "documents": [],
     "items": []
   },
@@ -61470,7 +61482,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-03T08:36:19-05:00",
+    "fetched_at": "2026-12-04T14:49:02-05:00",
     "content_hash": "67607489ca374d0a9eae39934f40680c7034d1606bbb65a3efddd8ee0a291833",
     "documents": [],
     "items": []
