@@ -37479,7 +37479,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "7d55061ad325273ca7dc93ec1de889480f581ee1dd6504522f75af73ba2053b6",
     "documents": [
       {
@@ -37779,7 +37779,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "530cbb1ded86c0564f54f7eb00d521a43baf19d50897935090b1db7ea1d0944d",
     "documents": [
       {
@@ -38153,7 +38153,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "2e7cdb67b1f9fcff7319157995bdb72e901ecc865199a5729af74969b941fd8a",
     "documents": [
       {
@@ -39063,7 +39063,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "4b54a68fe55e513851848b725faaf937497f0c9f93ea6ed4c54f0b3e6e77ab08",
     "documents": [
       {
@@ -39219,7 +39219,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "7f764d128cb97238ea9c5130d0e214fbcd22f16aa7c067855fd4270aacfe5ac1",
     "documents": [
       {
@@ -39263,7 +39263,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "5305e3f5346d2ccac11250259a3fae865fbde0e56068e1071503918e41ed98b8",
     "documents": [
       {
@@ -39325,7 +39325,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "390fa38b74e5cde7f36e5605f12b57ff63f4641ad067c75e572b8cb8e561cc5d",
     "documents": [
       {
@@ -39524,7 +39524,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "f5d478703d6fb6ceebaf3e8253877d654d524cab7a400d173ddafb3cc1c22676",
     "documents": [
       {
@@ -39723,7 +39723,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "867fdfd3c1a7d502dd0980b383142c2fb51910ef8c552065f486df5999fa45b8",
     "documents": [],
     "items": []
@@ -39773,7 +39773,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "e9aa0718e3c4e6a923563e83d1ec51a759fd5876cebce3e17a6f08fd62984791",
     "documents": [
       {
@@ -40074,7 +40074,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "edd09b7713e4db0bc3bd80984195959bc091b703551cbfb17772b26a8389e524",
     "documents": [
       {
@@ -40197,7 +40197,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "d46f3fd91218a92319ccc90b12470b0b200dd3d52a7bfb6ab12d03739b2b4e9d",
     "documents": [
       {
@@ -42450,7 +42450,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "406d037a40958d6372830d835dbe6ad1c6523457d96e77c490bffc6eaa0a4ffe",
     "documents": [
       {
@@ -42920,7 +42920,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "f4e6dd8a01e2a17bf8ad1ce7f48780a56ab262b42251b4d0e96dc9ced8227d3c",
     "documents": [
       {
@@ -43000,7 +43000,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "9e18cdc8f555f05036f6c72e5280fd5571bad8db977ab5183bb8da7bcc950bc7",
     "documents": [
       {
@@ -44294,7 +44294,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "a3be125154f27711f30b4fe926c0d3253f442f5a6d3df842beb2f0c5f6310dbe",
     "documents": [
       {
@@ -44356,7 +44356,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "67cb3d40fb4cdbc5a58982ab542c848ee12489f85c941f4afff6e7e4160875cc",
     "documents": [
       {
@@ -44537,7 +44537,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "d54f7b596cc657d1ad24ab80dde8b2162fe684ded527ecacb885dbd2cd369c3f",
     "documents": [
       {
@@ -45722,7 +45722,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "4648cf86e9938fc7e85b359de42ea5a49800688403531f10630e0a6e9bc1d66c",
     "documents": [
       {
@@ -46056,8 +46056,8 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
-    "content_hash": "39ca23b04950731b374afccff2a81115026825389e185fa62fd65fb825872272",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
+    "content_hash": "eddcf20956435c6d6aa2afe173015fbffd9a8f3146fe709d0164460f46c67d31",
     "documents": [
       {
         "label": "Agenda PDF",
@@ -46081,6 +46081,15 @@
         "label": "Summary PDF",
         "url": "https://www.forsythco.com/app/uploads/2026/09/ZBA_Work_Session_Agenda_Summary_110326.pdf",
         "kind": "agenda",
+        "source": "county",
+        "machine_readable": true,
+        "content_type": null,
+        "size_bytes": null
+      },
+      {
+        "label": "Minutes PDF",
+        "url": "https://www.forsythco.com/app/uploads/2026/09/zbaworkmin_110326-UA.pdf",
+        "kind": "minutes",
         "source": "county",
         "machine_readable": true,
         "content_type": null,
@@ -46144,7 +46153,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "0684f554ca486ce9a41668f91f6dff5784b86601934c3312c5efe751909a325b",
     "documents": [
       {
@@ -46258,8 +46267,8 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
-    "content_hash": "2b9b21a038a21fd111e6736507406d8dfdb290e0484e719b61d18d858a3dd10b",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
+    "content_hash": "c0806da6e74f265a884a59b2a35259f7ecb11c3cc8c6b383e5e08404be098a17",
     "documents": [
       {
         "label": "Agenda PDF",
@@ -46283,6 +46292,15 @@
         "label": "Summary PDF",
         "url": "https://www.forsythco.com/app/uploads/2026/09/ZBA_Regular_Meeting_Agenda_Summary_110326.pdf",
         "kind": "agenda",
+        "source": "county",
+        "machine_readable": true,
+        "content_type": null,
+        "size_bytes": null
+      },
+      {
+        "label": "Minutes PDF",
+        "url": "https://www.forsythco.com/app/uploads/2026/09/zbamin_110326-UA.pdf",
+        "kind": "minutes",
         "source": "county",
         "machine_readable": true,
         "content_type": null,
@@ -46465,7 +46483,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "f170f057c5242cad03a1a5b50d9642b6220d3f62f9f328b641f9a4b264abfe3b",
     "documents": [
       {
@@ -46673,7 +46691,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "d77747da18d83b35b4f03d9265bc3008a9027a1fa754691d5d747d1905e50c3f",
     "documents": [
       {
@@ -48741,7 +48759,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "053169e0830be31e8c191d514498a9febdb3b7f13206e9df10ffe89872f48cb7",
     "documents": [
       {
@@ -48984,7 +49002,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "8f3aeaf3223143422b06f8eec9e6b917a526c293217afc6c234f2c7afbb9a10a",
     "documents": [
       {
@@ -49436,7 +49454,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "7581c0424456a1cb376fa39a53b6ab82a0209205c734240d0c8a8757fb7160f3",
     "documents": [
       {
@@ -50965,7 +50983,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "0bf94376f27f8cc3425f2a438a31fdc1e62b33638919a7af33ddecd99fa5f4fc",
     "documents": [
       {
@@ -51156,7 +51174,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "75ff8a54918759f84dc563b50e5ac30ac982e05ccf32567d44f1c1d5c2684a09",
     "documents": [],
     "items": []
@@ -51181,7 +51199,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "72db35da7f5411508f3d5dc0d51ef9deb79a0766f858114005b4fdccf4aae5de",
     "documents": [
       {
@@ -51216,7 +51234,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "7ecf289af47685c7c941e261ee84743f2daa77a17f849327c30632cee1c9bed7",
     "documents": [
       {
@@ -51482,7 +51500,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "63052d6d6f56a42fcaca37c6e18d1933b8ef9c5fd046af600472267ebe6483b3",
     "documents": [
       {
@@ -51517,7 +51535,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "a257a9a27049c7afb84c87986416393c40fa8e33fc2136b5bf1e571839a4d392",
     "documents": [
       {
@@ -51707,7 +51725,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "9cf50806ff6835618bab3ddd60d2dbe8be64eea84421ee146926bbabd92dc854",
     "documents": [
       {
@@ -51882,7 +51900,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "c8d292ec35c29924e852512ba2a94c49e32317b14d59183107e5ca9775433cc0",
     "documents": [
       {
@@ -51944,7 +51962,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "306ae7a8c8a6ccd07e31620f07aa398cc94d7f4f208d27d5acc83697a064a19f",
     "documents": [
       {
@@ -52388,7 +52406,7 @@
     "agenda_published": true,
     "agenda_status_note": "The county published this agenda only as a PDF, and no numbered items could be read from it. Use the PDF link below.",
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "2da9b331f8ba6631aba8bbd2d65f98eaf88021fffde447308c00746a13b19914",
     "documents": [
       {
@@ -52458,7 +52476,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "6c24b5b6884f3037019c8e33794f2d47eaa20a7e6197363a9a16818f25d9bed0",
     "documents": [
       {
@@ -53430,7 +53448,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "f2e293eb527b7ea43634e2791150d18ed783b715fb9361475fbb7a6aec381482",
     "documents": [
       {
@@ -53466,7 +53484,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "30867c8a507b35951f7de312f4f4c486de71224ea6e7036fab285816bec4ac5c",
     "documents": [
       {
@@ -56364,7 +56382,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "eec88b8c6540917af2ea68e31a753f877beee092bdfcaaf0990a0cfda3a15db8",
     "documents": [
       {
@@ -57767,7 +57785,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "39e7af0d74163b3f98da35fc15600881ca3a151dcc9799259a1e0c2d9ca446f0",
     "documents": [
       {
@@ -58058,7 +58076,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "9c3f53260d76a90500c381a6234cc5e229f7cbdb39d511dc3299a7acf42d6767",
     "documents": [
       {
@@ -58163,7 +58181,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "6d068bbcc04ed56d6ff3a74d4551e778fb4f6f046039458f8cd621c0f0470b6f",
     "documents": [
       {
@@ -58371,7 +58389,7 @@
     "agenda_published": true,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "91e5a087371eca08b1e506ce80b1d2eba2c9f5aec2b8b2db6a1fbad88cae9be3",
     "documents": [
       {
@@ -60815,7 +60833,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "b10ba7943e9a40da9813a87807c52a102e7c106c8a7d089998a462439a572e47",
     "documents": [
       {
@@ -60850,7 +60868,7 @@
     "agenda_published": true,
     "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
     "agenda_derived_from_pdf": true,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "585c9978dc3270e6413799ac12f2ac58910117530cbf7eef26dbde310e96c701",
     "documents": [
       {
@@ -61207,7 +61225,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "6a6630d000a58da32d8282e9cd972a4a4994a388ad0807f0db42b66df1ffd3a9",
     "documents": [
       {
@@ -61273,13 +61291,31 @@
     "civicclerk_agenda_id": null,
     "county_meeting_id": 17579,
     "county_url": "https://www.forsythco.com/meetings/board-of-commissioners-work-session-meeting-11/",
-    "portal_url": null,
-    "agenda_published": false,
-    "agenda_status_note": null,
-    "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
-    "content_hash": "21296728d4156e58c724ec8c8db696be303446d5a5b5f1646ca42b68652d73cf",
+    "portal_url": "https://forsythcoga.portal.civicclerk.com/event/470/files/agenda/5460",
+    "agenda_published": true,
+    "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
+    "agenda_derived_from_pdf": true,
+    "fetched_at": "2026-12-05T14:25:18-05:00",
+    "content_hash": "b243af15f145cc2acb5fc499f139fe711c11fa8727a29269363e47b9ab1ace6b",
     "documents": [
+      {
+        "label": "Agenda PDF",
+        "url": "https://www.forsythco.com/app/uploads/2026/07/Agenda-12.8.2026-Work-Session-UA.pdf",
+        "kind": "agenda",
+        "source": "county",
+        "machine_readable": true,
+        "content_type": null,
+        "size_bytes": null
+      },
+      {
+        "label": "Agenda Packet LINK",
+        "url": "https://forsythcoga.portal.civicclerk.com/event/470/files/agenda/5460",
+        "kind": "portal",
+        "source": "county",
+        "machine_readable": false,
+        "content_type": null,
+        "size_bytes": null
+      },
       {
         "label": "Public Notice PDF",
         "url": "https://www.forsythco.com/app/uploads/2026/07/Public-Notice-12.8.2026-UA.pdf",
@@ -61290,7 +61326,2171 @@
         "size_bytes": null
       }
     ],
-    "items": []
+    "items": [
+      {
+        "number": "I",
+        "outline_path": "I",
+        "title": "Call Meeting to Order",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "II",
+        "outline_path": "II",
+        "title": "Invocation and Pledge of Allegiance",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "III",
+        "outline_path": "III",
+        "title": "Adoption of Agenda",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "IV",
+        "outline_path": "IV",
+        "title": "Announcements and Reports",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "V",
+        "outline_path": "V",
+        "title": "Items for Consideration and Discussion",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "LLC",
+        "outline_path": "LLC",
+        "title": "in the amount of $479,752.13 for Solid Waste Collection Services for various",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [
+          479752
+        ],
+        "large_dollar": true,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VI",
+        "outline_path": "VI",
+        "title": "Recess Work Session",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VII",
+        "outline_path": "VII",
+        "title": "Executive Session",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VIII",
+        "outline_path": "VIII",
+        "title": "Open Session following Executive Session",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-08-december-8-2026-agenda-boc-work-session",
+    "body": "December 8, 2026 Agenda BOC",
+    "meeting_type": "Work Session",
+    "title": "December 8, 2026 Agenda BOC Work Session",
+    "date": "2026-12-08",
+    "start_time": "14:00",
+    "start_iso": "2026-12-08T14:00:00-05:00",
+    "location": null,
+    "sources": [
+      "civicclerk"
+    ],
+    "civicclerk_event_id": 470,
+    "civicclerk_agenda_id": 404,
+    "county_meeting_id": null,
+    "county_url": null,
+    "portal_url": "https://forsythcoga.portal.civicclerk.com/event/470/files",
+    "agenda_published": true,
+    "agenda_status_note": null,
+    "agenda_derived_from_pdf": false,
+    "fetched_at": "2026-12-05T14:25:18-05:00",
+    "content_hash": "983b5cdc8782e62d6bc60daf2fa731049ee3b42d468b01ccbd23a9df8cefe403",
+    "documents": [
+      {
+        "label": "CivicClerk portal page for this meeting",
+        "url": "https://forsythcoga.portal.civicclerk.com/event/470/files",
+        "kind": "portal",
+        "source": "civicclerk",
+        "machine_readable": false,
+        "content_type": null,
+        "size_bytes": null
+      },
+      {
+        "label": "Agenda 12.8.2026 Work Session",
+        "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5460,plainText=false)",
+        "kind": "agenda",
+        "source": "civicclerk",
+        "machine_readable": true,
+        "content_type": "application/pdf",
+        "size_bytes": null
+      },
+      {
+        "label": "Agenda 12.8.2026 Work Session (plain text)",
+        "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5460,plainText=true)",
+        "kind": "transcript",
+        "source": "civicclerk",
+        "machine_readable": true,
+        "content_type": "text/plain",
+        "size_bytes": null
+      },
+      {
+        "label": "Agenda Packet 12.8.2026 Work Session",
+        "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5463,plainText=false)",
+        "kind": "packet",
+        "source": "civicclerk",
+        "machine_readable": true,
+        "content_type": "application/pdf",
+        "size_bytes": null
+      }
+    ],
+    "items": [
+      {
+        "number": "I",
+        "outline_path": "I",
+        "title": "Call Meeting to Order",
+        "level": 0,
+        "source_item_id": 19024,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "II",
+        "outline_path": "II",
+        "title": "Invocation and Pledge of Allegiance",
+        "level": 0,
+        "source_item_id": 19025,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "III",
+        "outline_path": "III",
+        "title": "Adoption of Agenda",
+        "level": 0,
+        "source_item_id": 19026,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "IV",
+        "outline_path": "IV",
+        "title": "Announcements and Reports",
+        "level": 0,
+        "source_item_id": 19032,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "V",
+        "outline_path": "V",
+        "title": "Items for Consideration and Discussion",
+        "level": 0,
+        "source_item_id": 19029,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": [
+          {
+            "number": "1",
+            "outline_path": "V.1",
+            "title": "Board consideration and adoption of the 2026 Parks & Recreation Comprehensive Master Plan and Strategic Plan for the Department of Parks & Recreation - Director, Department of Parks & Recreation",
+            "level": 1,
+            "source_item_id": 21550,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "FCPR Master Plan_Single Pg_95%_20261125_UPDATED",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38682)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 43216457
+              },
+              {
+                "label": "X_Appendix_v47_DRAFT",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38683)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 5918209
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "2",
+            "outline_path": "V.2",
+            "title": "Board consideration and approval to award Bid 27-24-5211 to Deluxe Athletics, LLC in the amount of $2,395,360.00 for the Synthetic Turf Replacement project for the Department of Parks & Recreation with approval of the associated Construction Services Agreement – Director, Department of Parks & Recreation",
+            "level": 1,
+            "source_item_id": 21476,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "BID TAB 27-24-5211",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38482)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 193043
+              },
+              {
+                "label": "Deluxe Athletics Construction Services Agreement_Signed",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38512)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1007579
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              2395360
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "3",
+            "outline_path": "V.3",
+            "title": "Board consideration of the 2027 ICP Software License Agreement between Liberty Vote USA, Inc. and Forsyth County for software licenses for existing voting equipment - Director, Department of Voter Registrations & Elections",
+            "level": 1,
+            "source_item_id": 21209,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Liberty Vote ICP Software License Agreement",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=37688)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 230984
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "ballot"
+            ],
+            "children": []
+          },
+          {
+            "number": "4",
+            "outline_path": "V.4",
+            "title": "Board consideration and authorization to apply for the Georgia County Election Readiness Grant from the Georgia Secretary of State Election Division through House Bill 973 (Georgia's Amended FY2026 Appropriations Act) in the amount of $350,413.24 with no required match - Director, Department of Voter Registrations & Elections",
+            "level": 1,
+            "source_item_id": 21551,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Grant Synopsis Form - GA Election Grant",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38659)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size_bytes": 22366
+              },
+              {
+                "label": "Forsyth Grant Application - filled",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38660)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 141698
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              350413
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "ballot"
+            ],
+            "children": []
+          },
+          {
+            "number": "5",
+            "outline_path": "V.5",
+            "title": "Board consideration and approval to renew various Annual Agreements for Calendar Year 2027 as presented - Director, Department of Procurement",
+            "level": 1,
+            "source_item_id": 21469,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Annual Renewals",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38444)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 60071
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "6",
+            "outline_path": "V.6",
+            "title": "Board consideration of and authorization for the Chairman to execute subgrant agreements between the Georgia Transportation Efficiency Authority (formerly known as the Atlanta-Region Transit Link Authority) and Forsyth County, to execute the Federal Transit Administration FY 2026 Certifications and Assurances, and approve Budget Resolutions to accept and appropriate the FTA Section 5307 Urbanized Area Formula Grant funding totaling $5,056,345. Staff requests this Item be considered on a \" Time Sensitive\" basis – Grants Manager, Department of Finance",
+            "level": 1,
+            "source_item_id": 21334,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "FY 25 26 GTEA-FORSYTH-Subgrant Agreement",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38092)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 893691
+              },
+              {
+                "label": "FY 27-20261015.GTEA-FORSYTH-Subgrant Agreement",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38093)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 951301
+              },
+              {
+                "label": "Public Transportation Grant Award_2025-2026 Budget Resolution",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38586)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 129612
+              },
+              {
+                "label": "Public Transportation Grant Award_2026-2027 Budget Resolution",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38655)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 130009
+              },
+              {
+                "label": "FY26-certifications for Chair's Signature",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38681)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 332548
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              5056345
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "taxes"
+            ],
+            "children": []
+          },
+          {
+            "number": "7",
+            "outline_path": "V.7",
+            "title": "Board consideration and approval of a Task Order with STV in the amount of $66,550.00 for Settingdown Road Traffic Study - Deputy Director, Department of Engineering",
+            "level": 1,
+            "source_item_id": 21451,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Forsyth - Settingdown Rd Traffic Concept Scope 2 TASK ORDER (002)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38408)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1101563
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              66550
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "8",
+            "outline_path": "V.8",
+            "title": "Board consideration and approval to award RFP 27-18-3150 to Jacobs Engineering Group Inc. for Environmental Monitoring and Watershed Support Services with approval of the associated General Services Agreement – Deputy Director, Department of Engineering",
+            "level": 1,
+            "source_item_id": 21536,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Jacobs Environmental Monitoring and Watershed Support Services Agreement (final)_signed",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38630)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 3685759
+              },
+              {
+                "label": "Jacobs Technical Proposal Forsyth County Environmental Monitoring and Watershed Support Services (2)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38631)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 10156094
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "9",
+            "outline_path": "V.9",
+            "title": "Board consideration and authorization to apply for the State of Georgia Fiscal Year 2027 Local Maintenance & Improvement Grant (LMIG) for an amount not to exceed $3,830,679.33 with a required match up to $1,641,719.71 with authorization for the Chairman to execute any related application documents. Staff requests this Item be considered on a \" Time Sensitive \" basis - Deputy Director, Department of Engineering",
+            "level": 1,
+            "source_item_id": 21523,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 LMIG GDOT Letter",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38582)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 100949
+              },
+              {
+                "label": "2027 Grant Synopsis",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38583)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 52779
+              },
+              {
+                "label": "2027 Affidavit and Cert",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38584)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 78086
+              },
+              {
+                "label": "2027 Certification of Compliance",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38585)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 37173
+              },
+              {
+                "label": "LMIG letter with exhibit",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38671)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 281359
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              3830679,
+              1641720
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "10",
+            "outline_path": "V.10",
+            "title": "Board consideration and approval to award Quote 27-22-1620 to Lanier Exterminating Service, Inc in the amount of $10,895.04 for Pest Control and Mosquito Mitigation Services at various County locations with approval of the associated General Services Agreement - Director, Department of Public Facilities",
+            "level": 1,
+            "source_item_id": 21519,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Quote Tab",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38575)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 3438547
+              },
+              {
+                "label": "27-22-1620 Quote Pest Control and Mosquito Mitigation Services signed",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38574)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 10125661
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              10895
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "11",
+            "outline_path": "V.11",
+            "title": "Board consideration and approval to award Bid 27-26-1620 to Red Oak Sanitation, LLC. in the amount of $479,752.13 for Solid Waste Collection Services for various County Facilities with approval of the associated General Services Agreement - Director, Department of Public Facilities",
+            "level": 1,
+            "source_item_id": 21530,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "27-26-1620 Bid Tab Signed",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38620)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 69868
+              },
+              {
+                "label": "General Services Agreement Bid 27-26-1620 Signed",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38621)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 3016033
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              479752
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "12",
+            "outline_path": "V.12",
+            "title": "Board consideration and approval for the lease of two (2) new multifunction printers through Canon USA, Inc. via the Georgia Statewide Contract #99999-SPD0000207-007 for the Department of Public Facilities with approval of the associated User Agency Lease Agreement and with authorization for the County Manager to execute documents in furtherance of same. Staff requests this Item be considered on a \" Time Sensitive \" basis - Director, Department of Public Facilities",
+            "level": 1,
+            "source_item_id": 21473,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "SAA10242026(FORSYTH CTY)Rev (1)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38665)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 3274846
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "13",
+            "outline_path": "V.13",
+            "title": "Board consideration and approval of the Seventh Amendment to the Amended and Restated Services Agreement with T.Y. Lin International in the amount of $311,951.99 for design support during construction services for the Post Road South Widening Project (PEW22, GDOT PI No. 0006915) - Director, Department of Capital Projects",
+            "level": 1,
+            "source_item_id": 21534,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "ForsythCounty_TYLin_PostRoad_Seventh Amendment_20261130",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38672)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 2111528
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              311952
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "14",
+            "outline_path": "V.14",
+            "title": "Board consideration and conditional approval to award Bid 26-80-1514 to FS Scarbrough, LLC in the amount of $52,434,250.00 for the Post Road South Widening, SR9/S Atlanta Road to CR5/Kelly Mill Road project (GDOT PI No. 0006915) with County Manager authority to sign upon GDOT authorization - Director, Department of Capital Projects",
+            "level": 1,
+            "source_item_id": 21556,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "26-80-1514 Bid Tab",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38684)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 65939
+              },
+              {
+                "label": "Bid 26-80-1514_Road Construction Services Agreement_Post Road South Widening_FSSCARBROUGH",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38687)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 13298120
+              },
+              {
+                "label": "FS Scarbrough Complete Bid Submission",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38688)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 13042799
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              52434250
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "15",
+            "outline_path": "V.15",
+            "title": "Board consideration and approval of Change Order #42 with Vertical Earth, Inc. (Contract # 1202000030) in the amount of $66,246.94 regarding the SR369 Widening/SR 400 Interchange Project (PEW29) for additional permanent erosion control on two of the SR 400 interchange ramps. Staff requests this Item be considered on a “ Time Sensitive ” basis – Director, Department of Capital Projects",
+            "level": 1,
+            "source_item_id": 21535,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Change Order No. 42 - UOC 11-13-2026 (Revised on 12.01.26)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38664)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1241644
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              66247
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "16",
+            "outline_path": "V.16",
+            "title": "Board consideration and approval of Commitment Change Order #001 to agreement RFP 26-64-1514, Design Services for SPLOST IX Bundle 6 Projects (effective June 18, 2026) with Holt Consulting Company, LLC in the amount of $147,015.77 for SPLOST IX Bundle 6 Projects – Transportation Project Manager (Lawson), Department of Capital Projects",
+            "level": 1,
+            "source_item_id": 21422,
+            "fiscal_impact": null,
+            "attachments": [],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              147016
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "taxes"
+            ],
+            "children": []
+          },
+          {
+            "number": "17",
+            "outline_path": "V.17",
+            "title": "Board consideration and approval of Commitment Change Order #003 with MAPP, LLC for the Bennett Park Redevelopment project in the credit amount of $26,998.00 - Senior Project Manager (Madsen), Department of Capital Projects",
+            "level": 1,
+            "source_item_id": 21539,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "CCO #003 Bennett Park Time Extension & Field Work Credit",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38646)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 199187
+              },
+              {
+                "label": "TIME IMPACT ANALYSIS 01 - VARIOUS IMPACTS - BENNET PARK - 08.21.2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38656)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 784229
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              26998
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "18",
+            "outline_path": "V.18",
+            "title": "Board consideration and approval of the annual Microsoft License agreement with Forsyth County in the amount of $1,120,875.79 with approval of the associated Budget Resolution in the amount of $200,875.79. Staff requests this Item be considered on a \" Time Sensitive\" basis – CIO, Department of IS&T",
+            "level": 1,
+            "source_item_id": 21449,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "IS&T Microsoft Maintenance Agreement Budget Resolution (FY 2027)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38467)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 151895
+              },
+              {
+                "label": "Forsyth County PKG01415215_encrypted_",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38468)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 730031
+              },
+              {
+                "label": "State of Georgia Copy(1)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38469)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1084314
+              },
+              {
+                "label": "US_QUOTE_1035072686129.1",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38470)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 109810
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              1120876,
+              200876
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "taxes"
+            ],
+            "children": []
+          },
+          {
+            "number": "19",
+            "outline_path": "V.19",
+            "title": "Board consideration and approval of a Master Services Agreement and a one-year Consulting Services Agreement with Patriot Consulting Services in the amount of $47,988.00. Staff requests this Item be considered on a \" Time Sensitive\" basis – CIO, Department of IS&T",
+            "level": 1,
+            "source_item_id": 21450,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Patriot Consulting Technology Group LLC_2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38691)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 918245
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              47988
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "20",
+            "outline_path": "V.20",
+            "title": "Board consideration and approval of a contract with Sanborn, in the amount of $56,709.00, for the acquisition of LiDAR elevation data to be collected in 2027. Staff requests this Item be considered on a \" Time Sensitive \" basis - Manager, GIS Department",
+            "level": 1,
+            "source_item_id": 21532,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Sanborn LiDAR Addendum and Attachments_FINAL - signed by CEO",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38680)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1537026
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              56709
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "21",
+            "outline_path": "V.21",
+            "title": "Board consideration and approval of Quote - 3896815 from Motorola Solutions in the amount of $424,549.80 for the Motorola Quote for 45 N70s with charger, Cord RSM, RM and incentives for the Sheriff's Office SWAT. Staff requests this Item be considered on a \" Time Sensitive\" basis - Director, Emergency Agency Management",
+            "level": 1,
+            "source_item_id": 21547,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "45 N70 45 Cord RSM RM 90 extra battery RM 111326 Approved",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38642)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 514807
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              424550
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "policing"
+            ],
+            "children": []
+          },
+          {
+            "number": "22",
+            "outline_path": "V.22",
+            "title": "Board consideration and approval of the Motorola Solutions, Inc. Software Upgrade Agreement (SAU II) and Maintenance Agreement in the amount of $5,333,255.76 for the Public Safety Radio Communications Maintenance & Software Upgrades for calendar years 2027 through 2031 for the Emergency Management Agency/911 Department – Director, Emergency Management Agency",
+            "level": 1,
+            "source_item_id": 21461,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "MotorolaSUAII_Addendum_111926_DS Signed & Notarized & Attested (1)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38426)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 2958023
+              },
+              {
+                "label": "Motorola Sole Source Justification",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38427)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 114197
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              5333256
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "policing"
+            ],
+            "children": []
+          },
+          {
+            "number": "23",
+            "outline_path": "V.23",
+            "title": "Board consideration and authorization to apply for the Georgia Emergency Management and Homeland Security Agency (GEMHSA) FY2026 Local Emergency Management Performance Grant (EMPG) in the amount of $50,000.00 with a required match of $50,000.00 – Director, Emergency Management Agency",
+            "level": 1,
+            "source_item_id": 21521,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "NOFO-FY26 EMPG",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38577)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1163703
+              },
+              {
+                "label": "Grant Synopsis-FY26 EMPG",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38578)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 791174
+              },
+              {
+                "label": "Certifications-FY26 EMPG",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38581)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 150995
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              50000
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "policing"
+            ],
+            "children": []
+          },
+          {
+            "number": "24",
+            "outline_path": "V.24",
+            "title": "Board consideration and approval of a 3-Year Professional Services Agreement with INSIGHT PUBLIC SECTOR, INC. (“Insight”), and NEEDL, INC. d/b/a AURELIAN (“Aurelian”) in the amount of $197,331.00 to perform PSAP Non-Emergency Call Automation with approval of a Budget Resolution - Director, Emergency Management Agency",
+            "level": 1,
+            "source_item_id": 21485,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "FoCo-Aurelian_Addendum and Exhibits vSigned_112326 - signed-2",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38523)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1195788
+              },
+              {
+                "label": "EMA - Insight_Aurelian Contract Agreement-Budget Resolution",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38661)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 163520
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              197331
+            ],
+            "large_dollar": true,
+            "long_term": true,
+            "long_term_reason": "3-Year",
+            "topics": [
+              "taxes"
+            ],
+            "children": []
+          },
+          {
+            "number": "25",
+            "outline_path": "V.25",
+            "title": "Board consideration and approval of salary supplement adjustments for Judges of the Probate and Magistrate Court to recognize cost of living adjustments to the 2027 salary supplement as provided to all other county employees - Director, Department of Employment Services",
+            "level": 1,
+            "source_item_id": 21545,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Chambless_2027 salary calculation worksheet",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38689)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 318855
+              },
+              {
+                "label": "Weeks-Marisko_2027 salary calculation worksheet",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38690)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 249048
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "26",
+            "outline_path": "V.26",
+            "title": "Board consideration and approval of a new Team Leader position to support active adult programming in the Senior Services Department with approval of a Budget Resolution authorizing amendment of the 2027 budget for salary, benefits, and computer equipment for $84,261.00 — Director, Department of Employment Services",
+            "level": 1,
+            "source_item_id": 21537,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Position Form - Senior Services Team Leader New Position Request",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38639)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 200861
+              },
+              {
+                "label": "Senior Services - Request for One Position",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38657)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 154753
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              84261
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "taxes"
+            ],
+            "children": []
+          },
+          {
+            "number": "27",
+            "outline_path": "V.27",
+            "title": "Board consideration and approval of an Agreement Extension Amendment with Peachtree Immediate Care, LLC for As-Needed Pre-Employment Physicals and Drug Testing Services under RFP 21-171-1512 through June 30, 2027 - Risk & Safety Manager, Department of Employment Services",
+            "level": 1,
+            "source_item_id": 21538,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027_PRE EMPLOYMENT PHYSICALS & DRUG TESTING_Forsyth County Extension Amendment",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38633)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 158907
+              },
+              {
+                "label": "Peachtree Immediate Care Pre-Employment Physicals and Drug Testing Final",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38634)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 2613716
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "28",
+            "outline_path": "V.28",
+            "title": "Board consideration and approval of an Agreement Extension Amendment with Peachtree Immediate Care, LLC for As-Needed DOT and FTA Drug Testing Services under RFP 21-173-1550 through June 30, 2027- Risk & Safety Manager, Department of Employment Services",
+            "level": 1,
+            "source_item_id": 21533,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 DOT FTA Forsyth County Extension Amendment",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38632)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 280853
+              },
+              {
+                "label": "Peachtree Immediate Care DOT and FTA Drug Testing Final",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38623)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 2559053
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "29",
+            "outline_path": "V.29",
+            "title": "Board consideration and approval of Invoice A27211 with Georgia 811 Utilities Protection Center Inc. d/b/a Georgia 811 in the amount of $60,981.97 for the 2027 Annual Membership Fee - Director, Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21421,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Invoice_A27211_from_Utilities_Protection_Center_Inc_DBA_Georgia_811 (1)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38312)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 37273
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              60982
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "30",
+            "outline_path": "V.30",
+            "title": "Board consideration and approval to renew the Joint Funding Agreement with the U.S. Department of the Interior, U.S. Geological Survey, in the amount of $61,900.00 for 2027 Stream Flow Monitoring of Dick Creek at Old Atlanta Road, Big Creek at Hwy 9, and Chattahoochee River upstream and downstream of McGinnis Ferry Road with authorization for the County Manager to sign - Director, Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21420,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "USGS 2027 Agreement",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38311)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 675450
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              61900
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "31",
+            "outline_path": "V.31",
+            "title": "Board consideration and approval to award Bid 27-01-3350 to Townley Construction Company, Inc. for Emergency/Non-Emergency Water and Sewer Line Repairs As-Needed for the Department of Water and Sewer with approval of the associated General Services Agreement – Deputy Director (Ramirez), Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21454,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Bid Tab 27-01-3350 Water & Sewer Line Repairs",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38416)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 65970
+              },
+              {
+                "label": "Bid 27-01-3350 Townley Construction Co Inc Service Agreement",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38418)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 856577
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "32",
+            "outline_path": "V.32",
+            "title": "Board consideration and approval to award Bid 27-01-3350 to HD Excavations & Utilities, LLC for Emergency/Non-Emergency Water and Sewer Line Repairs As-Needed for the Department of Water and Sewer with approval of the associated services agreement – Deputy Director (Ramirez), Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21455,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Bid Tab 27-01-3350 Water & Sewer Line Repairs",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38419)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 65970
+              },
+              {
+                "label": "HD Excavation Utilities LLC Submission",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38420)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 3664248
+              },
+              {
+                "label": "Bid 27-01-3350 HD Excavation Utilities HD Service Agreement Signed",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38422)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1358774
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "33",
+            "outline_path": "V.33",
+            "title": "Board consideration and approval to award Quote 27-25-3300 to Mill Creek Environmental Services, LLC for Sewer Spill Monitoring Services with approval of the associated General Services Agreement – Deputy Director (Ramirez), Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21520,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "General Services Agreement - Sewer Spill Monitoring - Mill Creek Environmental (signed)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38576)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1447255
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "34",
+            "outline_path": "V.34",
+            "title": "Board approval of a Sole Source Purchase from Pump & Process Equipment Company, Inc. in the amount of $171,313.00 for three (3) KSB replacement pumps for the Fowler Water Reclamation Facility – Deputy Director (Ramirez), Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21524,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "26-5033G Folwer RAS Replacement November 16, 2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38587)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 209305
+              },
+              {
+                "label": "KSB Sole Representative Letter - Pump and Process - 2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38588)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 227846
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              171313
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "35",
+            "outline_path": "V.35",
+            "title": "Board approval of a Sole Source Purchase from Pump & Process Equipment Company, Inc. in the amount of $82,150.00 for one (1) KSB replacement pumps for the James Creek Water Reclamation Facility – Deputy Director (Ramirez), Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21525,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "26-5037G4 James Creek IPS Replacement November 20, 2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38589)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 210705
+              },
+              {
+                "label": "KSB Sole Representative Letter - Pump and Process - 2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38590)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 227846
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              82150
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "36",
+            "outline_path": "V.36",
+            "title": "Board approval of a Sole Source Purchase from Pump & Process Equipment Company, Inc. in the amount of $68,282.00 for one (1) KSB replacement pump for the Shakerag Water Reclamation Facility – Deputy Director (Ramirez), Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21526,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "26-5018G Shakerag Sulzer Replacement October 5, 2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38591)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 209049
+              },
+              {
+                "label": "KSB Sole Representative Letter - Pump and Process - 2026",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38592)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 227846
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              68282
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "37",
+            "outline_path": "V.37",
+            "title": "Board consideration and approval of Change Order No. 2 to IDQ-034 with Lanier Contracting Company under the Indefinite Quantity Mechanical Contractor Contract (Contract No. 1202500002) in the amount of $73,095.43 for revisions to the scope of work associated with the Antioch Water Treatment Plant Backwash Pump Redundancy project - Deputy Director (Ramirez), Department of Water and Sewer",
+            "level": 1,
+            "source_item_id": 21531,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "IDQ-034 Antioch WTP Backwash Pump Redundancy CO 002",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38628)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1326874
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              73095
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "38",
+            "outline_path": "V.38",
+            "title": "Board consideration and acceptance of the 2026 Georgia Department of Agriculture's Dog and Cat Sterilization (DCSP) Grant award in the amount of $10,000.00 with no required match to fund dog and cat sterilization procedures for the Pet Adoption and Resource Center with approval of a Budget Resolution - Chief of Staff, Sheriff Office",
+            "level": 1,
+            "source_item_id": 21553,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Grant Synopsis-Dog and Cat Sterilization Program (DCSP)",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38673)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size_bytes": 22034
+              },
+              {
+                "label": "158 - 2026 DCSP Grant Agreement - Forsyth County Animal Shelter",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38674)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size_bytes": 49084
+              },
+              {
+                "label": "Pet Adoption & Resource Ctr. (Sterilization) Budget Resolution",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38675)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 167303
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              10000
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [
+              "taxes"
+            ],
+            "children": []
+          },
+          {
+            "number": "39",
+            "outline_path": "V.39",
+            "title": "Board consideration and approval of the FY 2027 Nonprofit Services Agreement in the amount of $110,000.00, between CASA of Forsyth County, Inc. and Forsyth County - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21541,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_CASA",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38635)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 11371319
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              110000
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "40",
+            "outline_path": "V.40",
+            "title": "Board consideration and approval of the FY 2027 Nonprofit Services Agreement between Bald Ridge Lodge, Inc. and Forsyth County - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21486,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_Bald Ridge Lodge Inc",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38524)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 206999
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "41",
+            "outline_path": "V.41",
+            "title": "Board consideration and approval of the FY 2027 Nonprofit Services Agreement between Child Advocacy Center of Forsyth County and Forsyth County in the amount of $200,000.00 - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21542,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_CAC",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38638)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 643283
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              200000
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "42",
+            "outline_path": "V.42",
+            "title": "Board consideration and approval of the FY 2027 Nonprofit Services Agreement between Children's Center for Hope and Healing, Inc. and Forsyth County in the amount of $22,000.00 - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21543,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_CCHH",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38640)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 3616368
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              22000
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "43",
+            "outline_path": "V.43",
+            "title": "Board consideration and approval of the FY 2027 Nonprofit Services Agreement between Forsyth County Family Haven, Inc. and Forsyth County in the amount of $46,000.00 - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21544,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_Family Haven",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38641)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 615019
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              46000
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "44",
+            "outline_path": "V.44",
+            "title": "Board consideration and approval of the FY 2027 Annual Nonprofit Services Agreement between Jesse's House, Inc. and Forsyth County - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21546,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_Jesse's House",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38647)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 667686
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "45",
+            "outline_path": "V.45",
+            "title": "Board consideration and approval of the FY 2027 Nonprofit Services Agreement between Forsyth County Department of Family and Childrens Services and Forsyth County in the amount of $160,000.00 - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21548,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_DFACS",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38643)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 220345
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              160000
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "46",
+            "outline_path": "V.46",
+            "title": "Board consideration and approval of the FY 2027 Nonprofit Services Agreement between Avita Community Partners and Forsyth County in the amount of $119,711.00 - Assistant Director, Department of Finance",
+            "level": 1,
+            "source_item_id": 21549,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "2027 Nonprofit Services Agreement_Avita",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38650)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 2204164
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              119711
+            ],
+            "large_dollar": true,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "47",
+            "outline_path": "V.47",
+            "title": "Board discussion and possible direction regarding amendments to the Unified Development Code related to grocery stores - Planner II, Department of Planning and Community Development",
+            "level": 1,
+            "source_item_id": 21459,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Redlines for Grocery Stores",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38429)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 1775128
+              },
+              {
+                "label": "Grocery Stores",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38423)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+                "size_bytes": 432351
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "48",
+            "outline_path": "V.48",
+            "title": "Board discussion and possible direction regarding amendments to the Unified Development Code and Ordinance 73 related to mass grading - Planning Manager, Department of Planning and Community Development",
+            "level": 1,
+            "source_item_id": 21458,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "Mass Grading Outline",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38425)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 158301
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "49",
+            "outline_path": "V.49",
+            "title": "Board consideration and approval of a Conveyance Agreement between Forsyth County and Bennetts Bridge at Freedom Mill Inc. for a 2019 Ford surplus bus VIN 1FDEE3FSOKDC35801 with an estimated value of $13,640.00 - County Manager",
+            "level": 1,
+            "source_item_id": 21562,
+            "fiscal_impact": null,
+            "attachments": [],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [
+              13640
+            ],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          },
+          {
+            "number": "50",
+            "outline_path": "V.50",
+            "title": "Board consideration of clarifying/interpreting language regarding zoning condition 5 of ZA4298. The state condition is that \" all stormwater management facilities shall be located in the rear yard... \" Clarification/interpretation is sought as to whether that condition would preclude a bio detention facility being in the front yard. The County Attorney is seeking direction regarding whether the Board will interpret/clarify the condition, or whether a zoning condition amendment is required - County Attorney",
+            "level": 1,
+            "source_item_id": 21563,
+            "fiscal_impact": null,
+            "attachments": [
+              {
+                "label": "boc_decision_za4298",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38762)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 680918
+              },
+              {
+                "label": "concept_plan_za4298",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38763)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 989670
+              },
+              {
+                "label": "FW_ Tuesday work session zoning condition Item",
+                "url": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=38764)",
+                "kind": "attachment",
+                "source": "civicclerk",
+                "machine_readable": true,
+                "content_type": "application/pdf",
+                "size_bytes": 3825970
+              }
+            ],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "VI",
+        "outline_path": "VI",
+        "title": "Recess Work Session",
+        "level": 0,
+        "source_item_id": 19030,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VII",
+        "outline_path": "VII",
+        "title": "Executive Session",
+        "level": 0,
+        "source_item_id": 19027,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VIII",
+        "outline_path": "VIII",
+        "title": "Open Session following Executive Session",
+        "level": 0,
+        "source_item_id": 19031,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": [
+          {
+            "number": "1",
+            "outline_path": "VIII.1",
+            "title": "Board consideration and approval of Consent Order and Final Judgment for Tax Parcel No. 059 542 in the Post Road Widening Project, Parcel 43 (Parcel Owner: Midgard Self Storage Cumming GA Two, LLC). Staff requests this Item be considered on a \"Time Sensitive\" basis - County Attorney",
+            "level": 1,
+            "source_item_id": 21460,
+            "fiscal_impact": null,
+            "attachments": [],
+            "under_consent": false,
+            "consent_reason": null,
+            "dollar_amounts": [],
+            "large_dollar": false,
+            "long_term": false,
+            "long_term_reason": null,
+            "topics": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "IX",
+        "outline_path": "IX",
+        "title": "Adjournment",
+        "level": 0,
+        "source_item_id": 19028,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      }
+    ]
   },
   {
     "slug": "2026-12-09-comprehensive-plan-public-input-meeting",
@@ -61312,7 +63512,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "9cdd7433f8ce7757585631d4b7548b91cbeca43f76c351e069d2cd8933baf7a1",
     "documents": [
       {
@@ -61344,13 +63544,237 @@
     "county_meeting_id": 22808,
     "county_url": "https://www.forsythco.com/meetings/board-of-assessors-regular-meeting-200-pm-2/",
     "portal_url": null,
-    "agenda_published": false,
-    "agenda_status_note": null,
-    "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
-    "content_hash": "8d4db4ead7a38c332361d71ea986a00450014a75c97d1f8d7fd7ef18f1a50159",
-    "documents": [],
-    "items": []
+    "agenda_published": true,
+    "agenda_status_note": "The items below were read automatically from the county's agenda PDF, which has no machine-readable structure. Numbering follows the PDF, but nesting and any item the extractor could not read are not shown. The PDF linked below is the complete document.",
+    "agenda_derived_from_pdf": true,
+    "fetched_at": "2026-12-05T14:25:18-05:00",
+    "content_hash": "b7a43a293c3076de207b3c1d87ab36904370e3541caf3f668171e5cd378fb9bf",
+    "documents": [
+      {
+        "label": "Public Notice PDF",
+        "url": "https://www.forsythco.com/app/uploads/2026/12/PUBLIC-NOTICE-December-10-2026-UA.pdf",
+        "kind": "notice",
+        "source": "county",
+        "machine_readable": true,
+        "content_type": null,
+        "size_bytes": null
+      },
+      {
+        "label": "Agenda PDF",
+        "url": "https://www.forsythco.com/app/uploads/2026/12/Agenda-December-10-2026-UA.pdf",
+        "kind": "agenda",
+        "source": "county",
+        "machine_readable": true,
+        "content_type": null,
+        "size_bytes": null
+      }
+    ],
+    "items": [
+      {
+        "number": "I",
+        "outline_path": "I",
+        "title": "Call the meeting to order",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "II",
+        "outline_path": "II",
+        "title": "Invocation and Pledge of Allegiance",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "III",
+        "outline_path": "III",
+        "title": "Adoption of Agenda",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "IV",
+        "outline_path": "IV",
+        "title": "Adoption of Minutes from 11/12/26 regular meeting",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "V",
+        "outline_path": "V",
+        "title": "Personal Property",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "1",
+        "outline_path": "1",
+        "title": "A81 – Withdrawn Appeals",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VI",
+        "outline_path": "VI",
+        "title": "Real Property",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "1",
+        "outline_path": "1",
+        "title": "Commercial a) A2 – No Change Forward to Board of Equalization b) HO – No Change Forward to Hearing Officer c) A4 – 30 Day Change of Assessment",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "outline_path": "2",
+        "title": "Residential a) A2 – No Change Forward to Board of Equalization",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "B",
+        "outline_path": "B",
+        "title": "Exempt Property Application PARID 256-026",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VII",
+        "outline_path": "VII",
+        "title": "Executive Session",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      },
+      {
+        "number": "VIII",
+        "outline_path": "VIII",
+        "title": "Discussion: Appeal Request Policy – Process After 30 Day Letter Sent",
+        "level": 0,
+        "source_item_id": null,
+        "fiscal_impact": null,
+        "attachments": [],
+        "under_consent": false,
+        "consent_reason": null,
+        "dollar_amounts": [],
+        "large_dollar": false,
+        "long_term": false,
+        "long_term_reason": null,
+        "topics": [],
+        "children": []
+      }
+    ]
   },
   {
     "slug": "2026-12-14-comprehensive-plan-public-input-meeting",
@@ -61372,7 +63796,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "56d346c3de7bd5060e64005baa7f7f0f4911f330f10288e4f49b29ed04b7e743",
     "documents": [
       {
@@ -61407,7 +63831,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "1e5eaf11baada626ddf1338b84e98ac73ec6ad4859997f8472110289a87d0aa2",
     "documents": [],
     "items": []
@@ -61432,7 +63856,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "37757094e7269d1be1581207a172ea8a605bb6505bede419db1c8ae49ae3dd58",
     "documents": [],
     "items": []
@@ -61457,7 +63881,7 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "e1d7f639668a40e10550971d3b961bd6b1489bcc90854912983f4d3d10e2637f",
     "documents": [],
     "items": []
@@ -61482,8 +63906,33 @@
     "agenda_published": false,
     "agenda_status_note": null,
     "agenda_derived_from_pdf": false,
-    "fetched_at": "2026-12-04T14:49:02-05:00",
+    "fetched_at": "2026-12-05T14:25:18-05:00",
     "content_hash": "67607489ca374d0a9eae39934f40680c7034d1606bbb65a3efddd8ee0a291833",
+    "documents": [],
+    "items": []
+  },
+  {
+    "slug": "2027-02-03-parks-rec-advisory-board-meeting",
+    "body": "Parks & Rec Advisory Board",
+    "meeting_type": "Meeting",
+    "title": "Parks & Rec Advisory Board Meeting",
+    "date": "2027-02-03",
+    "start_time": "18:30",
+    "start_iso": "2027-02-03T18:30:00-05:00",
+    "location": "Fowler Park Rec Center",
+    "sources": [
+      "county"
+    ],
+    "civicclerk_event_id": null,
+    "civicclerk_agenda_id": null,
+    "county_meeting_id": 22193,
+    "county_url": "https://www.forsythco.com/meetings/parks-rec-advisory-board-meeting/",
+    "portal_url": null,
+    "agenda_published": false,
+    "agenda_status_note": null,
+    "agenda_derived_from_pdf": false,
+    "fetched_at": "2026-12-05T14:25:18-05:00",
+    "content_hash": "adf23e6b42607dd335e304575b1433e1505fa945e7c5b3763fe84817f952f5be",
     "documents": [],
     "items": []
   }
