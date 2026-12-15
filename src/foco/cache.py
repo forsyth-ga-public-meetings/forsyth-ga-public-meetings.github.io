@@ -17,11 +17,16 @@ from zoneinfo import ZoneInfo
 
 from .config import Config
 from .model import Meeting, slugify
+from .normalize import normalize_meeting
 
 log = logging.getLogger(__name__)
 
 CACHE_FILE = "meetings.json"
 LEDGER_FILE = "slugs.json"
+# Slugs retired because two records turned out to be one meeting. Maps the
+# retired slug to the surviving one; the build emits a redirect page for each,
+# so a published URL never silently 404s.
+REDIRECTS_FILE = "redirects.json"
 
 
 # ---------------------------------------------------------------------------
@@ -63,7 +68,10 @@ def merge(county: list[Meeting], civicclerk: list[Meeting]) -> list[Meeting]:
 
     for base in county:
         match = None
-        for cand in unclaimed:
+        # A base already joined to a CivicClerk event (re-merging a cached
+        # record) must not absorb a second one.
+        candidates = unclaimed if base.civicclerk_event_id is None else []
+        for cand in candidates:
             if cand.date != base.date:
                 continue
             if base.start_time and cand.start_time and base.start_time != cand.start_time:
@@ -82,7 +90,10 @@ def merge(county: list[Meeting], civicclerk: list[Meeting]) -> list[Meeting]:
         base.civicclerk_event_id = match.civicclerk_event_id
         base.civicclerk_agenda_id = match.civicclerk_agenda_id
         base.portal_url = base.portal_url or match.portal_url
-        base.items = match.items or base.items
+        if match.items:
+            # Structured items always beat ones read out of a PDF.
+            base.items = match.items
+            base.agenda_derived_from_pdf = False
         base.agenda_published = base.agenda_published or match.agenda_published
         base.agenda_status_note = match.agenda_status_note if not base.items else None
         base.location = base.location or match.location
@@ -120,12 +131,63 @@ def save_ledger(data_dir: Path, ledger: dict[str, str]) -> None:
     )
 
 
-def assign_slugs(meetings: list[Meeting], ledger: dict[str, str]) -> dict[str, str]:
-    """Give every meeting a permanent slug, reusing the ledger where possible."""
-    taken = set(ledger.values())
+def load_redirects(data_dir: Path) -> dict[str, str]:
+    path = data_dir / REDIRECTS_FILE
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return {}
+
+
+def save_redirects(data_dir: Path, redirects: dict[str, str]) -> None:
+    data_dir.mkdir(parents=True, exist_ok=True)
+    (data_dir / REDIRECTS_FILE).write_text(
+        json.dumps(redirects, indent=2, sort_keys=True), encoding="utf-8"
+    )
+
+
+def _surviving_slug(keys: list[str], ledger: dict[str, str]) -> tuple[str | None, set[str]]:
+    """Pick one slug when a meeting's identity keys point at several.
+
+    That happens when two records that were kept apart are later recognised as
+    one meeting. The county listing's slug wins: the county lists meetings up
+    to 60 days ahead, while CivicClerk only exposes them a few days before, so
+    the county slug is the one that was published first and is most likely to
+    have been linked to. Returns (survivor, retired slugs).
+    """
+    found = [ledger[k] for k in keys if k in ledger]
+    if not found:
+        return None, set()
+    county = [ledger[k] for k in keys if k.startswith("county:") and k in ledger]
+    survivor = county[0] if county else found[0]
+    return survivor, set(found) - {survivor}
+
+
+def assign_slugs(
+    meetings: list[Meeting],
+    ledger: dict[str, str],
+    redirects: dict[str, str] | None = None,
+) -> dict[str, str]:
+    """Give every meeting a permanent slug, reusing the ledger where possible.
+
+    When a meeting's keys point at more than one existing slug, one survives
+    and the others are recorded in `redirects` (retired -> survivor).
+    """
+    # A retired slug still serves a redirect page; never hand it out again.
+    taken = set(ledger.values()) | set(redirects or {})
     for m in meetings:
         keys = identity_keys(m)
-        existing = next((ledger[k] for k in keys if k in ledger), None)
+        existing, retired = _surviving_slug(keys, ledger)
+        if retired:
+            log.info("slug merge: %s retired in favour of %s",
+                     ", ".join(sorted(retired)), existing)
+            if redirects is not None:
+                for old in retired:
+                    redirects[old] = existing
+                # Keep chains flat: anything pointing at a retired slug now
+                # points at the survivor.
+                for k, v in list(redirects.items()):
+                    if v in retired:
+                        redirects[k] = existing
         if existing:
             m.slug = existing
         else:
@@ -191,7 +253,8 @@ def load(data_dir: Path) -> list[Meeting]:
     return [Meeting.from_dict(d) for d in json.loads(path.read_text(encoding="utf-8"))]
 
 
-def archive(previous: list[Meeting], fresh: list[Meeting]) -> list[Meeting]:
+def archive(previous: list[Meeting], fresh: list[Meeting],
+            retired: set[str] | frozenset[str] = frozenset()) -> list[Meeting]:
     """Union the newly fetched meetings with everything we already knew.
 
     The fetch window (±60 days) governs what we ASK the sources for, not what
@@ -203,8 +266,11 @@ def archive(previous: list[Meeting], fresh: list[Meeting]) -> list[Meeting]:
     Freshly fetched data always wins; older meetings are carried forward
     untouched, including their original fetched_at, since we did not re-fetch
     them and must not imply we did.
+
+    Slugs in `retired` were merged into another meeting; their old records are
+    dropped rather than carried forward as a stale second page.
     """
-    by_slug = {m.slug: m for m in previous if m.slug}
+    by_slug = {m.slug: m for m in previous if m.slug and m.slug not in retired}
     for m in fresh:
         by_slug[m.slug] = m
     return sorted(by_slug.values(), key=lambda m: (m.date, m.start_time or "", m.body))
@@ -299,3 +365,30 @@ def diff(old: list[Meeting], new: list[Meeting]) -> dict[str, list]:
         if old_by[s].content_hash != new_by[s].content_hash
     ]
     return {"added": added, "removed": removed, "changed": changed}
+
+
+# ---------------------------------------------------------------------------
+# offline repair
+# ---------------------------------------------------------------------------
+
+def reconcile(
+    meetings: list[Meeting],
+    cfg: Config,
+    ledger: dict[str, str],
+    redirects: dict[str, str],
+) -> list[Meeting]:
+    """Re-apply naming, document kinds and merging to an existing cache.
+
+    Needs no network. Used once to repair records written before a parsing fix
+    (e.g. the Dec 8 2026 work session that was split across two pages), and
+    safe to run again: on a clean cache it changes nothing.
+    """
+    for m in meetings:
+        normalize_meeting(m, cfg)
+    cc_only = [m for m in meetings if m.sources == ["civicclerk"]]
+    others = [m for m in meetings if m.sources != ["civicclerk"]]
+    merged = merge(others, cc_only)
+    assign_slugs(merged, ledger, redirects)
+    for m in merged:
+        m.content_hash = content_hash(m)
+    return merged

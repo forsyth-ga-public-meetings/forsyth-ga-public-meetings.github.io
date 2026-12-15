@@ -110,6 +110,66 @@ note = """Millage and budget notices for the school district are announced \
 here rather than in a meeting agenda."""
 topics = ["schools", "taxes"]
 
+[bodies]
+# Board-name aliases. The county's listing spells the same board several ways,
+# and each spelling would otherwise become its own board in the index, topic
+# pages, llms.txt and new slugs.
+#
+# Matching is EXACT (ignoring case and spacing around punctuation), never fuzzy
+# or substring: "Development Authority" (Forsyth County) and "Cumming
+# Development Authority" (City of Cumming) are different bodies and must stay
+# apart. Add a variant here only when you are sure it is the same board.
+#
+# The spelling the source used is kept on each meeting as `body_as_published`.
+# Existing slugs are never changed by an alias; only new meetings use it.
+
+[[bodies.aliases]]
+canonical = "Board of Commissioners"
+# CivicClerk event names sometimes abbreviate, e.g. "December 8, 2026 Agenda BOC
+# Work Session".
+variants = ["BOC", "Forsyth County Board of Commissioners"]
+
+[[bodies.aliases]]
+# Unconfirmed that "Parks & Recreation Board" (summer 2026 listings) is the same
+# board as the Advisory Board, but the cadence and the county's URLs match.
+canonical = "Parks & Recreation Advisory Board"
+variants = [
+  "Parks & Rec Advisory Board",
+  "Parks and Recreation Advisory Board",
+  "Parks & Recreation Board",
+]
+
+[[bodies.aliases]]
+canonical = "Water & Sewerage Authority"
+variants = ["Water and Sewerage Authority"]
+
+[[bodies.aliases]]
+# The last two are listing titles where the meeting description ran into the
+# board name; the full wording stays in the meeting's title.
+canonical = "Board of Voter Registrations & Elections"
+variants = [
+  "Board of Voter Registrations and Elections",
+  "Board of Voter Registrations & Election",
+  "Board of Voter Registrations & Elections Regular Meeting and Certification of Election Results",
+  "Board of Voter Registrations & Election Public Notice of Risk Limiting Audit",
+]
+
+[documents]
+# Unofficial plain-text extractions of county documents that are otherwise only
+# reachable as PDFs. Published next to each meeting page as a .txt with a header
+# naming the original URL. CivicClerk files are excluded: the county's own
+# plain-text endpoint already covers them.
+extract_text_kinds = ["summary", "minutes", "notice"]
+extract_text_sources = ["county", "cumming"]
+# Hard cap on published characters per document; longer text is cut and the
+# file says so.
+max_text_chars = 150000
+# Once a document has been extracted, re-check it (with a conditional request)
+# only while its meeting is within this many days in the past. Older summaries
+# and minutes rarely change, and re-validating hundreds of them daily is not
+# polite.
+revalidate_days = 21
+
 [flags]
 # An agenda item is flagged "large dollar" at or above this amount.
 large_dollar_threshold = 100000

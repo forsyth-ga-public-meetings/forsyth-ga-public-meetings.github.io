@@ -22,6 +22,7 @@ from bs4 import BeautifulSoup
 from .config import Config
 from .http import PoliteSession
 from .model import Document, Meeting, split_body_and_type
+from .normalize import classify_county_document
 from .topics import clean_text
 
 log = logging.getLogger(__name__)
@@ -70,16 +71,7 @@ def strip_trailing_time(title: str) -> str:
 
 
 def _classify(url: str, label: str) -> str:
-    low = f"{label} {url}".lower()
-    if "packet" in low:
-        return "packet"
-    if "notice" in low:
-        return "notice"
-    if "minute" in low:
-        return "minutes"
-    if "agenda" in low:
-        return "agenda"
-    return "other"
+    return classify_county_document(url, label)
 
 
 def parse_card(card, cfg: Config, page_url: str) -> Meeting | None:

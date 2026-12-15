@@ -114,8 +114,10 @@ class Document:
 
     label: str
     url: str
-    kind: str  # "agenda" | "packet" | "notice" | "minutes" | "portal" |
-               # "attachment" | "transcript" | "other"
+    kind: str  # "agenda" | "packet" | "notice" | "minutes" | "summary" |
+               # "portal" | "attachment" | "other"
+               # A plain-text rendering keeps its parent's kind and is told apart
+               # by content_type "text/plain".
     source: str  # "civicclerk" | "county"
     # True when this URL returns the document's bytes directly to a client that
     # cannot run JavaScript. False for the CivicClerk portal SPA, and for any
@@ -124,6 +126,11 @@ class Document:
     # Media type as advertised by the source, when known.
     content_type: str | None = None
     size_bytes: int | None = None
+    # An unofficial plain-text extraction of this document, published next to
+    # the meeting page under this file name. None when there is none.
+    text_file: str | None = None
+    text_extracted_at: str | None = None
+    text_truncated: bool = False
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -187,7 +194,7 @@ class Meeting:
 
     # Stable identity. Once assigned, never changes -- see cache.assign_slug.
     slug: str
-    body: str  # "Board of Commissioners"
+    body: str  # "Board of Commissioners" -- canonical, after config aliases
     meeting_type: str | None  # "Work Session"
     title: str
     date: str  # ISO date, America/New_York, "2026-08-20"
@@ -215,10 +222,43 @@ class Meeting:
 
     fetched_at: str | None = None  # ISO8601 with timezone
     content_hash: str | None = None
+    # The body name exactly as the source spelled it, before aliasing. Kept for
+    # provenance; None only for records predating this field.
+    body_as_published: str | None = None
 
     def all_items(self):
         for i in self.items:
             yield from i.walk()
+
+    # -- what the county has posted -------------------------------------------
+    # Derived from documents, never stored, so they cannot go stale. Briefings
+    # rely on these: with no summary and no minutes, outcomes are unconfirmed.
+    def _has_kind(self, kind: str) -> bool:
+        return any(d.kind == kind for d in self.documents)
+
+    @property
+    def summary_posted(self) -> bool:
+        return self._has_kind("summary")
+
+    @property
+    def minutes_posted(self) -> bool:
+        return self._has_kind("minutes")
+
+    @property
+    def notice_posted(self) -> bool:
+        return self._has_kind("notice")
+
+    @property
+    def outcome_note(self) -> str:
+        if self.minutes_posted and self.summary_posted:
+            return "The county has posted both a summary and minutes for this meeting."
+        if self.minutes_posted:
+            return "The county has posted minutes for this meeting."
+        if self.summary_posted:
+            return ("The county has posted a summary for this meeting, but no "
+                    "minutes yet.")
+        return ("No summary or minutes have been posted for this meeting. Any "
+                "outcome, including how items were voted on, is unconfirmed.")
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -227,6 +267,10 @@ class Meeting:
                 for k, v in asdict(self).items()
                 if k not in ("documents", "items")
             },
+            "summary_posted": self.summary_posted,
+            "minutes_posted": self.minutes_posted,
+            "notice_posted": self.notice_posted,
+            "outcome_note": self.outcome_note,
             "documents": [d.to_dict() for d in self.documents],
             "items": [i.to_dict() for i in self.items],
         }

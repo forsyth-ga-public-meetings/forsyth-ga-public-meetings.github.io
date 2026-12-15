@@ -155,3 +155,12 @@ the regular meeting on Thursday, August 20, 2026. The August 20 meeting is
 expected to include adoption of the county's proposed $239.4 million 2027
 budget. If the generated pages show those items with correct numbering, correct
 consent-agenda flagging, and a working link back to the county's page, it works.
+
+## Later, not now
+
+- **Votes from summaries.** County meeting summaries are now extracted to plain
+  text (`data/doc-text/`). Parsing per-item outcomes and vote counts out of them
+  would let briefings say "approved 5-0" instead of "votes unconfirmed", but the
+  summaries are free text with no fixed format, and a wrong vote is worse than
+  none. Worth doing only with a fixture set of real summaries and a rule that an
+  unparseable line stays unparsed.

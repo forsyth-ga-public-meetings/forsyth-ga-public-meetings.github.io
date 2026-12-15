@@ -10,11 +10,13 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
-from . import boe, cache, civicclerk, county, cumming, pdftext
+from . import boe, cache, civicclerk, county, cumming, normalize, pdftext
 from .config import DATA_DIR, load_config
 from .http import PoliteSession, RobotsDenied
 
@@ -85,6 +87,8 @@ def cmd_fetch(args) -> int:
         "cumming", bool(cfg.sources.get("cumming", {}).get("enabled")) and secondary,
         lambda: cumming.fetch_all(session, cfg), failures)
 
+    for m in county_meetings + boe_meetings + cumming_meetings + cc_meetings:
+        normalize.normalize_meeting(m, cfg)
     merged = cache.merge(
         county_meetings + boe_meetings + cumming_meetings, cc_meetings
     )
@@ -98,19 +102,33 @@ def cmd_fetch(args) -> int:
         n = pdftext.enrich(merged, session, cfg, data_dir)
         print(f"pdf:         {n} meetings gained items from their agenda PDF",
               file=sys.stderr)
+        today = datetime.now(ZoneInfo(cfg.local_tz)).date().isoformat()
+        n = pdftext.extract_documents(merged, session, cfg, data_dir, today=today)
+        print(f"pdf:         {n} summary/minutes/notice text extractions written",
+              file=sys.stderr)
+
+    # Extractions already on disk stay linked even on a --no-pdf run.
+    pdftext.attach_stored_texts(merged, cfg, data_dir)
 
     ledger = cache.load_ledger(data_dir)
+    redirects = cache.load_redirects(data_dir)
     previous = cache.load(data_dir)
-    cache.assign_slugs(merged, ledger)
+    # Older records get today's naming rules too, so a renamed board does not
+    # linger under its old spelling, and is not reported as a change.
+    for m in previous:
+        normalize.normalize_meeting(m, cfg)
+        m.content_hash = cache.content_hash(m)
+    cache.assign_slugs(merged, ledger, redirects)
     # Stamp only what we actually fetched; archived meetings keep their original
     # fetched_at so the page never overstates how fresh it is.
     cache.stamp(merged, cfg)
 
-    kept = cache.archive(previous, merged)
+    kept = cache.archive(previous, merged, retired=set(redirects))
     carried = len(kept) - len(merged)
 
     changes = cache.diff(previous, kept)
     cache.save_ledger(data_dir, ledger)
+    cache.save_redirects(data_dir, redirects)
     path = cache.save(kept, data_dir)
 
     print(f"merged:      {len(merged)} fetched"
@@ -267,6 +285,15 @@ def cmd_build(args) -> int:
     for m in selected:
         page_dir = out / "meetings" / m.slug
         page_dir.mkdir(parents=True, exist_ok=True)
+        # Publish text extractions next to the page; never link one we lack.
+        for d in m.documents:
+            if not d.text_file:
+                continue
+            store = pdftext.text_store_path(data_dir, d.url)
+            if store.exists():
+                shutil.copy(store, page_dir / d.text_file)
+            else:
+                d.text_file = None
         (page_dir / "index.html").write_text(
             render.render_meeting(
                 m, cfg, site_base=args.site_base, link_topics=link_topics
@@ -280,6 +307,26 @@ def cmd_build(args) -> int:
         )
 
     print(f"{len(selected)} meeting pages", file=sys.stderr)
+    if not single:
+        live = {m.slug for m in meetings}
+        redirects = cache.load_redirects(data_dir)
+        for old, new in redirects.items():
+            if old in live or new not in live:
+                continue
+            rdir = out / "meetings" / old
+            rdir.mkdir(parents=True, exist_ok=True)
+            (rdir / "index.html").write_text(
+                render.render_redirect(old, new, site_base=args.site_base),
+                encoding="utf-8",
+            )
+            (rdir / "index.json").write_text(
+                _json.dumps({"moved_to": new, "url": f"../{new}/index.json"},
+                            indent=2),
+                encoding="utf-8",
+            )
+        if redirects:
+            print(f"{len(redirects)} redirect pages for retired slugs",
+                  file=sys.stderr)
     if single:
         print("single-page build: skipping index, topics, sitemap, RSS, llms.txt",
               file=sys.stderr)
@@ -327,6 +374,41 @@ def cmd_build(args) -> int:
               "(they need absolute URLs)", file=sys.stderr)
 
     print(f"site written to {out}", file=sys.stderr)
+    return 0
+
+
+def cmd_reconcile(args) -> int:
+    """Re-apply naming, document kinds and merging to the cache. No network."""
+    cfg = load_config()
+    data_dir = Path(args.data_dir)
+    before = cache.load(data_dir)
+    if not before:
+        print("cache is empty -- run `uv run foco fetch` first", file=sys.stderr)
+        return 1
+    before_bodies = {m.slug: m.body for m in before}
+    ledger = cache.load_ledger(data_dir)
+    redirects = cache.load_redirects(data_dir)
+    known_redirects = dict(redirects)
+
+    after = cache.reconcile(cache.load(data_dir), cfg, ledger, redirects)
+    pdftext.attach_stored_texts(after, cfg, data_dir)
+
+    renamed = [(m.slug, before_bodies[m.slug], m.body) for m in after
+               if m.slug in before_bodies and before_bodies[m.slug] != m.body]
+    new_redirects = {k: v for k, v in redirects.items() if known_redirects.get(k) != v}
+    print(f"meetings:    {len(before)} -> {len(after)}", file=sys.stderr)
+    for old, new in sorted(new_redirects.items()):
+        print(f"merged:      {old}\n          -> {new}", file=sys.stderr)
+    for slug, old, new in renamed:
+        print(f"renamed:     {old!r} -> {new!r}  ({slug})", file=sys.stderr)
+
+    if args.dry_run:
+        print("dry run: nothing written", file=sys.stderr)
+        return 0
+    cache.save_ledger(data_dir, ledger)
+    cache.save_redirects(data_dir, redirects)
+    cache.save(after, data_dir)
+    print(f"written to {data_dir}", file=sys.stderr)
     return 0
 
 
@@ -390,6 +472,11 @@ def main(argv: list[str] | None = None) -> int:
         help="make topic chips clickable; only valid once topic pages are generated",
     )
     b.set_defaults(func=cmd_build)
+
+    c = sub.add_parser("reconcile",
+                       help="re-apply naming and merge rules to the cache (no network)")
+    c.add_argument("--dry-run", action="store_true")
+    c.set_defaults(func=cmd_reconcile)
 
     r = sub.add_parser("report", help="print what changed on the last fetch")
     r.add_argument("--latest-only", action="store_true",

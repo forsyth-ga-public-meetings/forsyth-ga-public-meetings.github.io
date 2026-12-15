@@ -17,7 +17,8 @@ from zoneinfo import ZoneInfo
 
 from .config import Config
 from .http import PoliteSession
-from .model import AgendaItem, Document, Meeting, split_body_and_type
+from .model import AgendaItem, Document, Meeting
+from .normalize import civicclerk_body_and_type
 from .topics import apply_flags, clean_text, is_consent_marker
 
 log = logging.getLogger(__name__)
@@ -185,7 +186,9 @@ def build_meeting(event: dict, agenda: dict | None, cfg: Config) -> Meeting:
     api_base = cc["api_base"]
 
     name = clean_text(event.get("eventName")) or clean_text(event.get("categoryName"))
-    body, mtype = split_body_and_type(clean_text(name))
+    # The event name is not always a board name ("December 8, 2026 Agenda BOC
+    # Work Session"); fall back to the category when it is not.
+    body, mtype = civicclerk_body_and_type(name, clean_text(event.get("categoryName")))
     start = parse_civicclerk_datetime(event.get("startDateTime"), cfg)
     if start is None:
         raise ParseError(
@@ -255,7 +258,10 @@ def build_meeting(event: dict, agenda: dict | None, cfg: Config) -> Meeting:
                     Document(
                         label=f"{label} (plain text)",
                         url=meeting_file_url(api_base, file_id, plain_text=True),
-                        kind="transcript",
+                        # Same kind as the PDF it renders; content_type tells
+                        # them apart. Not "transcript": that would read as a
+                        # verbatim record of the meeting itself.
+                        kind=kind,
                         source="civicclerk",
                         machine_readable=True,
                         content_type="text/plain",

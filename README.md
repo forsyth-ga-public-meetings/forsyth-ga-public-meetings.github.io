@@ -42,6 +42,7 @@ Then open `site/index.html`.
 | `foco show` | Print the cache (`--date`, `--body`, `--slug`, `--full`, `--with-agenda`) |
 | `foco build` | Render the static site (`--out`, `--site-base`, `--slug`) |
 | `foco report` | Print what changed on the last fetch (`--latest-only`) |
+| `foco reconcile` | Re-apply naming, document-kind and merge rules to the cache, offline (`--dry-run`) |
 
 Useful flags: `foco fetch --no-pdf` skips PDF extraction; `foco build --slug X`
 renders one page without the index, topics or feeds.
@@ -113,6 +114,8 @@ Everything tunable lives in `config/`, and neither file requires touching code.
 - **`sources.toml`** — User-Agent, delays, the fetch window, per-source
   endpoints, the dollar threshold, and the reference pages linked for legal
   deadlines.
+  Also the **board alias table** (`[[bodies.aliases]]`, exact matches only),
+  and which document kinds get a plain-text extraction (`[documents]`).
 - **`topics.toml`** — keyword and regex clusters for topic tagging, the phrases
   that identify consent and ratification blocks, and the patterns that mark a
   multi-year commitment.
@@ -131,6 +134,9 @@ These are constraints, not preferences. Tests enforce most of them.
 - **No expiring URLs.** CivicClerk's `GetMeetingFile` returns a signed blob link
   that dies in about a week; the site uses `GetMeetingFileStream`, which returns
   the bytes from a stable URL. A test asserts no signed URL ever reaches output.
+- **Retired URLs redirect.** If two records turn out to be one meeting, the
+  older (county) slug survives and the other gets a script-free redirect page,
+  recorded in `data/redirects.json`. A retired slug is never reused.
 - **Machine-readable links are labelled as such.** Meeting pages separate direct
   downloads from JavaScript-only portal pages so an automated reader can tell
   which is worth fetching. Every page has a JSON twin at `index.json`.
@@ -150,6 +156,13 @@ These are constraints, not preferences. Tests enforce most of them.
   publishes structured data. For every other board the items are extracted from
   the agenda PDF: numbering follows the document, nesting is flattened, and
   anything unreadable is absent. Those pages say so.
+- **Summaries, minutes and notices are published as text, unofficially.**
+  For county and City of Cumming PDFs of these kinds, an extracted `.txt` sits
+  next to the meeting page, headed with the original URL and extraction date and
+  capped in size. Scanned PDFs with no text layer get no extraction. Every
+  meeting's `index.json` carries `summary_posted`, `minutes_posted`,
+  `notice_posted` and an `outcome_note`; with no summary and no minutes, outcomes
+  are explicitly unconfirmed. A ZBA "Agenda Summary" is treated as an agenda.
 - **City of Cumming publishes no meeting times** on its listing pages, so those
   meetings show the time as not published.
 
@@ -162,9 +175,11 @@ src/foco/
   county.py      forsythco.com listing (the calendar spine)
   boe.py         school district meeting schedule
   cumming.py     City of Cumming board pages
-  pdftext.py     PDF text extraction for boards with no API
+  normalize.py   board names, aliases, document kinds
+  pdftext.py     PDF text extraction: agenda items, summary/minutes/notice text
   cache.py       merge, archive, permanent slugs, change detection
   render.py      meeting pages
   sitegen.py     index, topics, sitemap, RSS, llms.txt
-tests/           187 tests, mostly over the parsing layer
+data/doc-text/   extracted summary/minutes/notice text (committed; PDFs are not)
+tests/           251 tests, mostly over the parsing layer
 ```
