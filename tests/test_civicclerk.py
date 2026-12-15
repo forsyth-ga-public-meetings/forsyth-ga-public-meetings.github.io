@@ -318,10 +318,12 @@ def test_plain_text_agenda_is_offered(agenda, cfg):
     event = next(e for e in events["value"] if e["id"] == 455)
     meeting = civicclerk.build_meeting(event, agenda, cfg)
 
-    text_docs = [d for d in meeting.documents if d.kind == "transcript"]
+    text_docs = [d for d in meeting.documents if d.content_type == "text/plain"]
     assert text_docs
     assert all("plainText=true" in d.url for d in text_docs)
-    assert all(d.content_type == "text/plain" for d in text_docs)
+    # Same kind as the PDF it renders -- never "transcript", which would read as
+    # a verbatim record of the meeting.
+    assert all(d.kind == "agenda" for d in text_docs)
 
 
 def test_published_files_become_documents(agenda, cfg):
@@ -330,7 +332,8 @@ def test_published_files_become_documents(agenda, cfg):
     meeting = civicclerk.build_meeting(event, agenda, cfg)
 
     kinds = {d.kind for d in meeting.documents}
-    assert {"agenda", "packet", "portal", "transcript"} <= kinds
+    assert {"agenda", "packet", "portal"} <= kinds
+    assert "transcript" not in kinds
 
     fetchable = [d for d in meeting.documents if d.machine_readable]
     assert any("GetMeetingFileStream" in d.url for d in fetchable)

@@ -172,7 +172,8 @@ KIND_LABELS = {
     "minutes": "Minutes",
     "portal": "Portal page",
     "attachment": "Attachment",
-    "transcript": "Plain text",
+    "summary": "Meeting summary",
+    "transcript": "Plain text",  # legacy caches only
     "other": "Document",
 }
 
@@ -185,10 +186,18 @@ def _doc_row(d, css_class: str) -> str:
         meta.append("PDF")
     if d.size_bytes:
         meta.append(_fmt_size(d.size_bytes))
+    text_link = ""
+    if getattr(d, "text_file", None):
+        text_link = (
+            f' — <a class="doc__text" href="./{escape(d.text_file)}">unofficial '
+            f"text extraction</a>"
+            + (f" (extracted {escape(d.text_extracted_at)})"
+               if d.text_extracted_at else "")
+        )
     return (
         f'<li class="doc {css_class}">'
         f'<a href="{escape(d.url)}" rel="nofollow">{escape(d.label)}</a> '
-        f'<span class="doc__kind">{escape(" · ".join(meta))}</span></li>'
+        f'<span class="doc__kind">{escape(" · ".join(meta))}</span>{text_link}</li>'
     )
 
 
@@ -222,6 +231,13 @@ def _render_documents(m: Meeting) -> str:
         out.append(
             '<p class="empty">The county has not posted any documents for this '
             "meeting yet.</p>"
+        )
+    if any(getattr(d, "text_file", None) for d in m.documents):
+        out.append(
+            '<p class="note">Text extractions are produced automatically from '
+            "the county's PDFs so they can be read without a PDF viewer. They are "
+            "not authoritative and may contain errors; the linked original is the "
+            "official record.</p>"
         )
     out.append("</section>")
     return "".join(out)
@@ -374,6 +390,15 @@ def render_meeting(
 
   {agenda_section}
 
+  <section id="record"><h2>Meeting record</h2>
+    <p class="{"note" if (m.summary_posted or m.minutes_posted) else "empty"}">{escape(m.outcome_note)}</p>
+    <ul class="record">
+      <li>Summary posted: {"yes" if m.summary_posted else "no"}</li>
+      <li>Minutes posted: {"yes" if m.minutes_posted else "no"}</li>
+      <li>Public notice posted: {"yes" if m.notice_posted else "no"}</li>
+    </ul>
+  </section>
+
   {_render_documents(m)}
 
   <footer class="provenance">
@@ -391,6 +416,28 @@ def render_meeting(
   </footer>
 </article>
 </main>
+</body>
+</html>
+"""
+
+
+def render_redirect(old_slug: str, new_slug: str, *, site_base: str = "") -> str:
+    """A static, script-free redirect for a retired slug."""
+    target = f"../{new_slug}/"
+    canonical = (f"{site_base.rstrip('/')}/meetings/{new_slug}/"
+                 if site_base else target)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved — Forsyth County agenda index</title>
+<meta http-equiv="refresh" content="0; url={escape(target)}">
+<link rel="canonical" href="{escape(canonical)}">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p>This meeting was listed twice and the two pages have been combined.
+It is now at <a href="{escape(target)}">{escape(new_slug)}</a>.</p>
 </body>
 </html>
 """

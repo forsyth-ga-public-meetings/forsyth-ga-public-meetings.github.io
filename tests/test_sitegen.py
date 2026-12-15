@@ -236,7 +236,7 @@ def test_describe_change_for_new_meeting_without_agenda(meetings):
 
 
 def test_describe_change_detects_agenda_publication(meetings):
-    before = Meeting(**{**meetings[1].to_dict(), "documents": [], "items": []})
+    before = Meeting.from_dict({**meetings[1].to_dict(), "documents": [], "items": []})
     text = cache.describe_change(before, meetings[0])
     assert "Agenda published" in text
 

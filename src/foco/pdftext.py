@@ -267,3 +267,151 @@ def enrich(meetings: list[Meeting], session: PoliteSession, cfg: Config,
         log.info("pdf: %s -> %d items", m.slug or m.date, len(items))
 
     return enriched
+
+
+# ---------------------------------------------------------------------------
+# plain-text extractions of summaries, minutes and notices
+# ---------------------------------------------------------------------------
+
+TEXT_DIRNAME = "doc-text"
+
+_KIND_NAMES = {"summary": "summary", "minutes": "minutes", "notice": "public notice"}
+
+
+def _text_digest(url: str) -> str:
+    return hashlib.sha256(url.encode("utf-8")).hexdigest()[:16]
+
+
+def text_store_path(data_dir: Path, url: str) -> Path:
+    """Where the extraction for `url` is kept between runs (committed with data/)."""
+    return data_dir / TEXT_DIRNAME / f"{_text_digest(url)}.txt"
+
+
+def published_text_name(d: Document) -> str:
+    """File name of the .txt next to the meeting page."""
+    return f"{d.kind}-{_text_digest(d.url)[:8]}.txt"
+
+
+def format_extraction(d: Document, text: str, *, extracted_on: str,
+                      max_chars: int) -> tuple[str, bool]:
+    """Header + body for a published extraction. Returns (content, truncated)."""
+    body = "\n".join(line.rstrip() for line in text.strip().splitlines())
+    truncated = len(body) > max_chars
+    if truncated:
+        body = body[:max_chars].rstrip()
+    what = _KIND_NAMES.get(d.kind, "document")
+    header = (
+        f"UNOFFICIAL TEXT EXTRACTION of {d.url}, extracted {extracted_on}.\n"
+        f"\n"
+        f"This is an automatic plain-text extraction of a {what} published by\n"
+        f"the {'City of Cumming' if d.source == 'cumming' else 'Forsyth County'}"
+        f" ({d.label}). It is NOT authoritative. Layout, tables,\n"
+        f"signatures and anything the extractor could not read are lost or\n"
+        f"garbled. The original document at the URL above is the official record.\n"
+        f"{'=' * 72}\n\n"
+    )
+    footer = ""
+    if truncated:
+        footer = (
+            f"\n\n{'=' * 72}\n[Truncated at {max_chars:,} characters. "
+            f"The full document is at {d.url}]\n"
+        )
+    return header + body + "\n" + footer, truncated
+
+
+def extract_documents(
+    meetings: list[Meeting],
+    session: PoliteSession,
+    cfg: Config,
+    data_dir: Path,
+    *,
+    today: str,
+) -> int:
+    """Extract text for summary, minutes and notice PDFs. Returns count written.
+
+    Reuses fetch_pdf, so every request is conditional, the bytes are cached on
+    disk and the size limit applies. Never parses votes or outcomes: the text is
+    published as-is, with a header pointing at the original.
+    """
+    from datetime import date, timedelta
+
+    dcfg = cfg.sources.get("documents", {})
+    kinds = set(dcfg.get("extract_text_kinds", []))
+    sources = set(dcfg.get("extract_text_sources", []))
+    max_chars = int(dcfg.get("max_text_chars", 150_000))
+    horizon = (
+        date.fromisoformat(today) - timedelta(days=int(dcfg.get("revalidate_days", 21)))
+    ).isoformat()
+
+    written = 0
+    for m in meetings:
+        for d in m.documents:
+            if not (d.kind in kinds and d.source in sources and d.machine_readable
+                    and d.url.lower().endswith(".pdf")):
+                continue
+            store = text_store_path(data_dir, d.url)
+            if store.exists() and m.date < horizon:
+                # Settled document: reuse without asking the county again.
+                attach_existing_text(d, store)
+                continue
+            try:
+                pdf = fetch_pdf(session, data_dir, d.url)
+                if not pdf:
+                    if store.exists():
+                        attach_existing_text(d, store)
+                    continue
+                text = extract_text(pdf)
+            except (RuntimeError, requests.RequestException) as exc:
+                log.warning("pdf unreachable: %s: %s", d.url, exc)
+                if store.exists():
+                    attach_existing_text(d, store)
+                continue
+            if not text.strip():
+                # Scanned image with no text layer. Publish nothing rather
+                # than an empty file that looks like a blank document.
+                log.info("no text layer: %s", d.url)
+                continue
+
+            content, truncated = format_extraction(
+                d, text, extracted_on=today, max_chars=max_chars)
+            # Keep the original extraction date when the text is unchanged.
+            if store.exists() and _body_of(store.read_text("utf-8")) == _body_of(content):
+                attach_existing_text(d, store)
+                continue
+            store.parent.mkdir(parents=True, exist_ok=True)
+            store.write_text(content, encoding="utf-8")
+            d.text_file = published_text_name(d)
+            d.text_extracted_at = today
+            d.text_truncated = truncated
+            written += 1
+    return written
+
+
+_HEADER_END = "=" * 72 + "\n\n"
+_EXTRACTED_RE = re.compile(r", extracted (\d{4}-\d{2}-\d{2})\.")
+
+
+def _body_of(content: str) -> str:
+    return content.split(_HEADER_END, 1)[-1]
+
+
+def attach_existing_text(d: Document, store: Path) -> None:
+    content = store.read_text(encoding="utf-8")
+    first = content.split("\n", 1)[0]
+    if m := _EXTRACTED_RE.search(first):
+        d.text_extracted_at = m.group(1)
+    d.text_file = published_text_name(d)
+    d.text_truncated = "[Truncated at " in content[-400:]
+
+
+def attach_stored_texts(meetings: list[Meeting], cfg: Config, data_dir: Path) -> None:
+    """Link extractions already on disk to documents that lack the reference."""
+    dcfg = cfg.sources.get("documents", {})
+    kinds = set(dcfg.get("extract_text_kinds", []))
+    for m in meetings:
+        for d in m.documents:
+            if d.text_file or d.kind not in kinds:
+                continue
+            store = text_store_path(data_dir, d.url)
+            if store.exists():
+                attach_existing_text(d, store)
