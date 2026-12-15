@@ -22,6 +22,7 @@
   "cc:461": "2026-11-05-board-of-commissioners-regular-meeting-public-hearings",
   "cc:462": "2026-11-19-board-of-commissioners-regular-meeting-public-hearings",
   "cc:463": "2026-12-03-board-of-commissioners-regular-meeting-public-hearings",
+  "cc:464": "2026-12-17-board-of-commissioners-regular-meeting-public-hearings",
   "cc:470": "2026-12-08-december-8-2026-agenda-boc-work-session",
   "county:12135:2026-06-18": "2026-06-18-development-authority-regular-meeting",
   "county:12214:2026-06-16": "2026-06-16-planning-commission-work-session-2",
@@ -170,5 +171,7 @@
   "dt:2026-11-17:forsyth-county-board-of-education-regular-meeting": "2026-11-17-forsyth-county-board-of-education-regular-meeting",
   "dt:2026-11-24:cumming-development-authority": "2026-11-24-cumming-development-authority",
   "dt:2026-12-01:cumming-city-council-work-session": "2026-12-01-cumming-city-council-work-session",
-  "dt:2026-12-08:forsyth-county-board-of-education-regular-meeting": "2026-12-08-forsyth-county-board-of-education-regular-meeting"
+  "dt:2026-12-08:forsyth-county-board-of-education-regular-meeting": "2026-12-08-forsyth-county-board-of-education-regular-meeting",
+  "dt:2026-12-15:cumming-city-council-regular-meeting": "2026-12-15-cumming-city-council-regular-meeting",
+  "dt:2026-12-15:cumming-planning-board": "2026-12-15-cumming-planning-board"
 }
