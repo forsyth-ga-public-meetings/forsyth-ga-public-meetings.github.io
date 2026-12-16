@@ -1,0 +1,842 @@
+UNOFFICIAL TEXT EXTRACTION of https://www.forsythco.com/app/uploads/2026/07/Minutes_11.10.2026_Work_Session-UA.pdf, extracted 2026-12-16.
+
+This is an automatic plain-text extraction of a minutes published by
+the Forsyth County (Official Minutes PDF). It is NOT authoritative. Layout, tables,
+signatures and anything the extractor could not read are lost or
+garbled. The original document at the URL above is the official record.
+========================================================================
+
+FORSYTH COUNTY BOARD OF COMMISSIONERS
+WORK SESSION
+NOVEMBER 10, 2026
+OFFICIAL MINUTES
+On Tuesday, November 10, 2026, at 2:00 p.m. in the Commissioners’ Meeting Room of the Forsyth
+County
+ Board of Commissioners’ Building, the Forsyth County Board of Commissioners held a Work
+Session
+ with the following persons present: Alfred John – Chairman, Kerry Hill – Vice Chair, Mendy
+Moore – Secretary, Todd Levent – Member, Laura Semanson – Member, Ken Jarrard – County
+Attorney,
+ and Kiersten Law– County Clerk.
+AGENDA
+WORK
+ SESSION
+FORSYTH COUNTY BOARD OF COMMISSIONERS
+TUESDAY, NOVEMBER 10, 2026 AT 2:00 PM
+110 EAST MAIN STREET, SUITE 220
+CUMMING, GEORGIA 30040
+I. Call Meeting to Order
+II. Invocation and Pledge of Allegiance
+III. Adoption of Agenda
+IV. Announcements and Reports
+V. Items for Consideration and Discussion
+(1) Board ratification to apply for the United States Tennis Association (USTA) Adapted
+Tennis P
+rogram Grant in the amount of $1,500.00 with no match required to support
+the Therapeutic Recreation Adaptive Tennis Program – Director, Department of Parks
+and Recreation
+(2) Board consideration and approval of a Task Order with United Pump and Controls,
+Inc.
+ in the amount of $109,664.25 to provide services for the installation and
+implementation of FM Live under the Fuel Site Repairs As-Needed Agreement (26-
+41-3180)  - Director, Department of Fleet and Environmental Services
+(3) Board consideration and approval of the Budget Resolution to fund 2026 prorated
+cost
+s for the appointment of the 3rd State Court Judge, support staff and required
+capital. Staff requests this Item be considered on a "Time Sensitive" basis - CFO,
+Department of Finance
+(4) Board consideration and approval of a grant closeout attestation for the Fowler Park
+Recl
+amation Facility Return Flow Project from the American Rescue Plan Act Water
+& Sewer Infrastructure Grant Program of the State and Local Recovery Funds
+(SLRF). Staff requests this Item be considered on a "Time Sensitive" basis - Grants
+Manager, Department of Finance
+(5) Board consideration and approval of the 5-Year R enewal Professional Services
+Agreement in the amount of $293,990.00 with Medical Priority Consultants, Inc. d/b/a
+Priority Dispatch - Director, Emergency Management Agency
+Work Session Minutes  Page 2
+November 10, 2026
+(6) Board consideration and approval of Addendum No. 1 to the End User License
+Agreement between Everbridge, Inc. and Forsyth County in the amount of
+$141,280.08 - Director, Emergency Management Agency
+
+(7) Board consideration and approval of the closeout for the Georgia Emergency
+Management and Homeland Security Agency's (GEMA/HS) #6 Grant for the
+Community Emergency Response Team (CERT), #39 and #49 for the Explosive
+Ordinance Disposal (EOD) Grant in the total amount of $85,466.96 – Chief of Staff,
+Sheriff’s Office
+
+
+(8) Board consideration and authorization for Forsyth County, on behalf of the Sheriff’s
+Office, to accept an additional $78,000.00 in FY2023 Residential Substance Abuse
+Treatment (RSAT) Grant funding from the Criminal Justice Coordinating Council
+(CJCC), with no match required; authorize the Assistant Finance Director to sign
+related documents; and approve associated Budget Resolutions. Staff requests this
+Item be considered on a "Time Sensitive" basis - Chief of Staff, Sheriff’s Office
+
+
+(9) Board ratification for Forsyth County, on behalf of the Sheriff’s Office, to accept the
+FIFA World Cup Grant additional funding from the Department of Homeland
+Security's (DHS) Federal Emergency Management Agency (FEMA) through the
+Georgia Emergency Management Agency (GEMA) and the Atlanta World Cup Host
+Committee in the amount of $5,363.00 with no match requirement for the purpose of
+providing security at World Cup events in the Atlanta Metro area and approval of the
+corresponding Budget Resolution. Staff requests this Item be considered on a "Time
+Sensitive" basis - Chief of Staff, Sheriff’s Office
+
+
+(10) Board ratification of an agreement with Palatine Technology Group in the amount of
+$12,500.00 for Forsyth County Georgia Magistrate Court data migration and with
+authorization for the County Manager to execute related documents. Staff requests
+this Item be considered on a "Time Sensitive" basis - CIO, Department of IS&T
+
+(11) Board consideration and approval of a 6-year Master Services Agreement between
+Eagleview and Forsyth County, in the amount of $458,445.00, to provide aerial
+imagery updates on a bi-annual schedule. Staff requests this Item be considered on a
+"Time Sensitive" basis - CIO, Department of GIS
+
+(12) Board consideration and approval of a request to the Georgia Department of
+Transportation (GDOT) for a Traffic Signal on SR 400 Express Lanes at Union Hill
+Road - Deputy Director, Department of Engineering
+
+(13) Board consideration and approval of a Professional Services Agreement with Spicer
+Group, Inc. in the not to exceed amount of $69,400.00 for the Trammel Road Bridge
+Deck Replacement Project - Deputy Director, Department of Engineering
+
+(14) Board approval of a Task Order with Curbco, Inc. in the amount of $98,235.00 to
+provide services under the Concrete Repairs As-Needed Agreement (Contract
+1202300026) for the Riverstone Plantation project – Deputy Director, Department of
+Engineering
+
+
+(15) Board ratification of an Emergency Sinkhole Repair at 6500 Industrial Way with
+Townley Construction Company, Inc. in the amount of $138,327.62 - Deputy Director,
+Department of Engineering
+
+Work Session Minutes  Page 3
+November 10, 2026
+(16) Board consideration and approval of an agreement between Forsyth County and the
+South Forsyth County Community Improvement District (CID) regarding consent to
+install artwork - Assistant County Manager (Lucas)
+
+(17) Board consideration and approval of an Intergovernmental Agreement (IGA) between
+Forsyth County and Georgia Department of Transportation (GDOT) regarding
+stockpile storage at Antioch Water Treatment Plant - Assistant County Manager
+(Lucas)
+
+
+(18) Board consideration and approval of the Annual Software Subscription for Trimble
+Unity Maintain with Trimble, Inc. in the amount of $65,839.69 for Fiscal Year 2027,
+$140,464.80 for Fiscal Year 2028, and $147,488.04 for Fiscal Year 2029, with
+approval of the associated software agreement - Director, Department of Water and
+Sewer
+
+
+(19) Board consideration and approval of Supplemental Maintenance and Support
+Services with Timmons Group, Inc. under the Professional Services Agreement for
+Asset Management - Computerized Maintenance Management System Software
+Solution (RFP 16-73-3340) in the amount of $394,034.00 for the Trimble Unity
+Upgrade Project - Director, Department of Water and Sewer
+
+
+(20) Board consideration and approval of Task Order No. 4 with Black & Veatch
+Corporation under the Standard Services Agreement for Water and Sewer
+Engineering Services As-Needed (Contract No. 1202300004) in the amount of
+$279,655.00 for the Trimble Unity Maintain Migration Advisory Support Project -
+Director, Department of Water and Sewer
+
+(21) Board consideration and approval of Change Order No. 1 to the Progressive Design
+Build Agreement with Crowder Construction Company (Contract No. 1202600015) in
+the amount of $5,769,879.00 for an early equipment allowance for the Antioch Water
+Treatment Plant Emergency Backup Generator Project.  Staff requests this Item be
+considered on a "Time Sensitive" basis - Director, Department of Water and Sewer
+
+(22) Board consideration and approval of Amendment No. 1 to the CIPP Lining of Sewer
+Pipes and Laterals As-Needed Agreement with Southeast Pipe Survey, Inc. (Contract
+No. 1202500008) to add additional bid line items to Exhibit "B" (Compensation of
+Services) - Deputy Director, Department of Water and Sewer
+
+
+(23) Board consideration and approval of Client Acknowledgment and Novation of Existing
+Agreements from TranSystems Corporation to GFT Infrastructure Inc. for RFQ 25-55-
+1514 State Route 369 Passing Lanes Engineering and Design Services and RFP 26-
+32-1514 Transportation Program Management and Construction Engineering and
+Inspection Services As-Needed, including all amendments, renewals, modifications,
+work authorizations, and all task orders issued under these Agreements - Director,
+Department of Capital Projects
+
+
+(24) Board ratification of a deductive Change Order #40 with Vertical Earth, Inc. (Contract
+# 1202000030) in the amount of $11,285.95 for a ride quality penalty assessed by the
+Georgia Department of Transportation for the SR 369/SR 400 Bridge (PEW29) -
+Director, Department of Capital Projects
+
+(25) Board consideration and approval of Deductive Change Order #41 with Vertical
+Earth, Inc. (Contract #1202000029) to reduce the contract value by $257,634.79 and
+reconcile the final quantities for the SR 369 Widening portion of the SR369/SR400
+Work Session Minutes  Page 4
+November 10, 2026
+Project (PEW29). Staff requests this Item be considered on a “Time Sensitive” basis –
+Director, Department of Capital Projects
+
+(26) Board consideration and approval of Commitment Change Order #002 to Contract
+#1202600019 with MAPP, LLC for the Sharon Springs Park Campus Renovations in
+the amount of $0 - Senior Capital Projects Manager (Madsen), Department of Capital
+Projects
+
+(27) Board consideration and approval of a Water Easement for Forsyth County Water
+and Sewer at the Bennett Park Redevelopment Project - Senior Project Manager
+(Madsen), Department of Capital Projects
+
+(28) Board consideration and approval of Change Order #002 to Contract #1202500016
+with Townley Construction Company for a time extension (no associated cost) for the
+Coal Mountain Park Sewer Improvements (P18CM) - Project Manager (Wilson),
+Department of Capital Projects
+
+(29) Board consideration and approval to award quote 27-09-1620 to Kept Companies of
+NJ, Inc. d/b/a Fleetwash in the amount of $31,372.73 for Kitchen Exhaust Systems
+Inspection, Cleaning, and Maintenance at various County locations for the
+Department of Public Facilities with the approval of the associated General Services
+Agreement - Director, Department of Public Facilities
+
+(30) Board consideration and approval of a Task Order with Hussey, Gay, Bell & DeYoung
+in the amount of $172,720.00 for Design Services at the Hightower Road Landfill for
+the Driver Training Facility with approval of the associated General Services
+Agreement - Director, Department of Public Facilities
+
+(31) Board consideration and approval to award Bid 26-77-1620 to EOLA Power, LLC in
+the amount of $104,434.63 for the UPS (Uninterruptible Power Supply) Unit & Battery
+Replacement at the Public Safety Complex for the Department of Public Facilities with
+approval of the associated General Services Agreement - Director, Department of
+Public Facilities
+
+(32) Board consideration and approval to enter into an agreement with SCANA Energy
+Marketing, LLC via Georgia State Contract Number 99999-001-SPD0000153-0001,
+for Natural Gas service in 2027 for County Facilities with approval of the associated
+contract – Director, Department of Public Facilities
+
+(33) Board consideration and approval to award ITQ 27-04-1500 to A1 Shredding and
+Recycling, Inc. for Document & Record Destruction Services As-Needed for the
+Department of Public Facilities with approval of the associated General Services
+Agreement – Director, Department of Public Facilities
+
+(34) Board consideration and approval of a Services Agreement with CPL Architects,
+Engineers and Landscape Architect, D.P.C. (P.C.) for Architectural Design Review
+Services for the Department of Planning and Community Development – Director,
+Department of Planning and Community Development
+
+
+(35) Board consideration and possible direction of a Board generated rezoning for
+ZA4108, Vijay Garlapati.  In accordance with UDC 8-5.5(I), if an application for a land
+disturbance permit has not been submitted within 18 months of zoning approval, the
+Board may consider rezoning to a constitutional zoning designation - District 1 –
+Director, Department of Planning and Community Development
+(Postponed from the April 8, 2025, October 6, 2026 and October 20, 2026 Agendas)
+Work Session Minutes  Page 5
+November 10, 2026
+
+(36) Board consideration and possible direction regarding a County-Initiated Conditional
+Use Permit (CUP) to build a new dance studio on property zoned Commercial
+Business District (CBD) with a variance to 1. Reduce the buffer abutting Georgia
+Highway 400 adjacent to the existing drainage easement only from 40 ft. to 0 ft. (UDC
+10-1.10(A)(1), parcel 218-040 - District 1 - Hill / Moore
+
+(37) Board consideration of a proposed Unified Development Code (UDC) amendment,
+amending UDC Chapter 10, to terminate any short-term rental property continuing to
+operate under a claim of legal nonconforming status, irrespective of the merits or lack
+of merits of such claim of nonconforming status, by May 1, 2027 - County Attorney
+
+
+  (38) Freedom Park property discussion - Hill / Moore
+
+VI. Recess Work Session
+
+VII. Executive Session (if needed)
+
+VIII. Open Session following Executive Session (if needed)
+
+IX. Adjournment
+
+Chairman John called the Work Session to order at 2:00 p.m. with all Board members present.
+
+The Invocation and Pledge of Allegiance were led by Lynnette Ramirez, Deputy Director,
+Department of Water and Sewer.
+
+ ADOPTION OF AGENDA
+
+There was a motion by Commissioner Semanson and a second by Commissioner Hill to add Item
+#39, Board discussion regarding paramedical tattooing, to the Work Session Agenda. Motion carried
+unanimously.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Hill to add Item
+#40, Board consideration and approval to donate two (2) Sheriff’s Office vehicles designated for
+surplus to be donated to the City of McCaysville Police Department and that staff requests this Item
+be considered on a “Time Sensitive” basis, at the request of the County Manager, to the Work
+Session Agenda and that this Item be heard before Item #7 (Board consideration and approval of
+the closeout for the Georgia Emergency Management and Homeland Security Agency's (GEMA/HS)
+#6 Grant for the Community Emergency Response Team (CERT), #39 and #49 for the Explosive
+Ordinance Disposal (EOD) Grant in the total amount of $85,466.96). Motion carried unanimously.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Hill to adopt the
+Agenda as amended. Motion carried unanimously.
+
+UNDER ANNOUNCEMENTS AND REPORTS THE FOLLOWING ACTIONS WERE TAKEN:
+
+None
+
+
+UNDER ITEMS FOR CONSIDERATION AND DISCUSSION THE FOLLOWING ACTIONS WERE
+TAKEN:
+
+
+Work Session Minutes  Page 6
+November 10, 2026
+(1) Board ratification to apply for the United States Tennis Association (USTA) Adapted
+Tennis Program Grant in the amount of $1,500.00 with no match required to support
+the Therapeutic Recreation Adaptive Tennis Program
+
+ Kirk Franz, Director, Department of Parks and Recreation, addressed the Board. There was
+a motion by Commissioner Semanson and a second by Commissioner Hill to approve the
+ratification to apply for the United States Tennis Association (USTA) Adapted Tennis
+Program Grant in the amount of $1,500.00 with no match required to support the Therapeutic
+Recreation Adaptive Tennis Program. Motion carried unanimously.
+
+(2) Board consideration and approval of a Task Order with United Pump and Controls,
+Inc. in the amount of $109,664.25 to provide services for the installation and
+implementation of FM Live under the Fuel Site Repairs As-Needed Agreement (26-41-
+3180)
+
+ Marcus Hawk, Director, Department of Fleet Services and Environmental Services,
+addressed the Board. There was a motion by Commissioner Hill and a second by
+Commissioner Semanson to approve a Task Order with United Pump and Controls, Inc. in
+the amount of $109,664.25 to provide services for the installation and implementation of FM
+Live under the Fuel Site Repairs As-Needed Agreement (26-41-3180). Motion carried
+unanimously.
+
+
+(3) Board consideration and approval of the Budget Resolution to fund 2026 prorated
+costs for the appointment of the 3rd State Court Judge, support staff and required
+capital. Staff requests this Item be considered on a "Time Sensitive" basis
+
+ Brian Clark, CFO, Department of Finance, addressed the Board. There was a motion by
+Commissioner Moore and a second by Commissioner Hill to approve the Budget Resolution
+to fund 2026 prorated costs for the appointment of the 3rd State Court Judge, support staff
+and required capital and that this Item is approved Time Sensitive. Motion carried
+unanimously.
+
+(4) Board consideration and approval of a grant closeout attestation for the Fowler Park
+Reclamation Facility Return Flow Project from the American Rescue Plan Act Water &
+Sewer Infrastructure Grant Program of the State and Local Recovery Funds (SLRF).
+Staff requests this Item be considered on a "Time Sensitive" basis
+
+ Charles Alford, Grants Manager, Department of Finance, addressed the Board. There was a
+motion by Commissioner Levent and a second by Commissioner Semanson to approve a
+grant closeout attestation for the Fowler Park Reclamation Facility Return Flow Project from
+the American Rescue Plan Act Water & Sewer Infrastructure Grant Program of the State and
+Local Recovery Funds (SLRF) and that this Item is approved Time Sensitive. Motion carried
+unanimously.
+
+
+(5) Board consideration and approval of the 5-Year Renewal Professional Services
+Agreement in the amount of $293,990.00 with Medical Priority Consultants, Inc. d/b/a
+Priority Dispatch
+
+ Tom Cisco, Director, Emergency Management Agency, addressed the Board. There was a
+motion by Commissioner Moore and a second by Commissioner Hill to approve the 5-Year
+Renewal Professional Services Agreement in the amount of $293,990.00 with Medical
+Priority Consultants, Inc. d/b/a Priority Dispatch. Motion carried unanimously.
+
+
+Work Session Minutes  Page 7
+November 10, 2026
+(6) Board consideration and approval of Addendum No. 1 to the End User License
+Agreement between Everbridge, Inc. and Forsyth County in the amount of $141,280.08
+
+ Tom Cisco, Director, Emergency Management Agency, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Semanson to approve
+Addendum No. 1 to the End User License Agreement between Everbridge, Inc. and Forsyth
+County in the amount of $141,280.08. Motion carried unanimously.
+
+At this time, Item #40 was heard.
+
+(40) Board consideration and approval to donate two (2) Sheriff’s Office vehicles
+designated for surplus to be donated to the City of McCaysville Police Department and
+that staff requests this Item be considered on a “Time Sensitive” basis
+
+ David McKee, County Manager, addressed the Board. There was a motion by Commissioner
+Hill and a second by Commissioner Semanson to approve the donation of two (2) Sheriff’s
+Office vehicles designated for surplus to be donated to the City of McCaysville Police
+Department and for the County Manager, Sheriff’s Office and County Attorney to work on
+drafting an agreement and that this Item is approved Time Sensitive. Motion carried
+unanimously.
+
+At this time, the Board returned to Item #7.
+
+
+(7) Board consideration and approval of the closeout for the Georgia Emergency
+Management and Homeland Security Agency's (GEMA/HS) #6 Grant for the
+Community Emergency Response Team (CERT), #39 and #49 for the Explosive
+Ordinance Disposal (EOD) Grant in the total amount of $85,466.96
+
+ Richard Tucker, Chief of Staff, Sheriff’s Office, addressed the Board. There was a motion by
+Commissioner Hill and a second by Commissioner Semanson to approve the closeout for the
+Georgia Emergency Management and Homeland Security Agency's (GEMA/HS) #6 Grant for
+the Community Emergency Response Team (CERT), #39 and #49 for the Explosive
+Ordinance Disposal (EOD) Grant in the total amount of $85,466.96. Motion carried
+unanimously.
+
+
+(8) Board consideration and authorization for Forsyth County, on behalf of the Sheriff’s
+Office, to accept an additional $78,000.00 in FY2023 Residential Substance Abuse
+Treatment (RSAT) Grant funding from the Criminal Justice Coordinating Council
+(CJCC), with no match required; authorize the Assistant Finance Director to sign
+related documents; and approve associated Budget Resolutions. Staff requests this
+Item be considered on a "Time Sensitive" basis
+
+ Richard Tucker, Chief of Staff, Sheriff’s Office, addressed the Board. There was a motion by
+Commissioner Semanson and a second by Commissioner Hill to authorize Forsyth County,
+on behalf of the Sheriff’s Office, to accept an additional $78,000.00 in FY2023 Residential
+Substance Abuse Treatment (RSAT) Grant funding from the Criminal Justice Coordinating
+Council (CJCC), with no match required; authorize the Assistant Finance Director to sign
+related documents; and approve associated Budget Resolutions and that this Item is
+approved Time Sensitive. Motion carried unanimously.
+
+
+(9) Board ratification for Forsyth County, on behalf of the Sheriff’s Office, to accept the
+FIFA World Cup Grant additional funding from the Department of Homeland Security's
+(DHS) Federal Emergency Management Agency (FEMA) through the Georgia
+Emergency Management Agency (GEMA) and the Atlanta World Cup Host Committee
+in the amount of $5,363.00 with no match requirement for the purpose of providing
+Work Session Minutes  Page 8
+November 10, 2026
+security at World Cup events in the Atlanta Metro area and approval of the
+corresponding Budget Resolution. Staff requests this Item be considered on a "Time
+Sensitive" basis
+
+ Richard Tucker, Chief of Staff, Sheriff’s Office, addressed the Board. There was a motion by
+Commissioner Semanson and a second by Commissioner Hill to approve the ratification for
+Forsyth County, on behalf of the Sheriff’s Office, to accept the FIFA World Cup Grant
+additional funding from the Department of Homeland Security's (DHS) Federal Emergency
+Management Agency (FEMA) through the Georgia Emergency Management Agency
+(GEMA) and the Atlanta World Cup Host Committee in the amount of $5,363.00 with no
+match requirement for the purpose of providing security at World Cup events in the Atlanta
+Metro area and approval of the corresponding Budget Resolution and that this Item is
+approved Time Sensitive. Motion carried unanimously.
+
+(10) Board ratification of an agreement with Palatine Technology Group in the amount of
+$12,500.00 for Forsyth County Georgia Magistrate Court data migration and with
+authorization for the County Manager to execute related documents. Staff requests
+this Item be considered on a "Time Sensitive" basis
+
+ Mike Seymour, CIO, Department of IS&T, addressed the Board. There was a motion by
+Commissioner Semanson and a second by Commissioner Hill to approve the ratification of
+an agreement with Palatine Technology Group in the amount of $12,500.00 for Forsyth
+County Georgia Magistrate Court data migration and with authorization for the County
+Manager to execute related documents and that this Item is approved Time Sensitive. Motion
+carried unanimously.
+
+(11) Board consideration and approval of a 6-year Master Services Agreement between
+Eagleview and Forsyth County, in the amount of $458,445.00, to provide aerial imagery
+updates on a bi-annual schedule. Staff requests this Item be considered on a "Time
+Sensitive" basis
+
+ Michael Hoff, Manager, Department of GIS, addressed the Board. There was a motion by
+Commissioner Hill and a second by Commissioner Moore to approve a 6-year Master
+Services Agreement between Eagleview and Forsyth County, in the amount of $458,445.00,
+to provide aerial imagery updates on a bi-annual schedule and that this Item is approved
+Time Sensitive. Motion carried unanimously.
+
+(12) Board consideration and approval of a request to the Georgia Department of
+Transportation (GDOT) for a Traffic Signal on SR 400 Express Lanes at Union Hill
+Road
+
+ Denise Freund, Deputy Director, Department of Engineering, addressed the Board. There
+was a motion by Commissioner Semanson and a second by Commissioner Hill to approve
+the request to the Georgia Department of Transportation (GDOT) for a Traffic Signal on SR
+400 Express Lanes at Union Hill Road. Motion carried unanimously.
+
+(13) Board consideration and approval of a Professional Services Agreement with Spicer
+Group, Inc. in the not to exceed amount of $69,400.00 for the Trammel Road Bridge
+Deck Replacement Project
+
+ Denise Freund, Deputy Director, Department of Engineering, addressed the Board. There
+was a motion by Commissioner John and a second by Commissioner Semanson to approve
+a Professional Services Agreement with Spicer Group, Inc. in the not to exceed amount of
+$69,400.00 for the Trammel Road Bridge Deck Replacement Project. Motion carried
+unanimously.
+Work Session Minutes  Page 9
+November 10, 2026
+
+(14) Board approval of a Task Order with Curbco, Inc. in the amount of $98,235.00 to
+provide services under the Concrete Repairs As-Needed Agreement (Contract
+1202300026) for the Riverstone Plantation project
+
+ Denise Freund, Deputy Director, Department of Engineering, addressed the Board. There
+was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve a Task Order with Curbco, Inc. in the amount of $98,235.00 to provide services
+under the Concrete Repairs As-Needed Agreement (Contract 1202300026) for the
+Riverstone Plantation project. Motion carried unanimously.
+
+(15) Board ratification of an Emergency Sinkhole Repair at 6500 Industrial Way with
+Townley Construction Company, Inc. in the amount of $138,327.62
+
+ Denise Freund, Deputy Director, Department of Engineering, addressed the Board. There
+was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve the ratification of an Emergency Sinkhole Repair at 6500 Industrial Way with
+Townley Construction Company, Inc. in the amount of $138,327.62. Motion carried
+unanimously.
+
+
+(16) Board consideration and approval of an agreement between Forsyth County and the
+South Forsyth County Community Improvement District (CID) regarding consent to
+install artwork
+
+ Barry Lucas, Assistant County Manager, and Anthony Rodriguez with the CID, addressed
+the Board and displayed photos of the proposed artwork and the locations. There was a
+motion by Commissioner Semanson and a second by Commissioner John to approve the
+agreement between Forsyth County and the South Forsyth County Community Improvement
+District (CID) regarding consent to install artwork. Motion carried unanimously.
+
+
+(17) Board consideration and approval of an Intergovernmental Agreement (IGA) between
+Forsyth County and Georgia Department of Transportation (GDOT) regarding stockpile
+storage at Antioch Water Treatment Plant
+
+ Barry Lucas, Assistant County Manager, and David McKee, County Manager, addressed the
+Board. There was a motion by Commissioner Moore and a second by Commissioner
+Semanson to approve an Intergovernmental Agreement (IGA) between Forsyth County and
+Georgia Department of Transportation (GDOT) regarding stockpile storage at Antioch Water
+Treatment Plant. Motion carried unanimously.
+
+
+(18) Board consideration and approval of the Annual Software Subscription for Trimble
+Unity Maintain with Trimble, Inc. in the amount of $65,839.69 for Fiscal Year 2027,
+$140,464.80 for Fiscal Year 2028, and $147,488.04 for Fiscal Year 2029, with approval
+of the associated software agreement
+
+ Scott Adams, Director, Department of Water and Sewer, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Moore to approve the Annual
+Software Subscription for Trimble Unity Maintain with Trimble, Inc. in the amount of
+$65,839.69 for Fiscal Year 2027, $140,464.80 for Fiscal Year 2028, and $147,488.04 for
+Fiscal Year 2029, with approval of the associated software agreement. Motion carried
+unanimously.
+
+
+
+Work Session Minutes  Page 10
+November 10, 2026
+(19) Board consideration and approval of Supplemental Maintenance and Support Services
+with Timmons Group, Inc. under the Professional Services Agreement for Asset
+Management - Computerized Maintenance Management System Software Solution
+(RFP 16-73-3340) in the amount of $394,034.00 for the Trimble Unity Upgrade Project
+
+ Scott Adams, Director, Department of Water and Sewer, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Moore to approve
+Supplemental Maintenance and Support Services with Timmons Group, Inc. under the
+Professional Services Agreement for Asset Management - Computerized Maintenance
+Management System Software Solution (RFP 16-73-3340) in the amount of $394,034.00 for
+the Trimble Unity Upgrade Project. Motion carried unanimously.
+
+(20) Board consideration and approval of Task Order No. 4 with Black & Veatch
+Corporation under the Standard Services Agreement for Water and Sewer Engineering
+Services As-Needed (Contract No. 1202300004) in the amount of $279,655.00 for the
+Trimble Unity Maintain Migration Advisory Support Project
+
+ Scott Adams, Director, Department of Water and Sewer, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Moore to approve Task Order
+No. 4 with Black & Veatch Corporation under the Standard Services Agreement for Water
+and Sewer Engineering Services As-Needed (Contract No. 1202300004) in the amount of
+$279,655.00 for the Trimble Unity Maintain Migration Advisory Support Project. Motion
+carried unanimously.
+
+(21) Board consideration and approval of Change Order No. 1 to the Progressive Design
+Build Agreement with Crowder Construction Company (Contract No. 1202600015) in
+the amount of $5,769,879.00 for an early equipment allowance for the Antioch Water
+Treatment Plant Emergency Backup Generator Project.  Staff requests this Item be
+considered on a "Time Sensitive" basis
+
+ Scott Adams, Director, Department of Water and Sewer, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Moore to approve Change
+Order No. 1 to the Progressive Design Build Agreement with Crowder Construction Company
+(Contract No. 1202600015) in the amount of $5,769,879.00 for an early equipment allowance
+for the Antioch Water Treatment Plant Emergency Backup Generator Project and that this
+Item is approved Time Sensitive. Motion carried unanimously.
+
+Chairman John shared a story of having been notified of a water leak at his home via the
+WaterSmart app.
+
+At this time, Scott Adams, Director, Department of Water and Sewer, announced that Lynnette
+Ramirez has taken the role of Deputy Director with the Department of Water and Sewer in place of
+Steve Ratzlaff who has retired.
+
+
+(22) Board consideration and approval of Amendment No. 1 to the CIPP Lining of Sewer
+Pipes and Laterals As-Needed Agreement with Southeast Pipe Survey, Inc. (Contract
+No. 1202500008) to add additional bid line items to Exhibit "B" (Compensation of
+Services)
+
+ Lynnette Ramirez, Deputy Director, Department of Water and Sewer, addressed the Board.
+There was a motion by Commissioner Moore and a second by Commissioner Hill to approve
+Amendment No. 1 to the CIPP Lining of Sewer Pipes and Laterals As-Needed Agreement
+with Southeast Pipe Survey, Inc. (Contract No. 1202500008) to add additional bid line items
+to Exhibit "B" (Compensation of Services). Motion carried unanimously.
+
+Work Session Minutes  Page 11
+November 10, 2026
+
+(23) Board consideration and approval of Client Acknowledgment and Novation of Existing
+Agreements from TranSystems Corporation to GFT Infrastructure Inc. for RFQ 25-55-
+1514 State Route 369 Passing Lanes Engineering and Design Services and RFP 26-32-
+1514 Transportation Program Management and Construction Engineering and
+Inspection Services As-Needed, including all amendments, renewals, modifications,
+work authorizations, and all task orders issued under these Agreements
+
+ John Jefferson, Director, Department of Capital Projects, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Moore to approve Client
+Acknowledgment and Novation of Existing Agreements from TranSystems Corporation to
+GFT Infrastructure Inc. for RFQ 25-55-1514 State Route 369 Passing Lanes Engineering and
+Design Services and RFP 26-32-1514 Transportation Program Management and
+Construction Engineering and Inspection Services As-Needed, including all amendments,
+renewals, modifications, work authorizations, and all task orders issued under these
+Agreements. Motion carried unanimously.
+
+
+(24) Board ratification of a deductive Change Order #40 with Vertical Earth, Inc. (Contract #
+1202000030) in the amount of $11,285.95 for a ride quality penalty assessed by the
+Georgia Department of Transportation for the SR 369/SR 400 Bridge (PEW29)
+
+ John Jefferson, Director, Department of Capital Projects, and David McKee, County
+Manager, addressed the Board. There was a motion by Commissioner Moore and a second
+by Commissioner Semanson to approve the ratification of a deductive Change Order #40
+with Vertical Earth, Inc. (Contract # 1202000030) in the amount of $11,285.95 for a ride
+quality penalty assessed by the Georgia Department of Transportation for the SR 369/SR
+400 Bridge (PEW29). Motion carried unanimously.
+
+
+(25) Board consideration and approval of Deductive Change Order #41 with Vertical Earth,
+Inc. (Contract #1202000029) to reduce the contract value by $257,634.79 and reconcile
+the final quantities for the SR 369 Widening portion of the SR369/SR400 Project
+(PEW29). Staff requests this Item be considered on a “Time Sensitive” basis
+
+ John Jefferson, Director, Department of Capital Projects, and David McKee, County
+Manager, addressed the Board. There was a motion by Commissioner Moore and a second
+by Commissioner Semanson to approve Deductive Change Order #41 with Vertical Earth,
+Inc. (Contract #1202000029) to reduce the contract value by $257,634.79 and reconcile the
+final quantities for the SR 369 Widening portion of the SR369/SR400 Project (PEW29) and
+that this Item is approved Time Sensitive. Motion carried unanimously.
+
+
+(26) Board consideration and approval of Commitment Change Order #002 to Contract
+#1202600019 with MAPP, LLC for the Sharon Springs Park Campus Renovations in the
+amount of $0
+
+ Erica Madsen, Senior Capital Projects Manager, Department of Capital Projects, addressed
+the Board. There was a motion by Commissioner Semanson and a second by Commissioner
+John to approve Commitment Change Order #002 to Contract #1202600019 with MAPP,
+LLC for the Sharon Springs Park Campus Renovations in the amount of $0. Motion carried
+unanimously.
+
+
+(27) Board consideration and approval of a Water Easement for Forsyth County Water and
+Sewer at the Bennett Park Redevelopment Project
+
+ Erica Madsen, Senior Capital Projects Manager, Department of Capital Projects, addressed
+the Board. There was a motion by Commissioner Moore and a second by Commissioner
+Work Session Minutes  Page 12
+November 10, 2026
+Semanson to approve a Water Easement for Forsyth County Water and Sewer at the
+Bennett Park Redevelopment Project. Motion carried unanimously.
+
+(28) Board consideration and approval of Change Order #002 to Contract #1202500016 with
+Townley Construction Company for a time extension (no associated cost) for the Coal
+Mountain Park Sewer Improvements (P18CM)
+
+ James Wilson, Project Manager, Department of Capital Projects, addressed the Board.
+There was a motion by Commissioner Moore and a second by Commissioner Semanson, to
+approve Change Order #002 to Contract #1202500016 with Townley Construction Company
+for a time extension (no associated cost) for the Coal Mountain Park Sewer Improvements
+(P18CM). Motion carried unanimously.
+
+(29) Board consideration and approval to award quote 27-09-1620 to Kept Companies of
+NJ, Inc. d/b/a Fleetwash in the amount of $31,372.73 for Kitchen Exhaust Systems
+Inspection, Cleaning, and Maintenance at various County locations for the Department
+of Public Facilities with the approval of the associated General Services Agreement
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Semanson to award quote 27-
+09-1620 to Kept Companies of NJ, Inc. d/b/a Fleetwash in the amount of $31,372.73 for
+Kitchen Exhaust Systems Inspection, Cleaning, and Maintenance at various County locations
+for the Department of Public Facilities with the approval of the associated General Services
+Agreement. Motion carried unanimously.
+
+
+(30) Board consideration and approval of a Task Order with Hussey, Gay, Bell & DeYoung
+in the amount of $172,720.00 for Design Services at the Hightower Road Landfill for
+the Driver Training Facility with approval of the associated General Services
+Agreement
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Moore to approve a Task Order
+with Hussey, Gay, Bell & DeYoung in the amount of $172,720.00 for Design Services at the
+Hightower Road Landfill for the Driver Training Facility with approval of the associated
+General Services Agreement. Motion carried unanimously.
+
+
+(31) Board consideration and approval to award Bid 26-77-1620 to EOLA Power, LLC in the
+amount of $104,434.63 for the UPS (Uninterruptible Power Supply) Unit & Battery
+Replacement at the Public Safety Complex for the Department of Public Facilities with
+approval of the associated General Services Agreement
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was
+motion by Commissioner Semanson and a second by Commissioner Hill to award Bid 26-77-
+1620 to EOLA Power, LLC in the amount of $104,434.63 for the UPS (Uninterruptible Power
+Supply) Unit & Battery Replacement at the Public Safety Complex for the Department of
+Public Facilities with approval of the associated General Services Agreement. Motion carried
+unanimously.
+
+
+(32) Board consideration and approval to enter into an agreement with SCANA Energy
+Marketing, LLC via Georgia State Contract Number 99999-001-SPD0000153-0001, for
+Natural Gas service in 2027 for County Facilities with approval of the associated
+contract
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner John to approve an agreement
+Work Session Minutes  Page 13
+November 10, 2026
+with SCANA Energy Marketing, LLC via Georgia State Contract Number 99999-001-
+SPD0000153-0001, for Natural Gas service in 2027 for County Facilities with approval of the
+associated contract. Motion carried unanimously.
+
+(33) Board consideration and approval to award ITQ 27-04-1500 to A1 Shredding and
+Recycling, Inc. for Document & Record Destruction Services As-Needed for the
+Department of Public Facilities with approval of the associated General Services
+Agreement
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was a
+motion by Commissioner Hill and a second by Commissioner Moore to award ITQ 27-04-
+1500 to A1 Shredding and Recycling, Inc. for Document & Record Destruction Services As-
+Needed for the Department of Public Facilities with approval of the associated General
+Services Agreement. Motion carried unanimously.
+
+(34) Board consideration and approval of a Services Agreement with CPL Architects,
+Engineers and Landscape Architect, D.P.C. (P.C.) for Architectural Design Review
+Services for the Department of Planning and Community Development
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board. There was a motion by Commissioner Moore and a second by Commissioner Hill to
+approve a Services Agreement with CPL Architects, Engineers and Landscape Architect,
+D.P.C. (P.C.) for Architectural Design Review Services for the Department of Planning and
+Community Development. Motion carried unanimously.
+
+
+(35) Board consideration and possible direction of a Board generated rezoning for ZA4108,
+Vijay Garlapati.  In accordance with UDC 8-5.5(I), if an application for a land
+disturbance permit has not been submitted within 18 months of zoning approval, the
+Board may consider rezoning to a constitutional zoning designation - District 1
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board. There was a motion by Commissioner Hill and a second by Commissioner Moore to
+postpone a Board generated rezoning for ZA4108, Vijay Garlapati, for 18 months. Motion
+carried unanimously.
+
+
+(36) Board consideration and possible direction regarding a County-Initiated Conditional
+Use Permit (CUP) to build a new dance studio on property zoned Commercial
+Business District (CBD) with a variance to 1. Reduce the buffer abutting Georgia
+Highway 400 adjacent to the existing drainage easement only from 40 ft. to 0 ft. (UDC
+10-1.10(A)(1), parcel 218-040 - District 1 - Hill / Moore
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board. There was a motion by Commissioner Hill and a second by Commissioner Semanson
+to authorize staff to commence the Public Hearing process regarding a County-Initiated
+Conditional Use Permit (CUP) to build a new dance studio on property zoned Commercial
+Business District (CBD) with a variance to 1. Reduce the buffer abutting Georgia Highway
+400 adjacent to the existing drainage easement only from 40 ft. to 0 ft. (UDC 10-1.10(A)(1),
+parcel 218-040, as presented. Motion carried unanimously.
+
+(37) Board consideration of a proposed Unified Development Code (UDC) amendment,
+amending UDC Chapter 10, to terminate any short-term rental property continuing to
+operate under a claim of legal nonconforming status, irrespective of the merits or lack
+of merits of such claim of nonconforming status, by May 1, 2027
+
+Work Session Minutes  Page 14
+November 10, 2026
+ Ken Jarrard, County Attorney, addressed the Board and read aloud the proposed
+amendments. There was a motion by Commissioner Moore and a second by Commissioner
+Semanson to authorize staff to commence the Public Hearing process regarding a proposed
+Unified Development Code (UDC) amendment, amending UDC Chapter 10, to terminate any
+short-term rental property continuing to operate under a claim of legal nonconforming status,
+irrespective of the merits or lack of merits of such claim of nonconforming status, by May 1,
+2027. Motion carried unanimously.
+
+(38) Freedom Park property discussion - Hill / Moore
+
+ Commissioner Hill addressed the Board. There was a motion by Commissioner Hill and a
+second by Commissioner Moore to authorize the County Manager to conduct a survey
+identifying the footprint of the administration building vs. the footprint of the remainder of the
+property at Freedom Park. Motion carried unanimously.
+
+(39) Board discussion of Paramedical tattooing – Semanson / Hill
+
+ Commissioner Semanson addressed the Board. There was a motion by Commissioner
+Semanson and a second by Commissioner Hill to authorize staff to present proposed
+language to modify the Unified Development Code (UDC) regarding paramedical tattooing
+and tattoo shops at a future Board of Commissioners meeting. Motion carried unanimously.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Hill to
+authorize staff to present proposed language to modify the Ordinance regarding paramedical
+tattooing and tattoo shops at a future Board of Commissioners meeting. Motion carried
+unanimously.
+
+(40) Board discussion and approval of a donation of two Forsyth County Sheriff vehicles to
+City of McCaysville Police Department – County Manager – Please see Page #7 for
+action taken.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Hill to recess the
+Work Session and enter into Executive Session for the purposes of Litigation, Land Acquisition,
+and/or Personnel at 3:00 p.m. Motion carried with unanimously.
+
+Ken Jarrard, County Attorney, stated there would be no additional action taken following Executive
+Session other than adjournment.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Moore to
+reconvene the Work Session at 3:51 p.m. Motion carried with four Board members in favor (John,
+Moore, Levent and Semanson) and one Board member absent (Hill).
+
+There was a motion by Commissioner Semanson and a second by Commissioner Moore to adjourn
+the Work Session at 3:51 p.m. Motion carried with four members in favor (John, Moore, Levent and
+Semanson) and one Board member absent (Hill).
+
+
+
+_______________________
+Clerk of Commission
+
+The above and foregoing Minutes are hereby certified as being correct and ordered as recorded.
+
+
+
+
+Work Session Minutes  Page 15
+November 10, 2026
+
+  ____________________________
+  Alfred John, Chairman
+
+   ____________________________
+  Kerry Hill, Vice Chairman
+
+   ____________________________
+  Mendy Moore, Secretary
+
+   ____________________________
+  Todd Levent, Member
+
+   ____________________________
+  Laura Semanson, Member
+
+
+
+Please reference the streaming video located on the Forsyth County website, www.forsythco.com,
+for detailed information concerning this Meeting.

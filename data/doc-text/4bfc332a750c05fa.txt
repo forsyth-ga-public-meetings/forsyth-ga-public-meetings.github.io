@@ -1,0 +1,960 @@
+UNOFFICIAL TEXT EXTRACTION of https://www.forsythco.com/app/uploads/2026/07/Minutes_11.5.2026-UA.pdf, extracted 2026-12-16.
+
+This is an automatic plain-text extraction of a minutes published by
+the Forsyth County (Official Minutes PDF). It is NOT authoritative. Layout, tables,
+signatures and anything the extractor could not read are lost or
+garbled. The original document at the URL above is the official record.
+========================================================================
+
+FORSYTH COUNTY BOARD OF COMMISSIONERS
+REGULAR MEETING / PUBLIC HEARINGS
+NOVEMBER 5, 2026
+OFFICIAL MINUTES
+On Thursday, November 5, 2026, at 5:00 p.m. in the Commissioners’ Meeting Room of the
+Forsyth County Board of Commissioners Building, the Forsyth County Board of Commissioners
+held a Regular Meeting / Public Hearings with the following persons present: Alfred John –
+Chairman, Kerry Hill – Vice Chair, Mendy Moore - Secretary, Todd Levent – Member, Laura
+Semanson – Member, Ken Jarrard – County Attorney, and Kiersten Law - County Clerk.
+AGENDA
+FORSYTH COUNTY BOARD OF COMMISSIONERS
+THURSDAY, NOVEMBER 5, 2026 AT 5:00 PM
+110 EAST MAIN STREET, SUITE 220
+CUMMING, GEORGIA 30040
+I. Call Meeting to Order
+II. Invocation and Pledge of Allegiance
+III. Adoption of Agenda
+IV. Election of Board Chair for 2027
+V. Announcements and Reports
+VI. Public Comments
+VII. Adoption of Minutes
+(1) Regular Meeting / Public Hearings of October 15, 2026 - C ounty Clerk
+(2) Work Session and Executive Session of October 20, 2026 - Co unty Clerk
+VIII. Consent Agenda
+(1) Board Ratification of the following items that were discussed and voted on at the
+W
+ork Session held on October 20, 2026 (as anticipated by Board Rule 1.07.01):
+(A) Board approval of a Subscription Service agreement with Ford Motor
+C
+ompany for a no-charge trial of on-board vehicle dashcams - Director,
+Department of Fleet and Environmental Services
+(B) Board approval of the FY27 Professional Services Contract with University of
+G
+eorgia Extension as approved in the Forsyth County 2027 budget - Director,
+Forsyth County Extension Services
+(C) Board to award Quote 27-06 -3150 to North Cherokee Electrical, LLC. for
+Traffic Signal Maintenance and Repairs As Needed for the Department of
+Engineering with approval of the associated General Services Agreement –
+Deputy Director, Department of Engineering
+Regular Meeting / Public Hearings Minutes  Page 2
+November 5, 2026
+(D) Board authorization for Forsyth County, on behalf of the Forsyth County
+Sheriff’s Office, to accept the award of the Governor’s Office of Highway
+Safety’s Highway Enforcement of Aggressive Traffic (HEAT) Grant GA-2027-
+ForsythSO-096 in the amount of $109,101.01 for the Forsyth County Sheriff's
+Office HEAT Program with $72,734.01 required match – Chief of Staff,
+Sheriff’s Office
+
+(E) Board adoption of the updated Standard Specifications for Water Distribution
+and Sanitary Sewer Systems - Director, Department of Water and Sewer
+
+(F) Board approval of IDQ-084 with Lanier Contracting Co. under the Indefinite
+Quantity Mechanical Contractor Contract (Contract No. 1202500002) in the
+amount of $110,277.15 for Construction Services for the Antioch WTP High
+Service Pump Station Freeze Protection project – Deputy Director,
+Department of Water and Sewer
+
+
+(G) Board approval of the emergency purchase with Ovivo USA, LLC in the amount
+of $208,080.00 for two (2) fine screen drums for the Fowler Water Reclamation
+Facility – Deputy Director, Department of Water and Sewer
+
+(H) Board approval of Change Order #5 to the Vertical Earth Agreement (Munis
+Contract 1202500021-Bid 25-83-1620) Barker Overlook Project in the amount
+of $15,526.70 to acquire additional rock as part of the Barker Overlook Project
+- Director, Department of Public Facilities
+
+
+(I) Board to award Quote 27-16-1620 to Bureau Veritas National Elevator
+Inspection Services, Inc. in the amount of $6,921.00 for State Mandated
+Annual Elevator Inspections for the Department of Public Facilities with
+approval of the associated General Services Agreement – Director,
+Department of Public Facilities
+
+(J) Board to authorize the addition of six (6) Full-Time positions in 2026, currently
+budgeted for FY2027, to allow for staffing and preparation necessary to
+assume custodial responsibilities on January 1, 2027. No additional funding is
+required in the FY2026 Budget – Director, Department of Public Facilities
+
+(K) Board approval of Task Order No. 05 for Transportation Program
+Management and Construction Engineering & Inspection (PM/CEI) Services
+As-Needed Agreement for Volkert, Inc. in the amount not to exceed
+$1,924,722.00, for Project 21-125-3190 Old Atlanta Road Phases 4 & 5 –
+Transportation Senior Project Manager (Nyakwela), Department of Capital
+Projects
+
+
+(L) Board approval of Commitment Change Order #005 to Agreement 21-125-
+3190 Old Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the
+amount of $90,385.16 for James Burgess Road dual left turn lanes –
+Transportation Senior Project Manager (Nyakwela), Department of Capital
+Projects
+
+(M) Board approval of Commitment Change Order #006 to agreement 21-125-
+3190 Old Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the
+amount of $373,035.53 for 20-inch water reuse by-pass – Transportation
+Senior Project Manager (Nyakwela), Department of Capital Projects
+
+Regular Meeting / Public Hearings Minutes  Page 3
+November 5, 2026
+(N) Board approval of Task Order No. 06 for Transportation Program
+Management and Construction Engineering & Inspection (PM/CEI) Services
+As-Needed Agreement for Volkert, Inc. in an amount not to exceed
+$141,365.00 for SPLOST IX Transportation Bundle 7, Holtzclaw Road at
+Chattahoochee Road (PE148) Roundabout Project – Transportation Senior
+Project Manager (Nyakwela), Department of Capital Projects
+
+
+(O) Board approval of Change Order #001 to Agreement SPLOST IX
+Transportation Bundle 1 with E.R. Snell Contractor, Inc. in the amount of
+$92,743.52 for the Holtzclaw Rd./ Rowe Lane Extension project –
+Transportation Senior Project Manager (Nyakwela), Department of Capital
+Projects
+
+
+(P) Board approval of Task Order #12 to As Needed Services Agreement
+1202400022 with Jericho Design Group, LLC for the County Way Campus,
+Master Planning and Program design services in the amount of $451,500.00 -
+Vertical Capital Projects Manager, Department of Capital Projects
+
+
+(Q) Board approval of Change Order #ARS 006 to the Amended and Restated
+Engineering Services Agreement with HUSSEY, GAY, BELL & DEYOUNG,
+INC., CONSULTING ENGINEERS, for additional Construction Administration
+in the amount of $11,760.00 for the Water & Sewer Maintenance Warehouse
+project - Vertical Capital Projects Manager, Department of Capital Projects
+
+(R) Board approval of Project Framework Agreement (PFA) Supplemental
+Agreement No. 2, PI 0019797 Punch Hammond Road Intersection
+Improvements (PE144), between the Georgia Department of Transportation
+(GDOT) and Forsyth County, which adds the following Supplemental Amounts
+to the PFA: $283,232.00 - Federal Supplemental Amount; $70,808.00 - Local
+Participation/Match, with approval of the associated budget resolution - Project
+Manager (Ibrahim), Department of Capital Projects
+
+
+(S) Board approval of a Resolution authorizing Investment and Designating
+Representatives to deposit and/or withdraw funds from the Local Government
+Investment Pool (LGIP) on behalf of Forsyth County - CFO, Department of
+Finance
+
+(T) Board postponement of a Board-generated rezoning for ZA4163, Tipton
+Development LLC, to the November 24, 2026 Work Session.  In accordance
+with UDC 8-5.5(I), if an application for a land disturbance permit has not been
+submitted within 18 months of zoning approval, the Board may consider
+rezoning to a constitutional zoning designation - District 5 – Director,
+Department of Planning and Community Development
+
+(U) Board authorization for staff to commence with the Public Hearing process
+regarding a recommendation from the Planning Commission to the Board of
+Commissioners to consider amendments to the Unified Development Code
+related to requirements for zoning buffers between non-residential uses and
+Specialty and PUD districts - Semanson / Moore
+
+
+(V) Board authorization to bring back code revisions regarding mass grading to a
+future Work Session meeting - County Manager
+
+
+Regular Meeting / Public Hearings Minutes  Page 4
+November 5, 2026
+(2) Board approval to commence the Unified Development Code (UDC) modification
+process to remove all references to "drug treatment facilities" and otherwise modify
+the zoning requirements for "clinics" to require such uses to be conditional use
+permits as opposed to permitted as of right - County Attorney
+
+(3) Board approval of nuisance abatement action for property located at 1810 Rising Mist
+Lane, Cumming, GA 30041 (Parcel ID No. 197 266; Parcel Owner: Estate of Wells
+Mary) - District 2 - County Attorney
+
+
+(4) Board adoption of a Resolution authorizing Affidavit concerning the Executive
+Session of October 20, 2026 - County Clerk
+
+(5) Board adoption of a Revolutionary America Pomeroy Proclamation to be presented
+on November 7, 2026 - Hill / Semanson
+
+
+IX. Public Hearings
+
+(1) Public Hearing related to extending the existing moratorium that prohibits the County
+from accepting applications for sketch plats or land disturbance permits, for a period
+of an additional one-hundred eighty (180) days, for residentially zoned properties that
+were rezoned prior to April 13, 2017. If approved, this will extend the moratorium until
+May 4, 2027 - County Attorney
+
+
+(2) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA4027 (Warehouse One - Cumming, L.L.C.) by Aidan Borden - Parcel
+099-014 - AZ260027 - District 1 - Director, Department of Planning and Community
+Development
+
+(3) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA3842 (14905 Hopewell Group, LLC) by Sicilian Spot Road LLC -
+Parcels 099-026 and 099-254 - AZ260028 - District 1 - Director, Department of
+Planning and Community Development
+
+(4) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA3687 (Lennar Georgia, LLC) by Outdoor Management Services,
+LLC - Parcel 101-287 - AZ260029 - District 1 - Director, Department of Planning and
+Community Development
+
+
+(5) Public Hearing and possible vote regarding an Alternate Design for Patricia Andre-
+Fadiran - Parcel 105-1077 - AD260017 - District 3 - Director, Department of Planning
+and Community Development
+(Postponed from the September 3, 2026 Agenda)
+
+(6) Public Hearing and possible vote regarding an Alternate Design for Atlantic Resorts,
+LLC - Parcel 042-672 - AD260021 - District 3 - Director, Department of Planning and
+Community Development
+
+(7) Board consideration and possible vote regarding a request made by Andrew Martin
+with Martin Associates Home Builders Inc. for a lot-size variance of 0.10 acres in
+order for an A1 lot to be 0.90 acres rather than the required 1 acre (UDC 15, Table
+15.2) – Parcel 269-394 – VA260047 – District 4 – Director, Department of Planning
+and Community Development
+
+
+Regular Meeting / Public Hearings Minutes  Page 5
+November 5, 2026
+(8) Public Hearing and possible vote regarding the approval of a Sketch Plat for
+Vinayaka Ventures LLC with the following variance to: 1. Reduce the exterior buffer
+from 30 ft. to 0 ft. as shown on the site plan (UDC Table 11.2(b)) - Parcel 295-041 -
+SP260004 - District 4 - Director, Department of Planning and Community
+Development
+
+(9) Public Hearing and possible vote regarding an Alternate Design for Noslen Ravelo
+with the following variance to: 1. Reduce the side setback from 10 ft. to 9 ft. (UDC
+Table 11.2(a)) - Parcel 260-116 - AD260020 - District 4 - Director, Department of
+Planning and Community Development
+
+(10) Public Hearing and possible vote regarding an Alternate Design for HCI DP Land
+Acquisition LLC - Parcel 234-025 - AD260022 - District 4 - Director, Department of
+Planning and Community Development
+
+(11) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA2975 (Norma R Vaughan) by trinityfortune llc with variances to: 1.
+Reduce the stream buffer from 50 ft. to 0 ft. (UDC 18-11.2(A)); 2. Reduce the
+impervious setback from 75 ft. to 0 ft. (UDC 18-11.2(B)); 3. Reduce the required
+number of off-street loading spaces from 5 to 0 (UDC 17-3.3) - Parcel 111-316 -
+AZ250046 - District 5 - Director, Department of Planning and Community
+Development
+(Postponed from the February 5, 2026, March 5, 2026, May 7, 2026, July 9, 2026 and October 1, 2026
+Agendas)
+
+X. Public Comments
+
+XI. Old Business
+
+XII. New Business
+
+(1) Christopher Flaugh - CP260023 - to operate a 1,250 sq. ft. vehicle sales dealership in
+an existing building with 2 parking spaces on 10.31 acres zoned Restricted Industrial
+District (M1) with the following variance to: 1. Reduce the required paved surface for
+the display of used vehicles from 1 acre to 0 acres (UDC 16-4.37(G)(1)) - Parcel 018-
+215 - District 3 - Director, Department of Planning and Community Development
+(Postponed from the July 23, 2026, August 20, 2026, and September 17, 2026 Agendas)
+
+(2) Board consideration of the request by Shawn McLendon and Ethan Underwood of
+Underwood & Beard, LLC for a Public Hearing regarding an appeal of the Zoning
+Board of Appeals’ decision on VA260046. The variance was denied on October 6,
+2026 – AV260003 – District 4 – Director, Department of Planning and Community
+Development
+
+(3) Board consideration and approval of the submission of a Final Consent Order and
+Judgment in the amount of $31,864.00 to resolve all issues in the condemnation case
+of Forsyth County v. 10,412.4 feet of claimed access rights, Bourne, Sawnee Valley,
+L.P. et al., Civil Action File No. 19CV-0219-2, and concerning the Molly View Point
+Water Tower site - County Attorney
+
+(4) Board discussion and possible direction regarding amendments to the Unified
+Development Code related to retail trade establishments and a possible moratorium
+on sketch plats, business licenses and rezonings – John / Moore
+
+
+Regular Meeting / Public Hearings Minutes  Page 6
+November 5, 2026
+XIII. Recess Regular Meeting
+
+XIV. Executive Session (if needed)
+
+XV. Adjournment
+
+Chairman John called the meeting to order at 5:00 p.m. with all Board members present.
+
+The Invocation and Pledge of Allegiance were led by Grace Williams, Customer Service Specialist,
+with the Department of Building & Licensing.
+
+ UNDER ADOPTION OF AGENDA THE FOLLOWING ACTIONS WERE TAKEN:
+
+There was a motion by Commissioner Levent and a second by Commissioner Moore to withdraw
+Public Hearing, #5 (Public Hearing and possible vote regarding an Alternate Design for Patricia
+Andre-Fadiran - Parcel 105-1077 - AD260017 - District 3), at the request of the applicant. Motion
+carried unanimously.
+
+There was a motion by Commissioner Levent and a second by Commissioner Hill to withdraw Public
+Hearing, Item #6 (Public Hearing and possible vote regarding an Alternate Design for Atlantic
+Resorts, LLC - Parcel 042-672 - AD260021 - District 3), at the request of the applicant. Motion
+carried unanimously.
+
+There was a motion by Commissioner Levent and a second by Commissioner Hill to postpone New
+Business, Item #1 (Christopher Flaugh - CP260023 - to operate a 1,250 sq. ft. vehicle sales
+dealership in an existing building with 2 parking spaces on 10.31 acres zoned Restricted Industrial
+District (M1) with the following variance to: 1. Reduce the required paved surface for the display of
+used vehicles from 1 acre to 0 acres (UDC 16-4.37(G)(1)) - Parcel 018-215 - District 3) to the Board
+of Commissioners Regular Meeting / Public Hearings of November 19, 2026. Motion carried
+unanimously.
+
+There was a motion by Commissioner Levent and a second by Commissioner Hill to add an Item
+(Board consideration and possible direction regarding a County-Initiated Condition Amendment on
+ZA2641 with a variance to reduce the buffer from 15 ft. to 0 ft. – Parcel 082-221 – District 3) as New
+Business, Item #5. Motion carried unanimously.
+
+There was a motion by Commissioner Hill and a second by Commissioner Moore to postpone Public
+Hearing, Item #2 (Public Hearing and possible vote regarding the request for an Amendment of
+Zoning Conditions on ZA4027 (Warehouse One - Cumming, L.L.C.) by Aidan Borden - Parcel 099-
+014 - AZ260027 - District 1) to the Board of Commissioners Regular Meeting / Public Hearings of
+December 3, 2026. Motion carried unanimously.
+
+There was a motion by Commissioner Hill and a second by Commissioner Semanson to postpone
+Public Hearing, Item #3 (Public Hearing and possible vote regarding the request for an Amendment
+of Zoning Conditions on ZA3842 (14905 Hopewell Group, LLC) by Sicilian Spot Road LLC - Parcels
+099-026 and 099-254 - AZ260028 - District 1) to the Board of Commissioners Regular Meeting /
+Public Hearings of December 3, 2026. Motion carried unanimously.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Levent to
+withdraw Public Hearing, Item #11 (Public Hearing and possible vote regarding the request for an
+Amendment of Zoning Conditions on ZA2975 (Norma R Vaughan) by trinityfortune llc with variances
+to: 1. Reduce the stream buffer from 50 ft. to 0 ft. (UDC 18-11.2(A)); 2. Reduce the impervious
+setback from 75 ft. to 0 ft. (UDC 18-11.2(B)); 3. Reduce the required number of off-street loading
+spaces from 5 to 0 (UDC 17-3.3) - Parcel 111-316 - AZ250046 - District 5) at the request of the
+applicant. Motion carried unanimously.
+Regular Meeting / Public Hearings Minutes  Page 7
+November 5, 2026
+
+There was a request by Commissioner Moore and a second by Commissioner Semanson to
+postpone New Business, Item #2 (Board consideration of the request by Shawn McLendon and
+Ethan Underwood of Underwood & Beard, LLC for a Public Hearing regarding an appeal of the
+Zoning Board of Appeals’ decision on VA260046. The variance was denied on October 6, 2026 –
+AV260003 – District 4) to the Board of Commissioners Regular Meeting / Public Hearings of
+November 19, 2026. Motion carried unanimously.
+
+There was a request by Commissioner Moore and a second by Commissioner Hill to add (Board
+consideration and possible direction regarding a County-Initiated Conditional Use Permit (CUP) to
+expand an existing place of worship on property zoned Agricultural District (A1), Single-Family
+Residential District (R1) and Office and Institutional District (O&I), Parcels 191-158 and 191-303) as
+New Business, Item #6 and (Board consideration and possible direction regarding a County-Initiated
+Zoning Condition Amendment on ZA3938 (Forsyth County Board of Commissioners) - Parcel 191-
+303 – District 4) as New Business, Item #7. Motion carried unanimously.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Hill to adopt the
+Agenda as amended. Motion carried unanimously.
+
+UNDER ELECTION OF BOARD CHAIR FOR 2027
+
+There was a motion by Commissioner John and a second by Commissioner Semanson to nominate
+and elect Commissioner Moore as Board Chair of the Board of Commissioners for 2027.  Motion
+carried unanimously.
+
+UNDER ANNOUNCEMENTS AND REPORTS THE FOLLOWING ACTION WAS TAKEN:
+
+Commissioner John commented on the recent passing of the term limits for Board of Commissioners
+item that appeared on the November 3, 2026 ballot.
+
+David McKee, County Manager, stated the Freedom Park Administration Building would be lit up in
+green lights as part of Operation Green Light, a nationwide Veterans Day initiative honoring U.S.
+Veterans, and will run from November 5-11, 2026.
+
+
+UNDER PUBLIC COMMENTS THE FOLLOWING PERSONS ADDRESSED THE BOARD:
+
+Mikey Edge
+Chris Lin
+Juliana Rivera
+Kirk Wintersteen
+
+UNDER ADOPTION OF MINUTES THE FOLLOWING ACTIONS WERE TAKEN:
+
+(1)
+ Regular Meeting / Public Hearings of October 15, 2026 - County Clerk
+
+There was a motion by Commissioner Hill and a second by Commissioner Moore to adopt
+the Minutes of the Regular Meeting / Public Hearings of October 15, 2026. Motion carried
+unanimously.
+
+(2) Work Session and Executive Session of October 20, 2026 - County Clerk
+
+There was a motion by Commissioner Hill and a second by Commissioner Moore to adopt
+the Minutes of the Work Session and Executive Session of October 20, 2026. Motion carried
+unanimously.
+Regular Meeting / Public Hearings Minutes  Page 8
+November 5, 2026
+
+UNDER CONSENT AGENDA THE FOLLOWING ACTIONS WERE TAKEN:
+
+There was a motion by Commissioner Hill and a second by Commissioner Moore to adopt the
+Consent Agenda as presented (see below):
+
+(1) Board Ratification of the following items that were discussed and voted on at the Work
+Session held on October 20, 2026 (as anticipated by Board Rule 1.07.01):
+
+(A) Board approval of a Subscription Service agreement with Ford Motor Company for a
+no-charge trial of on-board vehicle dashcams - Director, Department of Fleet and
+Environmental Services
+
+
+(B) Board approval of the FY27 Professional Services Contract with University of Georgia
+Extension as approved in the Forsyth County 2027 budget - Director, Forsyth County
+Extension Services
+
+(C) Board to award Quote 27-06-3150 to North Cherokee Electrical, LLC. for Traffic
+Signal Maintenance and Repairs As Needed for the Department of Engineering with
+approval of the associated General Services Agreement – Deputy Director,
+Department of Engineering
+
+(D) Board authorization for Forsyth County, on behalf of the Forsyth County Sheriff’s
+Office, to accept the award of the Governor’s Office of Highway Safety’s Highway
+Enforcement of Aggressive Traffic (HEAT) Grant GA-2027-ForsythSO-096 in the
+amount of $109,101.01 for the Forsyth County Sheriff's Office HEAT Program with
+$72,734.01 required match – Chief of Staff, Sheriff’s Office
+
+
+(E) Board adoption of the updated Standard Specifications for Water Distribution and
+Sanitary Sewer Systems - Director, Department of Water and Sewer
+
+(F) Board approval of IDQ-084 with Lanier Contracting Co. under the Indefinite Quantity
+Mechanical Contractor Contract (Contract No. 1202500002) in the amount of
+$110,277.15 for Construction Services for the Antioch WTP High Service Pump
+Station Freeze Protection project – Deputy Director, Department of Water and Sewer
+
+(G) Board approval of the emergency purchase with Ovivo USA, LLC in the amount of
+$208,080.00 for two (2) fine screen drums for the Fowler Water Reclamation Facility –
+Deputy Director, Department of Water and Sewer
+
+(H) Board approval of Change Order #5 to the Vertical Earth Agreement (Munis Contract
+1202500021-Bid 25-83-1620) Barker Overlook Project in the amount of $15,526.70 to
+acquire additional rock as part of the Barker Overlook Project - Director, Department
+of Public Facilities
+
+
+(I) Board to award Quote 27-16-1620 to Bureau Veritas National Elevator Inspection
+Services, Inc. in the amount of $6,921.00 for State Mandated Annual Elevator
+Inspections for the Department of Public Facilities with approval of the associated
+General Services Agreement – Director, Department of Public Facilities
+
+
+(J) Board to authorize the addition of six (6) Full-Time positions in 2026, currently
+budgeted for FY2027, to allow for staffing and preparation necessary to assume
+custodial responsibilities on January 1, 2027. No additional funding is required in the
+FY2026 Budget – Director, Department of Public Facilities
+Regular Meeting / Public Hearings Minutes  Page 9
+November 5, 2026
+
+(K) Board approval of Task Order No. 05 for Transportation Program Management and
+Construction Engineering & Inspection (PM/CEI) Services As-Needed Agreement for
+Volkert, Inc. in the amount not to exceed $1,924,722.00, for Project 21-125-3190 Old
+Atlanta Road Phases 4 & 5 – Transportation Senior Project Manager (Nyakwela),
+Department of Capital Projects
+
+(L) Board approval of Commitment Change Order #005 to Agreement 21-125-3190 Old
+Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the amount of $90,385.16
+for James Burgess Road dual left turn lanes – Transportation Senior Project Manager
+(Nyakwela), Department of Capital Projects
+
+(M) Board approval of Commitment Change Order #006 to agreement 21-125-3190 Old
+Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the amount of $373,035.53
+for 20-inch water reuse by-pass – Transportation Senior Project Manager (Nyakwela),
+Department of Capital Projects
+
+(N) Board approval of Task Order No. 06 for Transportation Program Management and
+Construction Engineering & Inspection (PM/CEI) Services As-Needed Agreement for
+Volkert, Inc. in an amount not to exceed $141,365.00 for SPLOST IX Transportation
+Bundle 7, Holtzclaw Road at Chattahoochee Road (PE148) Roundabout Project –
+Transportation Senior Project Manager (Nyakwela), Department of Capital Projects
+
+(O) Board approval of Change Order #001 to Agreement SPLOST IX Transportation
+Bundle 1 with E.R. Snell Contractor, Inc. in the amount of $92,743.52 for the
+Holtzclaw Rd./ Rowe Lane Extension project – Transportation Senior Project
+Manager (Nyakwela), Department of Capital Projects
+
+
+(P) Board approval of Task Order #12 to As Needed Services Agreement 1202400022
+with Jericho Design Group, LLC for the County Way Campus, Master Planning and
+Program design services in the amount of $451,500.00 - Vertical Capital Projects
+Manager, Department of Capital Projects
+
+
+(Q) Board approval of Change Order #ARS 006 to the Amended and Restated
+Engineering Services Agreement with HUSSEY, GAY, BELL & DEYOUNG, INC.,
+CONSULTING ENGINEERS, for additional Construction Administration in the amount
+of $11,760.00 for the Water & Sewer Maintenance Warehouse project - Vertical
+Capital Projects Manager, Department of Capital Projects
+
+(R) Board approval of Project Framework Agreement (PFA) Supplemental Agreement
+No. 2, PI 0019797 Punch Hammond Road Intersection Improvements (PE144),
+between the Georgia Department of Transportation (GDOT) and Forsyth County,
+which adds the following Supplemental Amounts to the PFA: $283,232.00 - Federal
+Supplemental Amount; $70,808.00 - Local Participation/Match, with approval of the
+associated budget resolution - Project Manager (Ibrahim), Department of Capital
+Projects
+
+
+(S) Board approval of a Resolution authorizing Investment and Designating
+Representatives to deposit and/or withdraw funds from the Local Government
+Investment Pool (LGIP) on behalf of Forsyth County - CFO, Department of Finance
+
+
+(T) Board postponement of a Board-generated rezoning for ZA4163, Tipton Development
+LLC, to the November 24, 2026 Work Session.  In accordance with UDC 8-5.5(I), if an
+application for a land disturbance permit has not been submitted within 18 months of
+Regular Meeting / Public Hearings Minutes  Page 10
+November 5, 2026
+zoning approval, the Board may consider rezoning to a constitutional zoning
+designation - District 5 – Director, Department of Planning and Community
+Development
+
+(U) Board authorization for staff to commence with the Public Hearing process regarding
+a recommendation from the Planning Commission to the Board of Commissioners to
+consider amendments to the Unified Development Code related to requirements for
+zoning buffers between non-residential uses and Specialty and PUD districts -
+Semanson / Moore
+
+(V) Board authorization to bring back code revisions regarding mass grading to a future
+Work Session meeting - County Manager
+
+(2) Board approval to commence the Unified Development Code (UDC) modification process to
+remove all references to "drug treatment facilities" and otherwise modify the zoning
+requirements for "clinics" to require such uses to be conditional use permits as opposed to
+permitted as of right - County Attorney
+
+(3) Board approval of nuisance abatement action for property located at 1810 Rising Mist Lane,
+Cumming, GA 30041 (Parcel ID No. 197 266; Parcel Owner: Estate of Wells Mary) - District 2
+- County Attorney
+
+(4) Board adoption of a Resolution authorizing Affidavit concerning the Executive Session of
+October 20, 2026 - County Clerk
+
+
+(5) Board adoption of a Revolutionary America Pomeroy Proclamation to be presented on
+November 7, 2026 - Hill / Semanson
+
+
+Motion carried unanimously.
+
+UNDER PUBLIC HEARINGS THE FOLLOWING ACTIONS WERE TAKEN:
+
+(1)
+ Public Hearing related to extending the existing moratorium that prohibits the County
+from accepting applications for sketch plats or land disturbance permits, for a period
+of an additional one-hundred eighty (180) days, for residentially zoned properties that
+were rezoned prior to April 13, 2017. If approved, this will extend the moratorium until
+May 4, 2027
+
+ Ken Jarrard, County Attorney, addressed the Board and provided a copy of the proposed
+Resolution to the Board. Tom Brown, Director, Department of Planning and Community
+Development, also addressed the Board and displayed an example of a staff report.
+
+ Chairman John declared the Public Hearing open.
+
+ Speaking in favor:
+ Kirk Wintersteen
+
+ Speaking in opposition:
+ None
+
+ Chairman John declared the Public Hearing closed.
+
+ There was a motion by Commissioner Semanson and a second by Commissioner Levent to
+extend the existing moratorium that prohibits the County from accepting applications for
+sketch plats or land disturbance permits, for a period of an additional one-hundred eighty
+Regular Meeting / Public Hearings Minutes  Page 11
+November 5, 2026
+(180) days, for residentially zoned properties that were rezoned prior to April 13, 2017, to
+May 4, 2027. Motion carried unanimously.
+
+(2) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA4027 (Warehouse One - Cumming, L.L.C.) by Aidan Borden - Parcel
+099-014 - AZ260027 - District 1 – This Item was postponed [during the Adoption of the
+Agenda] to the Regular Meeting / Public Hearings of December 3, 2026
+
+(3) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA3842 (14905 Hopewell Group, LLC) by Sicilian Spot Road LLC -
+Parcels 099-026 and 099-254 - AZ260028 - District 1 - This Item was postponed [during
+the Adoption of the Agenda] to the Regular Meeting / Public Hearings of December 3,
+2026
+
+(4) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA3687 (Lennar Georgia, LLC) by Outdoor Management Services, LLC -
+Parcel 101-287 - AZ260029 - District 1
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+ Chairman John declared the Public Hearing open.
+
+ Speaking in favor:
+ None
+
+ Speaking in opposition:
+ None
+
+ Chairman John declared the Public Hearing closed.
+
+ Adam Johnson addressed the Board at the request of Commissioner Hill.
+
+ There was a motion by Commissioner Hill and a second by Commissioner John to approve
+AZ260029 - the request for an Amendment of Zoning Conditions on ZA3687 (Lennar
+Georgia, LLC) by Outdoor Management Services, LLC – Parcel 101-287 – with the site plan
+as presented. Motion carried unanimously.
+
+
+(5) Public Hearing and possible vote regarding an Alternate Design for Patricia Andre-
+Fadiran - Parcel 105-1077 - AD260017 - District 3 – This Item was withdrawn [during the
+Adoption of the Agenda]
+
+(6) Public Hearing and possible vote regarding an Alternate Design for Atlantic Resorts,
+LLC - Parcel 042-672 - AD260021 - District 3 - This Item was withdrawn [during the
+Adoption of the Agenda]
+
+
+(7) Board consideration and possible vote regarding a request made by Andrew Martin
+with Martin Associates Home Builders Inc. for a lot-size variance of 0.10 acres in order
+for an A1 lot to be 0.90 acres rather than the required 1 acre (UDC 15, Table 15.2) –
+Parcel 269-394 – VA260047 – District 4
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+ Chairman John declared the Public Hearing open.
+Regular Meeting / Public Hearings Minutes  Page 12
+November 5, 2026
+
+ Speaking in favor:
+ Andy Martin
+
+ Speaking in opposition:
+ None
+
+ Chairman John declared the Public Hearing closed.
+
+ Andy Martin addressed the Board at the request of Commissioner Moore.
+
+ There was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve the request by Andrew Martin with Martin Associates Home Builders Inc.- VA260047
+– for a lot-size variance of 0.10 acres in order for an A1 lot to be 0.90 acres rather than the
+required 1 acre (UDC 15, Table 15.2) – Parcel 269-394 – with the site plan as presented.
+Motion carried unanimously.
+
+
+(8) Public Hearing and possible vote regarding the approval of a Sketch Plat for Vinayaka
+Ventures LLC with the following variance to: 1. Reduce the exterior buffer from 30 ft.
+to 0 ft. as shown on the site plan (UDC Table 11.2(b)) - Parcel 295-041 - SP260004 -
+District 4
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+ Chairman John declared the Public Hearing open.
+
+ Speaking in favor:
+ Sean Courtney
+
+ Speaking in opposition:
+ Suzan Dunning
+
+ Sean Courtney spoke in rebuttal.
+
+ Chairman John declared the Public Hearing closed.
+
+ Sean Courtney addressed the Board at the request of Commissioner Semanson.
+ Ken Jarrard addressed Board at the request of Commissioner Semanson.
+ Tom Brown addressed the Board at the request of Commissioner Moore.
+
+ There was a motion by Commissioner Moore and a second by Commissioner Levent to
+approve the Sketch Plat for Vinayaka Ventures LLC – SP260004 – with the elevations, site
+plan, variance and conditions as presented. The variance and conditions read as follows:
+
+ VARIANCE:
+
+1. Reduce the exterior buffer from 30 ft. to 0 ft. as shown on the site plan (UDC Table
+11.2 (b))
+
+CONDITIONS
+
+1. Development shall be substantially in accordance with Exhibit “A” and elevations on
+file in the Department.
+
+Regular Meeting / Public Hearings Minutes  Page 13
+November 5, 2026
+2. Owner/Developer shall dedicate right-of-way 60 feet from the centerline on Browns
+Bridge Road (aka S.R. 369) as part of site development or when needed for road
+improvement project as determined by GDOT and/or Forsyth County.
+
+3. Owner/Developer shall coordinate the proposed entrance design configuration with
+GDOT and obtain a GDOT encroachment permit for all work planned within the
+Browns Bridge Road (aka S.R. 369) right-of-way.
+
+4. Any improvements to the water system required to meet fire flow or other
+requirements shall be done at developer’s expense.
+
+5. There shall be a 10-foot minimum setback from all Utility Easements to any building,
+structure, or wall, unless otherwise approved by Forsyth County W&S.
+
+6. There shall be no trees planted within the right-of-way or in utility easements.
+
+7. A 6 ft. high wooden fence shall be placed approximately at the exterior buffer line as
+highlighted on Exhibit “B”.
+
+8. The 30 ft. exterior buffer shall remain undisturbed.
+
+9. District Commissioner approval shall be required for the monument sign.
+
+10. The mandatory HOA covenant shall provide that there be no clearing outside of the
+exterior fence.
+
+Motion carried unanimously.
+
+(9) Public Hearing and possible vote regarding an Alternate Design for Noslen Ravelo
+with the following variance to: 1. Reduce the side setback from 10 ft. to 9 ft. (UDC
+Table 11.2(a)) - Parcel 260-116 - AD260020 - District 4
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+ Chairman John declared the Public Hearing open.
+
+ Speaking in favor:
+ Catherine Vega
+
+ Speaking in opposition:
+ None
+
+ Chairman John declared the Public Hearing closed.
+
+Commissioner Hill left at 5:55 p.m.
+
+ There was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve the Alternate Design for Noslen Ravelo - AD260020 – Parcel 260-116 - with the
+exhibits, variance and conditions as displayed. The variance and conditions read as follows:
+
+ VARIANCE:
+
+ 1. Reduce the side setback from 10 ft. to 9 ft. (UDC Table 11.2(a)).
+
+Regular Meeting / Public Hearings Minutes  Page 14
+November 5, 2026
+ CONDITIONS:
+
+1. A brick veneer will be installed on the two sides visible from the right of way,
+specifically the front facing Robin Rd. and the side with the garage entrance. The
+brick veneer shall be painted to match the brick on the primary home. The exterior
+façade shall be substantially similar to Exhibit “A”.
+
+2. Landscaping shall be planted in front of the structure, facing the roadway as shown in
+Exhibit “A”.
+
+3. The applicant shall complete these conditioned enhancements within nine months of
+the approval of AD260020.
+
+Motion carried with four Board members in favor (John, Moore, Levent and Semanson) and one
+Board member absent (Hill).
+
+(10) Public Hearing and possible vote regarding an Alternate Design for HCI DP Land
+Acquisition LLC - Parcel 234-025 - AD260022 - District 4
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+ Chairman John declared the Public Hearing open.
+
+ Speaking in favor:
+ Ethan Underwood
+
+Commissioner Hill returned at 5:57 p.m.
+
+ Speaking in opposition:
+ Kirk Wintersteen
+
+ Chairman John declared the Public Hearing closed.
+
+ Ethan Underwood addressed the Board at the request of Commissioner Semanson.
+ Tom Brown addressed the Board.
+
+ There was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve the Alternate Design for HCI DP Land Acquisition LLC – AD260022 – Parcel 234-
+025 – with the exhibits and alternate designs as presented. The alternate designs read as
+follows:
+
+ ALTERNATE DESIGNS:
+
+1. Allow the use of concrete tilt wall and painted concrete with an exterior textured
+coating system as building materials on 100% of all facades (UDC Table 21.14).
+
+2. Eliminate requirement that facades over one hundred (100) feet in length must
+incorporate wall recesses or projections a minimum of six (6) inches in depth and
+constitute at least twenty percent (20%) of the total façade length (UDC 21-14.7 (E)).
+
+3. Eliminate requirement that parapets in individual building facades exceeding one
+hundred (100) continuous linear feet must be varied in height and projection (UDC
+21-14.7(F)).
+
+Regular Meeting / Public Hearings Minutes  Page 15
+November 5, 2026
+4. Eliminate requirement that parapets in individual building facades exceeding one
+hundred (100) continuous linear feet must use decorative elements such as crown
+moldings, dentils, brick soldier courses, or similar details (UDC 21-14.7(F)).
+
+Motion carried unanimously.
+
+(11) Public Hearing and possible vote regarding the request for an Amendment of Zoning
+Conditions on ZA2975 (Norma R Vaughan) by trinityfortune llc with variances to: 1.
+Reduce the stream buffer from 50 ft. to 0 ft. (UDC 18-11.2(A)); 2. Reduce the
+impervious setback from 75 ft. to 0 ft. (UDC 18-11.2(B)); 3. Reduce the required number
+of off-street loading spaces from 5 to 0 (UDC 17-3.3) - Parcel 111-316 - AZ250046 -
+District 5 – This Item was withdrawn [during the Adoption of the Agenda]
+
+
+UNDER PUBLIC COMMENTS THE FOLLOWING PERSON ADDRESSED THE BOARD:
+
+Mikey Edge
+Juliana Rivera
+
+UNDER OLD BUSINESS THE FOLLOWING ACTION WAS TAKEN:
+
+None
+
+UNDER NEW BUSINESS THE FOLLOWING ACTIONS WERE TAKEN:
+
+(1) Christopher Flaugh - CP260023 - to operate a 1,250 sq. ft. vehicle sales dealership in
+an existing building with 2 parking spaces on 10.31 acres zoned Restricted Industrial
+District (M1) with the following variance to: 1. Reduce the required paved surface for
+the display of used vehicles from 1 acre to 0 acres (UDC 16-4.37(G)(1)) - Parcel 018-215
+- District 3 – This Item was postponed [during the Adoption of the Agenda] to the
+Regular Meeting / Public Hearings of November 19, 2026
+
+(2) Board consideration of the request by Shawn McLendon and Ethan Underwood of
+Underwood & Beard, LLC for a Public Hearing regarding an appeal of the Zoning
+Board of Appeals’ decision on VA260046. The variance was denied on October 6, 2026
+– AV260003 – District 4 – This Item was postponed [during the Adoption of the
+Agenda] to the Regular Meeting / Public Hearings of November 19, 2026
+
+(3) Board consideration and approval of the submission of a Final Consent Order and
+Judgment in the amount of $31,864.00 to resolve all issues in the condemnation case
+of Forsyth County v. 10,412.4 feet of claimed access rights, Bourne, Sawnee Valley,
+L.P. et al., Civil Action File No. 19CV-0219-2, and concerning the Molly View Point
+Water Tower site
+
+ Ken Jarrard, County Attorney, addressed the Board.
+
+ There was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve the submission of a Final Consent Order and Judgment in the amount $31,864.00 to
+resolve all issues in the condemnation case of Forsyth County v. 10,412.4 feet of claimed
+access rights, Bourne, Sawnee Valley, L.P. et al., Civil Action File No. 19CV-0219-2, and
+concerning the Molly View Point Water Tower site. Motion carried unanimously.
+
+(4) Board discussion and possible direction regarding amendments to the Unified
+Development Code related to retail trade establishments and a possible moratorium
+on sketch plats, business licenses and rezonings – John / Moore
+Regular Meeting / Public Hearings Minutes  Page 16
+November 5, 2026
+
+ Commissioner John addressed the Board.
+ Ken Jarrard addressed the Board.
+
+ Board discussion was held.
+
+ There was a motion by Commissioner John and a second by Commissioner Semanson to
+approve a moratorium until December 4, 2026 on the receipt of applications for land
+disturbance permits, building permits, sketch plats, and business licenses for retail grocers in
+CBD zoned parcels not to apply to any entities where permits have already been accepted
+and are pending before the County or where rights have been vested. Motion carried with
+four Board members in favor (John, Hill, Moore and Semanson) and one Board member
+opposed (Levent).
+
+New Business Item #5, #6 and #7 were added [during the Adoption of the Agenda].
+
+(5) Board consideration and possible direction regarding a County-Initiated Zoning
+Condition Amendment on ZA2641 with a variance to reduce the buffer from 15 ft. to 0
+ft. – Parcel 082-221 – Levent / Hill
+
+Commissioner Semanson left at 6:43 p.m.
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+Commissioner Semanson returned at 6:45 p.m.
+
+ There was a motion by Commissioner Levent and a second by Commissioner Hill to
+authorize staff to commence the Public Hearing process regarding a County-Initiated Zoning
+Condition Amendment on ZA2641 with a variance to reduce the buffer from 15 ft. to 0 ft. –
+Parcel 082-221. Motion carried unanimously.
+
+(6) Board consideration and possible direction regarding a County-Initiated Conditional
+Use Permit (CUP) to expand an existing place of worship on property zoned
+Agricultural District (A1), Single-Family Residential District (R1) and Office and
+Institutional District (O&I), parcels 191-158 and 191-303 – District 4 – Moore / Hill
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+ There was a motion by Commissioner Moore and a second by Commissioner Semanson to
+authorize staff to commence the Public Hearing process regarding a County-Initiated
+Conditional Use Permit (CUP) to expand an existing place of worship on property zoned
+Agricultural District (A1), Single-Family Residential District (R1) AND Office and Institutional
+District (O&I), parcels 191-158 and 191-303. Motion carried unanimously.
+
+(7) Board consideration and possible direction regarding a County-Initiated Zoning
+Condition Amendment on ZA3938 (Forsyth County Board of Commissioners), parcel
+191-303 – District 4 – Moore / Hill
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board.
+
+ There was a motion by Commissioner Moore and a second by Commissioner Semanson to
+authorize staff to commence the Public Hearing process regarding a County-Initiated Zoning
+Regular Meeting / Public Hearings Minutes  Page 17
+November 5, 2026
+Condition Amendment on ZA3938 (Forsyth County Board of Commissioners), parcel 191-
+303. Motion carried unanimously.
+
+There was a motion by Commissioner Semanson and a second by Commissioner Hill to adjourn the
+Regular Meeting / Public Hearings at 6:48 p.m. Motion carried unanimously.
+
+
+_______________________
+Clerk of Commission
+
+The above and foregoing Minutes are hereby certified as being correct and ordered as recorded.
+
+
+
+  ____________________________
+  Alfred John, Chairman
+
+   ____________________________
+  Kerry Hill, Vice Chairman
+
+   ____________________________
+  Mendy Moore, Secretary
+
+  ____________________________
+  Todd Levent, Member
+
+   ____________________________
+  Laura Semanson, Member
+
+
+
+
+Please reference the streaming video located on the Forsyth County website, www.forsythco.com, for detailed
+information concerning this Meeting.

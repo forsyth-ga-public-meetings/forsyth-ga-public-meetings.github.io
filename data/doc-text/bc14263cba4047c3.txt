@@ -1,0 +1,734 @@
+UNOFFICIAL TEXT EXTRACTION of https://www.forsythco.com/app/uploads/2026/07/Minutes_10.20.2026_Work_Session-UA.pdf, extracted 2026-12-16.
+
+This is an automatic plain-text extraction of a minutes published by
+the Forsyth County (Official Minutes PDF). It is NOT authoritative. Layout, tables,
+signatures and anything the extractor could not read are lost or
+garbled. The original document at the URL above is the official record.
+========================================================================
+
+FORSYTH COUNTY BOARD OF COMMISSIONERS
+WORK SESSION
+OCTOBER 20, 2026
+OFFICIAL MINUTES
+On Tuesday, October 20, 2026, at 2:00 p.m. in the Commissioners’ Meeting Room of the Forsyth
+County Board of Commissioners’ Building, the Forsyth County Board of Commissioners held a Work
+Session with the following persons present: Alfred John – Chairman, Mendy Moore – Secretary,
+Todd Levent – Member, Laura Semanson – Member (remote via Teams), Ken Jarrard – County
+Attorney, and Kiersten Law– County Clerk.
+Commissioner Hill was absent.
+AGENDA
+WORK SESSION
+FORSYTH COUNTY BOARD OF COMMISSIONERS
+TUESDAY, OCTOBER 20, 2026 AT 2:00 PM
+110 EAST MAIN STREET, SUITE 220
+CUMMING, GEORGIA 30040
+I. Call Meeting to Order
+II. Invocation and Pledge of Allegiance
+III. Adoption of Agenda
+IV. Announcements and Reports
+V. Items for Consideration and Discussion
+(1) Presentation of the program offerings, events and overview of the Department of
+R
+ecycle and Solid Waste - Director, Department of Fleet and Environmental Services
+(2) Board consideration and approval of a Subscription Service agreement with Ford
+M
+otor Company for a no-charge trial of on-board vehicle dashcams - Director,
+D
+epartment of Fleet and Environmental Services
+(3) Board consideration and approval of the FY27 Professional Services Contract with
+U
+niversity of Georgia Extension as approved in the Forsyth County 2027 budget -
+Director, Forsyth County Extension Services
+(4) Board consideration and approval to authorize the addition of one (1) full-t ime
+dispatcher, one (1) full-time bus driver, and three (3) part-time bus driver positions in
+2026,
+ to address scheduling capacity issues as quickly as possible. These positions
+are currently budgeted for FY2027 and no additional funding is required in the
+FY2026 budget. Staff requests this Item be considered on a "Time Sensitive" basis -
+Director, Department of Public Transportation
+(5) Board consideration and approval to award Quote 27-06-3150 to North Cherokee
+E
+lectrical, LLC. for Traffic Signal Maintenance and Repairs As Needed for the
+Department of Engineering with approval of the associated General Services
+Agreement – Deputy Director, Department of Engineering
+Work Session Minutes  Page 2
+October 20, 2026
+(6) Board consideration and authorization for the Forsyth County Sheriff’s Office to apply
+for the FY2026 Criminal Justice Coordinating Council (CJCC) Victims of Crime Act
+(VOCA) Grant in the amount of $46,451.00 with no match required for the Victim
+Advocate Unit. Staff requests this Item be considered on a "Time Sensitive" basis –
+Chief of Staff, Sheriff's Office
+
+(7) Board consideration and ratification for the Forsyth County Sheriff’s Office to apply for
+the FY2026 Georgia Emergency Management Agency and Homeland Security
+Agency (GEMA/HSA) State Homeland Security Program (SHSP)/Explosive
+Ordinance Detection (EOD) K9 Grant in the amount of $79,100.00 with no match
+required. Staff requests this Item be considered on a "Time Sensitive" basis - Chief of
+Staff, Sheriff’s Office
+
+(8) Board consideration and ratification for the Forsyth County Sheriff’s Office to apply for
+the FY2026 Georgia Emergency Management Agency and Homeland Security
+Agency (GEMA/HSA) State Homeland Security Program (SHSP)/Community
+Emergency Response Team (CERT) Grant in the amount of $23,300.00 with no
+match required. Staff requests this Item be considered on a "Time Sensitive" basis -
+Chief of Staff, Sheriff’s Office
+
+(9) Board authorization for Forsyth County, on behalf of the Forsyth County Sheriff’s
+Office, to accept the award of the Governor’s Office of Highway Safety’s Highway
+Enforcement of Aggressive Traffic (HEAT) Grant GA-2027-ForsythSO-096 in the
+amount of $109,101.01 for the Forsyth County Sheriff's Office HEAT Program with
+$72,734.01 required match – Chief of Staff, Sheriff’s Office
+
+
+(10) Board consideration and adoption of the updated Standard Specifications for Water
+Distribution and Sanitary Sewer Systems - Director, Department of Water and Sewer
+
+(11) Board consideration and approval of IDQ-084 with Lanier Contracting Co. under the
+Indefinite Quantity Mechanical Contractor Contract (Contract No. 1202500002) in the
+amount of $110,277.15 for Construction Services for the Antioch WTP High Service
+Pump Station Freeze Protection project – Deputy Director, Department of Water and
+Sewer
+
+(12) Board consideration and approval of the emergency purchase with Ovivo USA, LLC in
+the amount of $208,080.00 for two (2) fine screen drums for the Fowler Water
+Reclamation Facility – Deputy Director, Department of Water and Sewer
+
+(13) Board consideration and approval of Change Order #5 to the Vertical Earth
+Agreement (Munis Contract 1202500021-Bid 25-83-1620) Barker Overlook Project in
+the amount of $15,526.70 to acquire additional rock as part of the Barker Overlook
+Project - Director, Department of Public Facilities
+
+
+(14) Board consideration and approval to award Quote 27-16-1620 to Bureau Veritas
+National Elevator Inspection Services, Inc. in the amount of $6,921.00 for State
+Mandated Annual Elevator Inspections for the Department of Public Facilities with
+approval of the associated General Services Agreement – Director, Department of
+Public Facilities
+
+(15) Board consideration and approval of Change Order #1 to the Energy Systems
+Southeast Agreement in the amount of $39,763.53 to install copper wire for support
+of generator install at Old Atlanta Recreation Center. Staff requests this Item be
+considered on a "Time Sensitive" basis - Director, Department of Public Facilities
+
+Work Session Minutes  Page 3
+October 20, 2026
+
+(16) Board consideration and approval to authorize the addition of six (6) Full-Time
+positions in 2026, currently budgeted for FY2027, to allow for staffing and preparation
+necessary to assume custodial responsibilities on January 1, 2027. No additional
+funding is required in the FY2026 Budget – Director, Department of Public Facilities
+
+(17) Board consideration and approval of Task Order No. 05 for Transportation Program
+Management and Construction Engineering & Inspection (PM/CEI) Services As-
+Needed Agreement for Volkert, Inc. in the amount not to exceed $1,924,722.00, for
+Project 21-125-3190 Old Atlanta Road Phases 4 & 5 – Transportation Senior Project
+Manager (Nyakwela), Department of Capital Projects
+
+
+(18) Board consideration and approval of Commitment Change Order #005 to Agreement
+21-125-3190 Old Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the
+amount of $90,385.16 for James Burgess Road dual left turn lanes – Transportation
+Senior Project Manager (Nyakwela), Department of Capital Projects
+
+(19) Board consideration and approval of Commitment Change Order #006 to agreement
+21-125-3190 Old Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the
+amount of $373,035.53 for 20-inch water reuse by-pass – Transportation Senior
+Project Manager (Nyakwela), Department of Capital Projects
+
+(20) Board consideration and approval of Task Order No. 06 for Transportation Program
+Management and Construction Engineering & Inspection (PM/CEI) Services As-
+Needed Agreement for Volkert, Inc. in an amount not to exceed $141,365.00 for
+SPLOST IX Transportation Bundle 7, Holtzclaw Road at Chattahoochee Road
+(PE148) Roundabout Project – Transportation Senior Project Manager (Nyakwela),
+Department of Capital Projects
+
+
+(21) Board consideration and approval of Change Order #001 to Agreement SPLOST IX
+Transportation Bundle 1 with E.R. Snell Contractor, Inc. in the amount of $92,743.52
+for the Holtzclaw Rd./ Rowe Lane Extension project – Transportation Senior Project
+Manager (Nyakwela), Department of Capital Projects
+
+
+(22) Board consideration and approval of Task Order #12 to As Needed Services
+Agreement 1202400022 with Jericho Design Group, LLC for the County Way
+Campus, Master Planning and Program design services in the amount of
+$451,500.00 - Vertical Capital Projects Manager, Department of Capital Projects
+
+
+(23) Board consideration and approval of Change Order #ARS 006 to the Amended and
+Restated Engineering Services Agreement with HUSSEY, GAY, BELL & DEYOUNG,
+INC., CONSULTING ENGINEERS, for additional Construction Administration in the
+amount of $11,760.00 for the Water & Sewer Maintenance Warehouse project -
+Vertical Capital Projects Manager, Department of Capital Projects
+
+(24) Board consideration and approval of Project Framework Agreement (PFA)
+Supplemental Agreement No. 2, PI 0019797 Punch Hammond Road Intersection
+Improvements (PE144), between the Georgia Department of Transportation (GDOT)
+and Forsyth County, which adds the following Supplemental Amounts to the PFA:
+$283,232.00 - Federal Supplemental Amount; $70,808.00 - Local Participation/Match,
+with approval of the associated budget resolution - Project Manager (Ibrahim),
+Department of Capital Projects
+
+
+Work Session Minutes  Page 4
+October 20, 2026
+(25) Board consideration and approval of a Right of Way Easement to Sawnee EMC at
+6115 Jot Em Down Road for installation of a cell tower. Staff requests this Item be
+considered on a "Time Sensitive" basis - Assistant County Manager (Tarnacki)
+
+(26) Board consideration of a Resolution authorizing Investment and Designating
+Representatives to deposit and/or withdraw funds from the Local Government
+Investment Pool (LGIP) on behalf of Forsyth County - CFO, Department of Finance
+
+
+(27) Board consideration and possible direction of a Board generated rezoning for
+ZA4108, Vijay Garlapati.  In accordance with UDC 8-5.5(I), if an application for a land
+disturbance permit has not been submitted within 18 months of zoning approval, the
+Board may consider rezoning to a constitutional zoning designation - District 1 –
+Director, Department of Planning and Community Development
+(Postponed from the April 8, 2025 and October 6, 2026 Agendas)
+
+(28) Board consideration and possible direction of a Board-generated rezoning for
+ZA4135, Athena Learning LLC. In accordance with UDC 8-5.5(I), if an application for
+a land disturbance permit has not been submitted within 18 months of zoning
+approval, the Board may consider rezoning to a constitutional zoning designation -
+District 2 – Director, Department of Planning and Community Development
+(Postponed from the July 22, 2025, January 27, 2026 and July 28, 2026 Agendas)
+
+(29) Board consideration and possible direction of a Board generated rezoning for
+ZA4163, Tipton Development LLC.  In accordance with UDC 8-5.5(I), if an application
+for a land disturbance permit has not been submitted within 18 months of zoning
+approval, the Board may consider rezoning to a constitutional zoning designation -
+District 5 – Director, Department of Planning and Community Development
+(Postponed from the March 24, 2026 and September 22, 2026 Agendas)
+
+(30) Board discussion and possible direction regarding a recommendation from the
+Planning Commission to the Board of Commissioners to consider amendments to the
+Unified Development Code related to requirements for zoning buffers between non-
+residential uses and Specialty and PUD districts - Semanson / Moore
+
+(31) Board consideration and approval of an amended Resolution to condemn property
+interests in Tax Parcel No. 216-046 necessary for the Crossing at Coal Mountain
+Connector Sidewalks Project (Project No. N/A) to replace Resolution adopted on
+October 6, 2026. Estimated just and adequate compensation: $7,200.00. Staff
+requests this Item be considered on a "Time Sensitive" basis - County Attorney
+
+
+  (32) Residential code work update - County Manager
+
+VI. Recess Work Session
+
+VII. Executive Session (if needed)
+
+VIII. Open Session following Executive Session (if needed)
+
+IX. Adjournment
+
+Chairman John called the meeting to order at 2:00 p.m. with four Board members present (John,
+Moore, Levent and Semanson) and one Board member absent (Hill). Commissioner Semanson was
+present remotely via Teams.
+
+Work Session Minutes  Page 5
+October 20, 2026
+The Invocation and Pledge of Allegiance were led by Scott Adams, Director, Department of Water
+and Sewer.
+
+Ken Jarrard, County Attorney, announced there were three Commissioners physically present at the
+meeting constituting a quorum.
+
+ ADOPTION OF AGENDA
+
+There was a motion by Commissioner John and a second by Commissioner Moore to postpone Item
+#27 (Board consideration and possible direction of a Board generated rezoning for ZA4108, Vijay
+Garlapati.  In accordance with UDC 8-5.5(I), if an application for a land disturbance permit has not
+been submitted within 18 months of zoning approval, the Board may consider rezoning to a
+constitutional zoning designation - District 1) to the Work Session meeting of November 10, 2026.
+Motion carried with four members in favor (John, Moore, Levent and Semanson) and one member
+absent (Hill).
+
+There was a motion by Commissioner John and a second by Commissioner Moore to postpone Item
+#28 (Board consideration and possible direction of a Board-generated rezoning for ZA4135, Athena
+Learning LLC. In accordance with UDC 8-5.5(I), if an application for a land disturbance permit has
+not been submitted within 18 months of zoning approval, the Board may consider rezoning to a
+constitutional zoning designation - District 2) to the Regular Meeting / Public Hearings of December
+17, 2026 as New Business. Motion carried with four members in favor (John, Moore, Levent and
+Semanson) and one member absent (Hill).
+
+There was a motion by Commissioner Moore and a second by Commissioner Levent to adopt the
+Agena as amended. Motion carried with four members in favor (John, Moore, Levent and
+Semanson) and one member absent (Hill).
+
+UNDER ANNOUNCEMENTS AND REPORTS THE FOLLOWING ACTIONS WERE TAKEN:
+
+None
+
+UNDER ITEMS FOR CONSIDERATION AND DISCUSSION THE FOLLOWING ACTIONS WERE
+TAKEN:
+
+(1) Presentation of the program offerings, events and overview of the Department of
+Recycle and Solid Waste
+
+ Marcus Hawk, Director, Department of Fleet Services and Environmental Services,
+addressed the Board and displayed a PowerPoint presentation. Mr. Hawk reminded
+everyone of the Household Hazardous Waste event happening on November 7, 2026.
+
+ This was informational only; no formal Board action was taken.
+
+
+(2) Board consideration and approval of a Subscription Service agreement with Ford
+Motor Company for a no-charge trial of on-board vehicle dashcams
+
+ Marcus Hawk, Director, Department of Fleet Services and Environmental Services,
+addressed the Board. There was a motion by Commissioner John and a second by
+Commissioner Moore to approve a Subscription Service agreement with Ford Motor
+Company for a no-charge trial of on-board vehicle dashcams. Motion carried with four Board
+members in favor (John, Moore, Levent and Semanson) and one Board member absent
+(Hill).
+
+
+Work Session Minutes  Page 6
+October 20, 2026
+(3) Board consideration and approval of the FY27 Professional Services Contract with
+University of Georgia Extension as approved in the Forsyth County 2027 budget
+
+ Heather Kolich, Director, Forsyth County Extension Services, addressed the Board. There
+was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve the FY27 Professional Services Contract with University of Georgia Extension as
+approved in the Forsyth County 2027 budget. Motion carried with four Board members in
+favor (John, Moore, Levent and Semanson) and one Board member absent (Hill).
+
+(4) Board consideration and approval to authorize the addition of one (1) full-time
+dispatcher, one (1) full-time bus driver, and three (3) part-time bus driver positions in
+2026, to address scheduling capacity issues as quickly as possible. These positions
+are currently budgeted for FY2027 and no additional funding is required in the FY2026
+budget. Staff requests this Item be considered on a "Time Sensitive" basis
+
+ Roy Rickert, Director, Department of Public Transportation, addressed the Board. There was
+a motion by Commissioner John and a second by Commissioner Moore to authorize the
+addition of one (1) full-time dispatcher, one (1) full-time bus driver, and three (3) part-time
+bus driver positions in 2026, to address scheduling capacity issues as quickly as possible
+with these positions currently budgeted for FY2027 and no additional funding is required in
+the FY2026 budget and that this Item is approved Time Sensitive. Motion carried with four
+Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+
+(5) Board consideration and approval to award Quote 27-06-3150 to North Cherokee
+Electrical, LLC. for Traffic Signal Maintenance and Repairs As Needed for the
+Department of Engineering with approval of the associated General Services
+Agreement
+
+ John Cunard, Director, Department of Engineering, addressed the Board. There was a
+motion by Commissioner Moore and a second by Commissioner Levent to award Quote 27-
+06-3150 to North Cherokee Electrical, LLC for Traffic Signal Maintenance and Repairs as
+Needed for the Department of Engineering with approval of the associated General Services
+Agreement. Motion carried with four Board members in favor (John, Moore, Levent and
+Semanson) and one Board member absent (Hill).
+
+
+(6) Board consideration and authorization for the Forsyth County Sheriff’s Office to apply
+for the FY2026 Criminal Justice Coordinating Council (CJCC) Victims of Crime Act
+(VOCA) Grant in the amount of $46,451.00 with no match required for the Victim
+Advocate Unit. Staff requests this Item be considered on a "Time Sensitive" basis
+
+ Richard Tucker, Chief of Staff, Sheriff’s Office, addressed the Board. There was a motion by
+Commissioner Levent and a second by Commissioner Moore to authorize the Forsyth
+County Sheriff’s Office to apply for the FY2026 Criminal Justice Coordinating Council (CJCC)
+Victims of Crime Act (VOCA) Grant in the amount of $46,451.00 with no match required for
+the Victim Advocate Unit and that this Item is approved Time Sensitive. Motion carried with
+four Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+
+(7) Board consideration and ratification for the Forsyth County Sheriff’s Office to apply
+for the FY2026 Georgia Emergency Management Agency and Homeland Security
+Agency (GEMA/HSA) State Homeland Security Program (SHSP)/Explosive Ordinance
+Detection (EOD) K9 Grant in the amount of $79,100.00 with no match required. Staff
+requests this Item be considered on a "Time Sensitive" basis
+
+Work Session Minutes  Page 7
+October 20, 2026
+ Richard Tucker, Chief of Staff, Sheriff’s Office, addressed the Board. There was a motion by
+Commissioner Levent and a second by Commissioner John to ratify the Forsyth County
+Sheriff’s Office application for the FY2026 Georgia Emergency Management Agency and
+Homeland Security Agency (GEMA/HSA) State Homeland Security Program
+(SHSP)/Explosive Ordinance Detection (EOD) K9 Grant in the amount of $79,100.00 with no
+match required and that this Item is approved Time Sensitive. Motion carried with four Board
+members in favor (John, Moore, Levent and Semanson) and one Board member absent
+(Hill).
+
+(8) Board consideration and ratification for the Forsyth County Sheriff’s Office to apply
+for the FY2026 Georgia Emergency Management Agency and Homeland Security
+Agency (GEMA/HSA) State Homeland Security Program (SHSP)/Community
+Emergency Response Team (CERT) Grant in the amount of $23,300.00 with no match
+required. Staff requests this Item be considered on a "Time Sensitive" basis
+
+ Richard Tucker, Chief of Staff, Sheriff’s Office, addressed the Board. There was a motion by
+Commissioner Semanson and a second by Commissioner Moore to ratify the Forsyth County
+Sheriff’s Office application for the FY2026 Georgia Emergency Management Agency and
+Homeland Security Agency (GEMA/HSA) State Homeland Security Program
+(SHSP)/Community Emergency Response Team (CERT) Grant in the amount of $23,300.00
+with no match required and that this Item is approved Time Sensitive. Motion carried with
+four Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+
+(9) Board authorization for Forsyth County, on behalf of the Forsyth County Sheriff’s
+Office, to accept the award of the Governor’s Office of Highway Safety’s Highway
+Enforcement of Aggressive Traffic (HEAT) Grant GA-2027-ForsythSO-096 in the
+amount of $109,101.01 for the Forsyth County Sheriff's Office HEAT Program with
+$72,734.01 required match
+
+ Richard Tucker, Chief of Staff, Sheriff’s Office, addressed the Board. There was a motion by
+Commissioner Semanson and a second by Commissioner Moore to authorize Forsyth
+County, on behalf of the Forsyth County Sheriff’s Office, to accept the award of the
+Governor’s Office of Highway Safety’s Highway Enforcement of Aggressive Traffic (HEAT)
+Grant GA-2027-ForsythSO-096 in the amount of $109,101.01 for the Forsyth County
+Sheriff’s Office HEAT Program with $72,734.01 required match. Motion carried with four
+Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+
+(10) Board consideration and adoption of the updated Standard Specifications for Water
+Distribution and Sanitary Sewer Systems
+
+ Scott Adams, Director, Department of Water and Sewer, addressed the Board and displayed
+a PowerPoint presentation. There was a motion by Commissioner Moore and a second by
+Commissioner Levent to adopt the updated Standard Specifications for Water Distribution
+and Sanitary Sewer Systems. Motion carried with four Board members in favor (John, Moore,
+Levent and Semanson) and one Board member absent (Hill).
+
+
+(11) Board consideration and approval of IDQ-084 with Lanier Contracting Co. under the
+Indefinite Quantity Mechanical Contractor Contract (Contract No. 1202500002) in the
+amount of $110,277.15 for Construction Services for the Antioch WTP High Service
+Pump Station Freeze Protection project
+
+ Steve Ratzlaff, Deputy Director, Department of Water and Sewer, addressed the Board.
+There was a motion by Commissioner Levent and a second by Commissioner Moore to
+Work Session Minutes  Page 8
+October 20, 2026
+approve IDQ-084 with Lanier Contracting Co. under the Indefinite Quantity Mechanical
+Contractor Contract (Contract No. 1202500002) in the amount of $110,277.15 for
+Construction Services for the Antioch WTP High Service Pump Station Freeze Protection
+project. Motion carried with four Board members in favor (John, Moore, Levent and
+Semanson) and one Board member absent (Hill).
+
+(12) Board consideration and approval of the emergency purchase with Ovivo USA, LLC in
+the amount of $208,080.00 for two (2) fine screen drums for the Fowler Water
+Reclamation Facility
+
+ Steve Ratzlaff, Deputy Director, Department of Water and Sewer, addressed the Board.
+There was a motion by Commissioner Moore and a second by Commissioner Semanson to
+approve the emergency purchase with Ovivo USA, LLC in the amount of $208,000.00 for two
+(2) fine screen drums for the Fowler Water Reclamation Facility. Motion carried with four
+Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+(13) Board consideration and approval of Change Order #5 to the Vertical Earth Agreement
+(Munis Contract 1202500021-Bid 25-83-1620) Barker Overlook Project in the amount of
+$15,526.70 to acquire additional rock as part of the Barker Overlook Project
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was a
+motion by Commissioner Moore and a second by Commissioner Semanson to approve
+Change Order #5 to the Vertical Earth Agreement (Munis Contract 1202500021-Bid 25-83-
+1620) Barker Overlook Project in the amount of $15,526.70 to acquire additional rock as part
+of the Barker Overlook Project. Motion carried with four Board members in favor (John,
+Moore, Levent and Semanson) and one Board member absent (Hill).
+
+
+(14) Board consideration and approval to award Quote 27-16-1620 to Bureau Veritas
+National Elevator Inspection Services, Inc. in the amount of $6,921.00 for State
+Mandated Annual Elevator Inspections for the Department of Public Facilities with
+approval of the associated General Services Agreement
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was a
+motion by Commissioner John and a second by Commissioner Moore to award Quote 27-16-
+1620 to Bureau Veritas National Elevator Inspection Services, Inc. in the amount of
+$6,921.00 for State Mandated Annual Elevator Inspections for the Department of Public
+Facilities with approval of the associate General Services Agreement. Motion carried with
+four Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+
+(15) Board consideration and approval of Change Order #1 to the Energy Systems
+Southeast Agreement in the amount of $39,763.53 to install copper wire for support of
+generator install at Old Atlanta Recreation Center. Staff requests this Item be
+considered on a "Time Sensitive" basis
+
+ Brian Munhall, Director, Department of Public Facilities, and David McKee, County Manager,
+addressed the Board. There was a motion by Commissioner John and a second by
+Commissioner Semanson to approve Change Order #1 to the Energy Systems Southeast
+Agreement in the amount of $39,763.53 to install copper wire for support of generator install
+at Old Atlanta Recreation Center and that this Item is approved Time Sensitive. Motion
+carried with four Board members in favor (John, Moore, Levent and Semanson) and one
+Board member absent (Hill).
+
+
+Work Session Minutes  Page 9
+October 20, 2026
+(16) Board consideration and approval to authorize the addition of six (6) Full-Time
+positions in 2026, currently budgeted for FY2027, to allow for staffing and preparation
+necessary to assume custodial responsibilities on January 1, 2027. No additional
+funding is required in the FY2026 Budget
+
+ Brian Munhall, Director, Department of Public Facilities, addressed the Board. There was a
+motion by Commissioner Moore and a second by Commissioner John to authorize the
+addition of six (6) Full-Time positions in 2026, currently budgeted for FY2027, to allow for
+staffing and preparation necessary to assume custodial responsibilities on January 1, 2027
+with no additional funding required in the FY2026 Budget. Motion carried with four Board
+members in favor (John, Moore, Levent and Semanson) and one Board member absent
+(Hill).
+
+(17) Board consideration and approval of Task Order No. 05 for Transportation Program
+Management and Construction Engineering & Inspection (PM/CEI) Services As-
+Needed Agreement for Volkert, Inc. in the amount not to exceed $1,924,722.00, for
+Project 21-125-3190 Old Atlanta Road Phases 4 & 5
+
+ Cdi Nyakwela, Transportation Senior Project Manager, Department of Capital Projects, and
+David McKee, County Manager, addressed the Board. There was a motion by Commissioner
+John and a second by Commissioner Semanson to approve Task Order No. 05 for
+Transportation Program Management and Construction Engineering & Inspection (PM/CEI)
+Services As-Needed Agreement for Volkert, Inc. in the amount not to exceed $1,924,722.00,
+for Project 21-125-3190 Old Atlanta Road Phases 4 & 5. Motion carried with four Board
+members in favor (John, Moore, Levent and Semanson) and one Board member absent
+(Hill).
+
+
+(18) Board consideration and approval of Commitment Change Order #005 to Agreement
+21-125-3190 Old Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the amount
+of $90,385.16 for James Burgess Road dual left turn lanes
+
+ Cdi Nyakwela, Transportation Senior Project Manager, Department of Capital Projects,
+addressed the Board. There was a motion by Commissioner John and a second by
+Commissioner Semanson to approve Commitment Change Order #005 to Agreement 21-
+125-3190 Old Atlanta Road Phases 4 & 5 with G.P’s Enterprises, Inc. in the amount of
+$90,385.16 for James Burgess Road dual left turn lanes. Motion carried with four Board
+members in favor (John, Moore, Levent and Semanson) and one Board member absent
+(Hill).
+
+
+(19) Board consideration and approval of Commitment Change Order #006 to agreement
+21-125-3190 Old Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the amount
+of $373,035.53 for 20-inch water reuse by-pass
+
+ Cdi Nyakwela, Transportation Senior Project Manager, Department of Capital Projects,
+addressed the Board. There was a motion by Commissioner John and a second by
+Commissioner Semanson to approve Commitment Order #006 to agreement 21-125-3190
+Old Atlanta Road Phases 4 & 5 with G.P.’s Enterprises, Inc. in the amount of $373,035.53 for
+20-inch water reuse by-pass. Motion carried with four Board members in favor (John, Moore,
+Levent and Semanson) and one Board member absent (Hill).
+
+
+(20) Board consideration and approval of Task Order No. 06 for Transportation Program
+Management and Construction Engineering & Inspection (PM/CEI) Services As-
+Needed Agreement for Volkert, Inc. in an amount not to exceed $141,365.00 for
+SPLOST IX Transportation Bundle 7, Holtzclaw Road at Chattahoochee Road (PE148)
+Roundabout Project
+Work Session Minutes  Page 10
+October 20, 2026
+ Cdi Nyakwela, Transportation Senior Project Manager, Department of Capital Projects,
+addressed the Board. There was a motion by Commissioner Moore and a second by
+Commissioner John to approve Task Order No. 06 for Transportation Program Management
+and Construction Engineering & Inspection (PM/CEI) Services As-Needed Agreement for
+Volkert, Inc. in an amount not to exceed $141,365.00 for SPLOST IX Transportation Bundle
+7, Holtzclaw Road at Chattahoochee Road (PE148) Roundabout Project. Motion carried with
+four Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+(21) Board consideration and approval of Change Order #001 to Agreement SPLOST IX
+Transportation Bundle 1 with E.R. Snell Contractor, Inc. in the amount of $92,743.52
+for the Holtzclaw Rd./ Rowe Lane Extension project
+
+ Cdi Nyakwela, Transportation Senior Project Manager, Department of Capital Projects,
+addressed the Board. There was a motion by Commissioner Moore and a second by
+Commissioner Levent to approve Change Order #001 to Agreement SPLOST IX
+Transportation Bundle 1 with E.R. Snell Contractor, Inc. in the amount of $92,743.52 for the
+Holtzclaw Rd./ Rowe Lane Extension project. Motion carried with four Board members in
+favor (John, Moore, Levent and Semanson) and one Board member absent (Hill).
+
+
+(22) Board consideration and approval of Task Order #12 to As Needed Services
+Agreement 1202400022 with Jericho Design Group, LLC for the County Way Campus,
+Master Planning and Program design services in the amount of $451,500.00
+
+ James Weldon, Vertical Capital Projects Manager, Department of Capital Projects, and
+David McKee, County Manager, addressed the Board. There was a motion by Commissioner
+Moore and a second by Commissioner Semanson to approve Task Order #12 to As Needed
+Services Agreement 1202400022 with Jericho Design Group, LLC for the County Way
+Campus, Master Planning and Program design services in the amount of $451,500.00.
+Motion carried with four Board members in favor (John, Moore, Levent and Semanson) and
+one Board member absent (Hill).
+
+
+(23) Board consideration and approval of Change Order #ARS 006 to the Amended and
+Restated Engineering Services Agreement with HUSSEY, GAY, BELL & DEYOUNG,
+INC., CONSULTING ENGINEERS, for additional Construction Administration in the
+amount of $11,760.00 for the Water & Sewer Maintenance Warehouse project
+
+ James Weldon, Vertical Capital Projects Manager, Department of Capital Projects,
+addressed the Board. There was a motion by Commissioner John and a second by
+Commissioner Semanson to approve Change Order #ARS 006 to the Amended and
+Restated Engineering Services Agreement with HUSSEY, GAY, BELL & DEYOUNG, INC.,
+CONSULTING ENGINEERS, for additional Construction Administration in the amount of
+$11,760.00 for the Water & Sewer Maintenance Warehouse project. Motion carried with four
+Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+(24) Board consideration and approval of Project Framework Agreement (PFA)
+Supplemental Agreement No. 2, PI 0019797 Punch Hammond Road Intersection
+Improvements (PE144), between the Georgia Department of Transportation (GDOT)
+and Forsyth County, which adds the following Supplemental Amounts to the PFA:
+$283,232.00 - Federal Supplemental Amount; $70,808.00 - Local Participation/Match,
+with approval of the associated budget resolution
+
+ Jacquelyn Ibrahim, Project Manager, Department of Capital Projects, addressed the Board.
+There was a motion by Commissioner Moore and a second by Commissioner John to
+Work Session Minutes  Page 11
+October 20, 2026
+approve Project Framework Agreement (PFA) Supplemental Agreement No. 2, PI 0019797
+Punch Hammond Road Intersection Improvements (PE144), between the Georgia
+Department of Transportation (GDOT) and Forsyth County, which adds the following
+Supplemental Amounts to the PFA: $283,232.00 - Federal Supplemental Amount;
+$70,808.00 - Local Participation/Match, with approval of the associated budget resolution.
+Motion carried with four Board members in favor (John, Moore, Levent and Semanson) and
+one Board member absent (Hill).
+
+(25) Board consideration and approval of a Right of Way Easement to Sawnee EMC at 6115
+Jot Em Down Road for installation of a cell tower. Staff requests this Item be
+considered on a "Time Sensitive" basis
+
+ Tony Tarnacki, Assistant County Manager, addressed the Board. There was a motion by
+Commissioner Moore and a second by Commissioner Semanson to approve a Right of Way
+Easement to Sawnee EMC at 6115 Jot Em Down Road for installation of a cell tower and
+that this Item is approved Time Sensitive. Motion carried with four Board members in favor
+(John, Moore, Levent and Semanson) and one Board member absent (Hill).
+
+
+(26) Board consideration of a Resolution authorizing Investment and Designating
+Representatives to deposit and/or withdraw funds from the Local Government
+Investment Pool (LGIP) on behalf of Forsyth County
+
+ David McKee, County Manager, addressed the Board. There was a motion by Commissioner
+John and a second by Commissioner Moore to approve a Resolution authorizing Investment
+and Designating Representatives to deposit and/or withdraw funds from the Local
+Government Investment Pool (LGIP) on behalf of Forsyth County. Motion carried with four
+Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+(27) Board consideration and possible direction of a Board generated rezoning for ZA4108,
+Vijay Garlapati.  In accordance with UDC 8-5.5(I), if an application for a land
+disturbance permit has not been submitted within 18 months of zoning approval, the
+Board may consider rezoning to a constitutional zoning designation - District 1 – This
+Item was postponed [during the Adoption of the Agenda] to the Work Session of
+November 10, 2026
+
+(28) Board consideration and possible direction of a Board-generated rezoning for ZA4135,
+Athena Learning LLC. In accordance with UDC 8-5.5(I), if an application for a land
+disturbance permit has not been submitted within 18 months of zoning approval, the
+Board may consider rezoning to a constitutional zoning designation - District 2 – This
+Item was postponed [during the Adoption of the Agenda] to the Regular Meeting /
+Public Hearings of December 17, 2026
+
+(29) Board consideration and possible direction of a Board generated rezoning for ZA4163,
+Tipton Development LLC.  In accordance with UDC 8-5.5(I), if an application for a land
+disturbance permit has not been submitted within 18 months of zoning approval, the
+Board may consider rezoning to a constitutional zoning designation - District 5
+
+ Tom Brown, Director, Department of Planning and Community Development, addressed the
+Board. There was a motion by Commissioner Semanson and a second by Commissioner
+Moore to postpone this Item to the Work Session of November 24, 2026. Motion carried with
+four Board members in favor (John, Moore, Levent and Semanson) and one Board member
+absent (Hill).
+
+
+Work Session Minutes  Page 12
+October 20, 2026
+(30) Board discussion and possible direction regarding a recommendation from the
+Planning Commission to the Board of Commissioners to consider amendments to the
+Unified Development Code related to requirements for zoning buffers between non-
+residential uses and Specialty and PUD districts
+
+ Heather Ryan, Planning Manager, Department of Planning and Community Development,
+addressed the Board and displayed a document with the proposed amendments. There was
+a motion by Commissioner Semanson and a second by Commissioner Levent to authorize
+staff to commence with the Public Hearing process to consider amendments to the Unified
+Development Code related to requirements for zoning buffers between non-residential uses
+and Specialty and PUD districts. Motion carried with four Board members in favor (John,
+Moore, Levent and Semanson) and one Board member absent (Hill).
+
+(31) Board consideration and approval of an amended Resolution to condemn property
+interests in Tax Parcel No. 216-046 necessary for the Crossing at Coal Mountain
+Connector Sidewalks Project (Project No. N/A) to replace Resolution adopted on
+October 6, 2026. Estimated just and adequate compensation: $7,200.00. Staff requests
+this Item be considered on a "Time Sensitive" basis
+
+ Ken Jarrard, County Attorney, addressed the Board. There was a motion by Commissioner
+Moore and a second by Commissioner John to approve an amended Resolution to condemn
+property interests in Tax Parcel No. 216-046 necessary for the Crossing at Coal Mountain
+Connector Sidewalks Project (Project No. N/A) to replace Resolution adopted on October 6,
+2026 with an estimated just and adequate compensation of $7,200.00 and that this Item is
+approved Time Sensitive. Motion carried with four Board members in favor (John, Moore,
+Levent and Semanson) and one Board member absent (Hill).
+
+
+ (32) Residential code work update
+
+ David McKee, County Manager, addressed the Board and presented a Legacy Parcels
+Informant Tool. Tom Brown, Director, Department of Planning and Community Development,
+also addressed the Board. No formal action was taken on this Item.
+
+ David McKee, County Manager, also addressed the Board regarding mass grading. There
+was direction given by the Board for staff to bring code revisions on mass grading to a future
+Work Session.
+
+There was a motion by Commissioner Moore and a second by Commissioner Semanson to recess
+the Work Session and enter into Executive Session for the purposes of Litigation, Land Acquisition,
+and/or Personnel at 3:15 p.m. Motion carried with four Board members in favor (John, Moore,
+Levent and Semanson) and one Board member absent (Hill).
+
+Ken Jarrard, County Attorney, stated there would be no additional action taken following Executive
+Session other than adjournment.
+
+There was a motion by Commissioner Levent and a second by Commissioner Moore to reconvene
+the Work Session at 4:46 p.m. Motion carried with three Board members in favor (John, Moore and
+Levent) and two Board members absent (Hill and Semanson).
+
+There was a motion by Commissioner Levent and a second by Commissioner Moore to adjourn the
+Work Session at 4:46 p.m. Motion carried with three members in favor (John, Moore and Levent)
+and two Board members absent (Hill and Semanson).
+
+
+
+Work Session Minutes  Page 13
+October 20, 2026
+
+
+
+_______________________
+Clerk of Commission
+
+The above and foregoing Minutes are hereby certified as being correct and ordered as recorded.
+
+
+
+
+  ____________________________
+  Alfred John, Chairman
+
+   ____________________________
+  Kerry Hill, Vice Chairman
+
+   ____________________________
+  Mendy Moore, Secretary
+
+   ____________________________
+  Todd Levent, Member
+
+   ____________________________
+  Laura Semanson, Member
+
+
+
+Please reference the streaming video located on the Forsyth County website, www.forsythco.com,
+for detailed information concerning this Meeting.
